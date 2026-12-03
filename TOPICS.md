@@ -22,9 +22,9 @@ The folder structure remains language-based (`solutions/<language>/practice<n>.<
 Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFICULTY_RANKING.md)).
 
 - **Easy**: 253
-- **Medium**: 153
+- **Medium**: 155
 - **Hard**: 23
-- **Unspecified**: 41
+- **Unspecified**: 39
 
 ## Array
 
@@ -117,7 +117,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 | Running Sum of 1D Array | python | Easy | [practice94.py](solutions/python/practice94.py) | Incomplete Header (Note or Topic (missing)) |
 | Search in Rotated Sorted Array | cpp | Medium | [practice6.cpp](solutions/cpp/practice6.cpp) | Complete |
 | Smallest Range I | python | Easy | [practice233.py](solutions/python/practice233.py) | Complete |
-| Sort an array containing 0s, 1s and 2s | python | Unspecified | [practice34.py](solutions/python/practice34.py) | Incomplete Header (Difficulty (missing)) |
+| Sort an array containing 0s, 1s and 2s | python | Medium | [practice34.py](solutions/python/practice34.py) | Complete |
 | Sort an array of 0s, 1s and 2s without using any sorting algorithm. | python | Medium | [practice335.py](solutions/python/practice335.py) | Incomplete Header (Note or Topic (missing)) |
 | Sort Array by Increasing Frequency | python | Easy | [practice399.py](solutions/python/practice399.py) | Incomplete Header (Note or Topic (missing)) |
 | Sort arrays - 1 | python | Easy (7 kyu) | [practice376.py](solutions/python/practice376.py) | Complete |
@@ -388,7 +388,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 | Valid Parentheses | python | Easy | [practice45.py](solutions/python/practice45.py) | Complete |
 | Valid Parentheses | python | Easy | [practice71.py](solutions/python/practice71.py) | Complete |
 | Valid Parentheses | typescript | Easy | [practice1.ts](solutions/typescript/practice1.ts) | Complete |
-| Valid Phone Number | python | Unspecified | [practice380.py](solutions/python/practice380.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
+| Valid Phone Number | python | Medium (6 kyu) | [practice380.py](solutions/python/practice380.py) | Complete |
 | Vowel and Consonant Counter | python | Unspecified | [practice355.py](solutions/python/practice355.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | Vowel Recognition | python | Medium (6 kyu) | [practice168.py](solutions/python/practice168.py) | Complete |
 | Weighted Word Mapping | python | Easy | [practice313.py](solutions/python/practice313.py) | Complete |
@@ -544,7 +544,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 ## Solutions Needing Attention
 
 These solutions need headers, test cases, or implementation fixes. They are ideal for contributor PRs.
-**Total needing attention:** 125
+**Total needing attention:** 123
 
 | Problem | Language | File | Needs |
 |---|---|---|---|
@@ -603,7 +603,6 @@ These solutions need headers, test cases, or implementation fixes. They are idea
 | Merge Intervals | python | [practice337.py](solutions/python/practice337.py) | Incomplete Header (Note or Topic (missing)) |
 | Maximum Subarray | python | [practice338.py](solutions/python/practice338.py) | Incomplete Header (Note or Topic (missing)) |
 | Find the Difference | python | [practice339.py](solutions/python/practice339.py) | Incomplete Header (Note or Topic (missing)) |
-| Sort an array containing 0s, 1s and 2s | python | [practice34.py](solutions/python/practice34.py) | Incomplete Header (Difficulty (missing)) |
 | Spiral Matrix II | python | [practice340.py](solutions/python/practice340.py) | Incomplete Header (Note or Topic (missing)) |
 | Generate Parentheses | python | [practice341.py](solutions/python/practice341.py) | Incomplete Header (Note or Topic (missing)) |
 | Count Even Letters | python | [practice345.py](solutions/python/practice345.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
@@ -623,7 +622,6 @@ These solutions need headers, test cases, or implementation fixes. They are idea
 | Rotate List | python | [practice377.py](solutions/python/practice377.py) | Incomplete Header (Note or Topic (missing)) |
 | Find Pivot Index | python | [practice378.py](solutions/python/practice378.py) | Incomplete Header (Note or Topic (missing)) |
 | Spiral Matrix | python | [practice379.py](solutions/python/practice379.py) | Incomplete Header (Note or Topic (missing)) |
-| Valid Phone Number | python | [practice380.py](solutions/python/practice380.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | CamelCase | python | [practice382.py](solutions/python/practice382.py) | Incomplete Header (Note or Topic (missing)) |
 | Counting Sort 1 | python | [practice384.py](solutions/python/practice384.py) | Incomplete Header (Note or Topic (missing)) |
 | Pair of Gloves | python | [practice385.py](solutions/python/practice385.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
