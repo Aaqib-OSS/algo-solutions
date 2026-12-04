@@ -1,5 +1,6 @@
 # Problem: Keypad Phone Simulator
 # Source: 
+# Difficulty: Unspecified (source needed)
 # Note: Simulates phone keypad text input
 number_of_word = int(input())
 
