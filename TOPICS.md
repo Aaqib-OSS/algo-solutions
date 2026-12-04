@@ -22,9 +22,9 @@ The folder structure remains language-based (`solutions/<language>/practice<n>.<
 Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFICULTY_RANKING.md)).
 
 - **Easy**: 253
-- **Medium**: 155
+- **Medium**: 156
 - **Hard**: 23
-- **Unspecified**: 39
+- **Unspecified**: 38
 
 ## Array
 
@@ -67,10 +67,10 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 | Longest Consecutive Sequence | cpp | Medium | [practice5.cpp](solutions/cpp/practice5.cpp) | Complete |
 | Longest Subarray with Sum K | python | Medium | [practice349.py](solutions/python/practice349.py) | Complete |
 | Longest Subarray with Sum K | python | Unspecified | [practice406.py](solutions/python/practice406.py) | Incomplete Header (Source (missing), Difficulty (missing)) |
-| Longest Subarray With Sum Less Than or Equal to S | python | Unspecified | [practice140.py](solutions/python/practice140.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
+| Longest Subarray With Sum Less Than or Equal to S | python | Unspecified | [practice140.py](solutions/python/practice140.py) | Incomplete Header (Source (blank), Difficulty (unrecognized)) |
 | Majority Element | python | Medium | [practice142.py](solutions/python/practice142.py) | Complete |
 | Matrix Diagonal Sum | python | Easy | [practice261.py](solutions/python/practice261.py) | Complete |
-| Matrix Rotate 90deg Clockwise | python | Unspecified | [practice139.py](solutions/python/practice139.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
+| Matrix Rotate 90deg Clockwise | python | Unspecified | [practice139.py](solutions/python/practice139.py) | Incomplete Header (Source (blank), Difficulty (unrecognized)) |
 | Matrix Script | python | Hard | [practice163.py](solutions/python/practice163.py) | Complete |
 | Maximum Area of Longest Diagonal Rectangle | python | Easy | [practice52.py](solutions/python/practice52.py) | Complete |
 | Maximum Area of Longest Diagonal Rectangle | python | Easy | [practice85.py](solutions/python/practice85.py) | Incomplete Header (Note or Topic (missing)) |
@@ -224,7 +224,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 | Minimum Bit Flips to Convert Number | python | Easy | [practice183.py](solutions/python/practice183.py) | Complete |
 | Minimum Number of Jumps | python | Medium | [practice433.py](solutions/python/practice433.py) | Complete |
 | Minimum Operations to Make Integers Divisible by 3 | python | Easy | [practice93.py](solutions/python/practice93.py) | Incomplete Header (Note or Topic (missing)) |
-| Minimum Operations to Reduce Number to One | python | Unspecified | [practice105.py](solutions/python/practice105.py) | Incomplete Header (Difficulty (missing)) |
+| Minimum Operations to Reduce Number to One | python | Medium | [practice105.py](solutions/python/practice105.py) | Complete |
 | Minimum Path Sum | python | Medium | [practice19.py](solutions/python/practice19.py) | Complete |
 | Minimum Sum of Four Digit Number After Splitting Digits | python | Easy | [practice326.py](solutions/python/practice326.py) | Incomplete Header (Note or Topic (missing)) |
 | Mirror Distance of an Integer | python | Easy | [practice162.py](solutions/python/practice162.py) | Complete |
@@ -330,7 +330,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 | Group Anagrams | python | Medium | [practice314.py](solutions/python/practice314.py) | Complete |
 | Integer to Roman | python | Medium | [practice26.py](solutions/python/practice26.py) | Complete |
 | Integer to Roman | python | Medium | [practice398.py](solutions/python/practice398.py) | Incomplete Header (Note or Topic (missing)) |
-| Keypad Phone Simulator | python | Unspecified | [practice122.py](solutions/python/practice122.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
+| Keypad Phone Simulator | python | Unspecified | [practice122.py](solutions/python/practice122.py) | Incomplete Header (Source (blank), Difficulty (unrecognized)) |
 | Length of Last Word | cpp | Easy | [practice9.cpp](solutions/cpp/practice9.cpp) | Complete |
 | Length of Last Word | python | Easy | [practice128.py](solutions/python/practice128.py) | Complete |
 | Length of Last Word | python | Easy | [practice9.py](solutions/python/practice9.py) | Complete |
@@ -544,7 +544,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 ## Solutions Needing Attention
 
 These solutions need headers, test cases, or implementation fixes. They are ideal for contributor PRs.
-**Total needing attention:** 122
+**Total needing attention:** 121
 
 | Problem | Language | File | Needs |
 |---|---|---|---|
@@ -552,13 +552,12 @@ These solutions need headers, test cases, or implementation fixes. They are idea
 | Merge Intervals | javascript | [practice7.js](solutions/javascript/practice7.js) | In Progress / Needs Work |
 | Calculate Percentage of Letter in String | python | [practice102.py](solutions/python/practice102.py) | Incomplete Header (Note or Topic (missing)) |
 | Multiply Two Strings | python | [practice104.py](solutions/python/practice104.py) | Incomplete Header (Note or Topic (missing)) |
-| Minimum Operations to Reduce Number to One | python | [practice105.py](solutions/python/practice105.py) | Incomplete Header (Difficulty (missing)) |
 | Check If All A's Appears Before All B's | python | [practice114.py](solutions/python/practice114.py) | Incomplete Header (Note or Topic (missing)) |
 | Most Frequent Even Element | python | [practice115.py](solutions/python/practice115.py) | Incomplete Header (Note or Topic (missing)) |
 | First Letter to Appear Twice | python | [practice116.py](solutions/python/practice116.py) | Incomplete Header (Note or Topic (missing)) |
 | Smallest Even Multiple | python | [practice117.py](solutions/python/practice117.py) | Incomplete Header (Note or Topic (missing)) |
 | Even Fibonacci Numbers Sum | python | [practice120.py](solutions/python/practice120.py) | Incomplete Header (Note or Topic (missing)) |
-| Keypad Phone Simulator | python | [practice122.py](solutions/python/practice122.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
+| Keypad Phone Simulator | python | [practice122.py](solutions/python/practice122.py) | Incomplete Header (Source (blank), Difficulty (unrecognized)) |
 | 1000-digit Fibonacci Number | python | [practice123.py](solutions/python/practice123.py) | Incomplete Header (Note or Topic (missing)) |
 | Spiral Matrix 2 | python | [practice126.py](solutions/python/practice126.py) | Incomplete Header (Note or Topic (missing)) |
 | Permutation Sequence | python | [practice127.py](solutions/python/practice127.py) | Incomplete Header (Note or Topic (missing)) |
@@ -569,8 +568,8 @@ These solutions need headers, test cases, or implementation fixes. They are idea
 | 3Sum Closest | python | [practice134.py](solutions/python/practice134.py) | Incomplete Header (Note or Topic (missing)) |
 | Remove Duplicates from Sorted Array | python | [practice135.py](solutions/python/practice135.py) | Incomplete Header (Note or Topic (missing)) |
 | Valid Parentheses | python | [practice137.py](solutions/python/practice137.py) | Incomplete Header (Note or Topic (missing)) |
-| Matrix Rotate 90deg Clockwise | python | [practice139.py](solutions/python/practice139.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
-| Longest Subarray With Sum Less Than or Equal to S | python | [practice140.py](solutions/python/practice140.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
+| Matrix Rotate 90deg Clockwise | python | [practice139.py](solutions/python/practice139.py) | Incomplete Header (Source (blank), Difficulty (unrecognized)) |
+| Longest Subarray With Sum Less Than or Equal to S | python | [practice140.py](solutions/python/practice140.py) | Incomplete Header (Source (blank), Difficulty (unrecognized)) |
 | Generate Permutations | python | [practice141.py](solutions/python/practice141.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | Next Greater Element I | python | [practice181.py](solutions/python/practice181.py) | Incomplete Header (Note or Topic (missing)) |
 | Number Complement | python | [practice182.py](solutions/python/practice182.py) | Incomplete Header (Note or Topic (missing)) |
