@@ -678,14 +678,14 @@
     "problemKey": "src:geeksforgeeks.org/dsa/reduce-a-number-to-1-by-performing-given-operations",
     "source": "https://www.geeksforgeeks.org/dsa/reduce-a-number-to-1-by-performing-given-operations/",
     "platform": "GeeksforGeeks",
-    "difficulty": "Unspecified",
-    "difficultyLabel": "",
+    "difficulty": "Medium",
+    "difficultyLabel": "Medium",
     "topics": [
       "Math",
       "Greedy"
     ],
     "note": "Greedy loop: halve even numbers; for odd numbers subtract 1, unless (n - 1) / 2 is odd and not 1, where adding 1 reaches a shorter chain of halvings",
-    "lines": 17,
+    "lines": 18,
     "hasTest": true,
     "testPath": "tests/python/test_practice105.py",
     "path": "solutions/python/practice105.py"
@@ -1055,7 +1055,7 @@
       "Simulation"
     ],
     "note": "Simulates phone keypad text input",
-    "lines": 45,
+    "lines": 46,
     "hasTest": true,
     "testPath": "tests/python/test_practice122.py",
     "path": "solutions/python/practice122.py"
@@ -1402,7 +1402,7 @@
       "Matrix"
     ],
     "note": "Rotates square matrix clockwise by 90 degrees",
-    "lines": 19,
+    "lines": 20,
     "hasTest": true,
     "testPath": "tests/python/test_practice139.py",
     "path": "solutions/python/practice139.py"
@@ -1442,7 +1442,7 @@
       "Math"
     ],
     "note": "Sliding window approach to find longest subarray with sum at most S",
-    "lines": 22,
+    "lines": 23,
     "hasTest": true,
     "testPath": "tests/python/test_practice140.py",
     "path": "solutions/python/practice140.py"
