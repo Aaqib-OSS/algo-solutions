@@ -2738,8 +2738,8 @@
       "Arrays",
       "Math"
     ],
-    "note": "Repeatedly multiplies the first occurrence of the minimum array element by the given multiplier for k operations.",
-    "lines": 21,
+    "note": "Repeatedly multiplies the first occurrence of the minimum array element by the given multiplier for k operations. (Time: O(n + k log n), Space: O(n))",
+    "lines": 30,
     "hasTest": true,
     "testPath": "tests/python/test_practice200.py",
     "path": "solutions/python/practice200.py"
