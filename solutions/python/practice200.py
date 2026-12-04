@@ -2,18 +2,27 @@
 # Source: https://leetcode.com/problems/final-array-state-after-k-multiplication-operations-i/
 # Difficulty: Easy
 # Note: Repeatedly multiplies the first occurrence of the minimum array element by the given multiplier for k operations.
+# Time: O(n + k log n), Space: O(n)
+import heapq
+
+
 class Solution(object):
     def getFinalState(self, nums, k, multiplier):
         """Multiply the first minimum element by multiplier, k times, and return nums."""
 
+        # A min-heap of (value, index) gives the smallest value in O(log n).
+        # On ties, the smaller index comes out first, so the first occurrence
+        # of the minimum is always the one that gets multiplied.
+        heap = [(value, i) for i, value in enumerate(nums)]
+        heapq.heapify(heap)
+
         for _ in range(k):
-            cur_min = min(nums)
-            for i in range(len(nums)):
-                if nums[i] == cur_min:
-                    nums[i] *= multiplier
-                    break
-        
+            value, i = heapq.heappop(heap)
+            nums[i] = value * multiplier
+            heapq.heappush(heap, (nums[i], i))
+
         return nums
+
 
 s = Solution()
 print(s.getFinalState([1, 2, 3], 3, 10)) # [10, 20, 30]
