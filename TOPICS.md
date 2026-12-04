@@ -188,7 +188,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 | Alternating Digit Sum | python | Easy | [practice30.py](solutions/python/practice30.py) | Complete |
 | Area of a Square | python | Easy (8 kyu) | [practice401.py](solutions/python/practice401.py) | Complete |
 | Calculate Alternating Digit Sum | javascript | Easy | [practice2.js](solutions/javascript/practice2.js) | Complete |
-| Calculate Alternating Digit Sum | python | Easy | [practice101.py](solutions/python/practice101.py) | Incomplete Header (Note or Topic (missing)) |
+| Calculate Alternating Digit Sum | python | Easy | [practice101.py](solutions/python/practice101.py) | Complete |
 | Clear Digits | python | Easy | [practice236.py](solutions/python/practice236.py) | Complete |
 | Clear Digits | python | Easy | [practice72.py](solutions/python/practice72.py) | Complete |
 | Clear Digits | python | Easy | [practice86.py](solutions/python/practice86.py) | Incomplete Header (Note or Topic (missing)) |
@@ -544,13 +544,12 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 ## Solutions Needing Attention
 
 These solutions need headers, test cases, or implementation fixes. They are ideal for contributor PRs.
-**Total needing attention:** 123
+**Total needing attention:** 122
 
 | Problem | Language | File | Needs |
 |---|---|---|---|
 | Group Anagrams | javascript | [practice4.js](solutions/javascript/practice4.js) | In Progress / Needs Work |
 | Merge Intervals | javascript | [practice7.js](solutions/javascript/practice7.js) | In Progress / Needs Work |
-| Calculate Alternating Digit Sum | python | [practice101.py](solutions/python/practice101.py) | Incomplete Header (Note or Topic (missing)) |
 | Calculate Percentage of Letter in String | python | [practice102.py](solutions/python/practice102.py) | Incomplete Header (Note or Topic (missing)) |
 | Multiply Two Strings | python | [practice104.py](solutions/python/practice104.py) | Incomplete Header (Note or Topic (missing)) |
 | Minimum Operations to Reduce Number to One | python | [practice105.py](solutions/python/practice105.py) | Incomplete Header (Difficulty (missing)) |
