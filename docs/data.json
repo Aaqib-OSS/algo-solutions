@@ -605,8 +605,8 @@
     "topics": [
       "Math"
     ],
-    "note": "Time: O(d), where d is the number of digits.",
-    "lines": 17,
+    "note": "Alternates addition and subtraction across digits from left to right, starting with addition. Read the digits from left to right, adding the first, subtracting the next, and continuing to alternate. For example, 521 becomes 5 - 2 + 1 = 4. (Time: O(d), where d is the number of digits.)",
+    "lines": 19,
     "hasTest": true,
     "testPath": "tests/python/test_practice101.py",
     "path": "solutions/python/practice101.py"
