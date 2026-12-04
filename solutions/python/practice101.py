@@ -1,6 +1,8 @@
 # Problem: Calculate Alternating Digit Sum
 # Source: https://leetcode.com/problems/alternating-digit-sum/
+# Topic: Math
 # Difficulty: Easy
+# Note: Alternates addition and subtraction across digits from left to right, starting with addition.
 # Read the digits from left to right, adding the first, subtracting the next,
 # and continuing to alternate. For example, 521 becomes 5 - 2 + 1 = 4.
 # Time: O(d), where d is the number of digits.
