@@ -61,6 +61,26 @@
     "path": "solutions/cpp/practice1.cpp"
   },
   {
+    "name": "practice10",
+    "language": "cpp",
+    "filename": "practice10.cpp",
+    "problem": "First Letter to Appear Twice",
+    "problemKey": "src:leetcode.com/problems/first-letter-to-appear-twice",
+    "source": "https://leetcode.com/problems/first-letter-to-appear-twice/",
+    "platform": "LeetCode",
+    "difficulty": "Easy",
+    "difficultyLabel": "Easy",
+    "topics": [
+      "Strings",
+      "Hash Table"
+    ],
+    "note": "",
+    "lines": 26,
+    "hasTest": true,
+    "testPath": "tests/cpp/test_practice10.cpp",
+    "path": "solutions/cpp/practice10.cpp"
+  },
+  {
     "name": "practice2",
     "language": "cpp",
     "filename": "practice2.cpp",
