@@ -81,7 +81,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 | Maximum Subarray | python | Medium | [practice2.py](solutions/python/practice2.py) | Complete |
 | Maximum Subarray | python | Medium | [practice338.py](solutions/python/practice338.py) | Incomplete Header (Note or Topic (missing)) |
 | Maximum subarray sum | python | Medium (5 kyu) | [practice250.py](solutions/python/practice250.py) | Complete |
-| Merge Intervals | javascript | Medium | [practice7.js](solutions/javascript/practice7.js) | In Progress / Needs Work |
+| Merge Intervals | javascript | Medium | [practice7.js](solutions/javascript/practice7.js) | Complete |
 | Merge Intervals | python | Medium | [practice130.py](solutions/python/practice130.py) | Complete |
 | Merge Intervals | python | Medium | [practice255.py](solutions/python/practice255.py) | Complete |
 | Merge Intervals | python | Medium | [practice337.py](solutions/python/practice337.py) | Incomplete Header (Note or Topic (missing)) |
@@ -544,12 +544,11 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 ## Solutions Needing Attention
 
 These solutions need headers, test cases, or implementation fixes. They are ideal for contributor PRs.
-**Total needing attention:** 120
+**Total needing attention:** 119
 
 | Problem | Language | File | Needs |
 |---|---|---|---|
 | Group Anagrams | javascript | [practice4.js](solutions/javascript/practice4.js) | In Progress / Needs Work |
-| Merge Intervals | javascript | [practice7.js](solutions/javascript/practice7.js) | In Progress / Needs Work |
 | Calculate Percentage of Letter in String | python | [practice102.py](solutions/python/practice102.py) | Incomplete Header (Note or Topic (missing)) |
 | Multiply Two Strings | python | [practice104.py](solutions/python/practice104.py) | Incomplete Header (Note or Topic (missing)) |
 | Check If All A's Appears Before All B's | python | [practice114.py](solutions/python/practice114.py) | Incomplete Header (Note or Topic (missing)) |
