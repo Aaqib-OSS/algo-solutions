@@ -88,7 +88,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 | Merge Intervals | python | Medium | [practice7.py](solutions/python/practice7.py) | Complete |
 | Minimum Average of Smallest and Largest Elements | python | Easy | [practice303.py](solutions/python/practice303.py) | Complete |
 | Minimum Distance to the Target Element | python | Easy | [practice293.py](solutions/python/practice293.py) | Complete |
-| Most Frequent Even Element | python | Easy | [practice115.py](solutions/python/practice115.py) | Incomplete Header (Note or Topic (missing)) |
+| Most Frequent Even Element | python | Easy | [practice115.py](solutions/python/practice115.py) | Complete |
 | Move Zeroes | cpp | Easy | [practice3.cpp](solutions/cpp/practice3.cpp) | Complete |
 | Next Greater Element I | python | Easy | [practice181.py](solutions/python/practice181.py) | Incomplete Header (Note or Topic (missing)) |
 | Next Greater Element I | python | Easy | [practice266.py](solutions/python/practice266.py) | Complete |
@@ -545,7 +545,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 ## Solutions Needing Attention
 
 These solutions need headers, test cases, or implementation fixes. They are ideal for contributor PRs.
-**Total needing attention:** 119
+**Total needing attention:** 118
 
 | Problem | Language | File | Needs |
 |---|---|---|---|
@@ -553,7 +553,6 @@ These solutions need headers, test cases, or implementation fixes. They are idea
 | Calculate Percentage of Letter in String | python | [practice102.py](solutions/python/practice102.py) | Incomplete Header (Note or Topic (missing)) |
 | Multiply Two Strings | python | [practice104.py](solutions/python/practice104.py) | Incomplete Header (Note or Topic (missing)) |
 | Check If All A's Appears Before All B's | python | [practice114.py](solutions/python/practice114.py) | Incomplete Header (Note or Topic (missing)) |
-| Most Frequent Even Element | python | [practice115.py](solutions/python/practice115.py) | Incomplete Header (Note or Topic (missing)) |
 | First Letter to Appear Twice | python | [practice116.py](solutions/python/practice116.py) | Incomplete Header (Note or Topic (missing)) |
 | Smallest Even Multiple | python | [practice117.py](solutions/python/practice117.py) | Incomplete Header (Note or Topic (missing)) |
 | Even Fibonacci Numbers Sum | python | [practice120.py](solutions/python/practice120.py) | Incomplete Header (Note or Topic (missing)) |
