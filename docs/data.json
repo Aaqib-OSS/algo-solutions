@@ -1393,11 +1393,11 @@
     "language": "python",
     "filename": "practice139.py",
     "problem": "Matrix Rotate 90deg Clockwise",
-    "problemKey": "title:matrix rotate 90deg clockwise",
-    "source": "",
-    "platform": "Unspecified",
-    "difficulty": "Unspecified",
-    "difficultyLabel": "",
+    "problemKey": "src:leetcode.com/problems/rotate-image",
+    "source": "https://leetcode.com/problems/rotate-image/",
+    "platform": "LeetCode",
+    "difficulty": "Medium",
+    "difficultyLabel": "Medium",
     "topics": [
       "Matrix"
     ],
