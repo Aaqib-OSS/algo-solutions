@@ -22,9 +22,9 @@ The folder structure remains language-based (`solutions/<language>/practice<n>.<
 Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFICULTY_RANKING.md)).
 
 - **Easy**: 253
-- **Medium**: 156
+- **Medium**: 157
 - **Hard**: 23
-- **Unspecified**: 38
+- **Unspecified**: 37
 
 ## Array
 
@@ -70,7 +70,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 | Longest Subarray With Sum Less Than or Equal to S | python | Unspecified | [practice140.py](solutions/python/practice140.py) | Incomplete Header (Source (blank), Difficulty (unrecognized)) |
 | Majority Element | python | Medium | [practice142.py](solutions/python/practice142.py) | Complete |
 | Matrix Diagonal Sum | python | Easy | [practice261.py](solutions/python/practice261.py) | Complete |
-| Matrix Rotate 90deg Clockwise | python | Unspecified | [practice139.py](solutions/python/practice139.py) | Incomplete Header (Source (blank), Difficulty (unrecognized)) |
+| Matrix Rotate 90deg Clockwise | python | Medium | [practice139.py](solutions/python/practice139.py) | Complete |
 | Matrix Script | python | Hard | [practice163.py](solutions/python/practice163.py) | Complete |
 | Maximum Area of Longest Diagonal Rectangle | python | Easy | [practice52.py](solutions/python/practice52.py) | Complete |
 | Maximum Area of Longest Diagonal Rectangle | python | Easy | [practice85.py](solutions/python/practice85.py) | Incomplete Header (Note or Topic (missing)) |
@@ -544,7 +544,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 ## Solutions Needing Attention
 
 These solutions need headers, test cases, or implementation fixes. They are ideal for contributor PRs.
-**Total needing attention:** 121
+**Total needing attention:** 120
 
 | Problem | Language | File | Needs |
 |---|---|---|---|
@@ -568,7 +568,6 @@ These solutions need headers, test cases, or implementation fixes. They are idea
 | 3Sum Closest | python | [practice134.py](solutions/python/practice134.py) | Incomplete Header (Note or Topic (missing)) |
 | Remove Duplicates from Sorted Array | python | [practice135.py](solutions/python/practice135.py) | Incomplete Header (Note or Topic (missing)) |
 | Valid Parentheses | python | [practice137.py](solutions/python/practice137.py) | Incomplete Header (Note or Topic (missing)) |
-| Matrix Rotate 90deg Clockwise | python | [practice139.py](solutions/python/practice139.py) | Incomplete Header (Source (blank), Difficulty (unrecognized)) |
 | Longest Subarray With Sum Less Than or Equal to S | python | [practice140.py](solutions/python/practice140.py) | Incomplete Header (Source (blank), Difficulty (unrecognized)) |
 | Generate Permutations | python | [practice141.py](solutions/python/practice141.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | Next Greater Element I | python | [practice181.py](solutions/python/practice181.py) | Incomplete Header (Note or Topic (missing)) |
