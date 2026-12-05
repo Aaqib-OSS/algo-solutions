@@ -2,7 +2,7 @@
 // Source: https://leetcode.com/problems/merge-intervals/
 // Difficulty: Medium
 // Topic: Arrays, Sorting
-// Status: IN PROGRESS
+// Status: ✅ Done
 
 function merge(intervals) {
   if (intervals.length <= 1) {
@@ -17,7 +17,7 @@ function merge(intervals) {
     const last = merged[merged.length - 1];
 
     if (current[0] <= last[1]) {
-      last[1] = current[1];
+      last[1] = Math.max(last[1], current[1]);
     } else {
       merged.push(current);
     }
@@ -25,4 +25,3 @@ function merge(intervals) {
 
   return merged;
 }
-
