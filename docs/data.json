@@ -939,8 +939,8 @@
     "topics": [
       "Hash Table"
     ],
-    "note": "",
-    "lines": 18,
+    "note": "Scan from left to right and stop at the first character whose count reaches two.",
+    "lines": 19,
     "hasTest": true,
     "testPath": "tests/python/test_practice116.py",
     "path": "solutions/python/practice116.py"
