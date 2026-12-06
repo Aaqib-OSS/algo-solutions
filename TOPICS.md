@@ -323,7 +323,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 | Find Strings Containing a Specific Character | python | Easy | [practice89.py](solutions/python/practice89.py) | Incomplete Header (Note or Topic (missing)) |
 | First Letter to Appear Twice | cpp | Easy | [practice10.cpp](solutions/cpp/practice10.cpp) | Complete |
 | First Letter to Appear Twice | python | Easy | [practice10.py](solutions/python/practice10.py) | Complete |
-| First Letter to Appear Twice | python | Easy | [practice116.py](solutions/python/practice116.py) | Incomplete Header (Note or Topic (missing)) |
+| First Letter to Appear Twice | python | Easy | [practice116.py](solutions/python/practice116.py) | Complete |
 | First Matching Character From Both Ends | python | Easy | [practice178.py](solutions/python/practice178.py) | Complete |
 | Generate Palindrome ASCII | python | Unspecified | [practice31.py](solutions/python/practice31.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | Generate Parentheses | python | Medium | [practice341.py](solutions/python/practice341.py) | Incomplete Header (Note or Topic (missing)) |
@@ -545,7 +545,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 ## Solutions Needing Attention
 
 These solutions need headers, test cases, or implementation fixes. They are ideal for contributor PRs.
-**Total needing attention:** 118
+**Total needing attention:** 117
 
 | Problem | Language | File | Needs |
 |---|---|---|---|
@@ -553,7 +553,6 @@ These solutions need headers, test cases, or implementation fixes. They are idea
 | Calculate Percentage of Letter in String | python | [practice102.py](solutions/python/practice102.py) | Incomplete Header (Note or Topic (missing)) |
 | Multiply Two Strings | python | [practice104.py](solutions/python/practice104.py) | Incomplete Header (Note or Topic (missing)) |
 | Check If All A's Appears Before All B's | python | [practice114.py](solutions/python/practice114.py) | Incomplete Header (Note or Topic (missing)) |
-| First Letter to Appear Twice | python | [practice116.py](solutions/python/practice116.py) | Incomplete Header (Note or Topic (missing)) |
 | Smallest Even Multiple | python | [practice117.py](solutions/python/practice117.py) | Incomplete Header (Note or Topic (missing)) |
 | Even Fibonacci Numbers Sum | python | [practice120.py](solutions/python/practice120.py) | Incomplete Header (Note or Topic (missing)) |
 | Keypad Phone Simulator | python | [practice122.py](solutions/python/practice122.py) | Incomplete Header (Source (blank), Difficulty (unrecognized)) |
