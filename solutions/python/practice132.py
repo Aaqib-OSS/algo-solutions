@@ -3,7 +3,7 @@
 # Difficulty: Medium
 
 def can_jump(arr):
-
+    """Return True if the last index is reachable, greedily tracking the farthest reachable index."""
     max_reach = 0
 
     for i in range(len(arr)):
