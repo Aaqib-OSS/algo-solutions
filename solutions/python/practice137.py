@@ -3,7 +3,7 @@
 # Difficulty: Easy
 
 def valid_parenthesis(s):
-
+    """Return True if s contains only correctly matched and nested bracket pairs."""
     valid = {
         '}': '{',
         ']': '[',
