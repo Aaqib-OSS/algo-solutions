@@ -21,10 +21,10 @@ The folder structure remains language-based (`solutions/<language>/practice<n>.<
 
 Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFICULTY_RANKING.md)).
 
-- **Easy**: 255
+- **Easy**: 256
 - **Medium**: 157
 - **Hard**: 23
-- **Unspecified**: 36
+- **Unspecified**: 35
 
 ## Array
 
@@ -205,7 +205,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 | Digit Power Sum | python | Easy (11%) | [practice29.py](solutions/python/practice29.py) | Complete |
 | Even Fibonacci Numbers Sum | python | Easy (1%) | [practice120.py](solutions/python/practice120.py) | Incomplete Header (Note or Topic (missing)) |
 | Fibonacci Number | python | Easy | [practice81.py](solutions/python/practice81.py) | Complete |
-| Fibonacci Sequence Generator | python | Unspecified | [practice68.py](solutions/python/practice68.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
+| Fibonacci Sequence Generator | python | Easy | [practice68.py](solutions/python/practice68.py) | Incomplete Header (Source (blank)) |
 | Find Digits | python | Easy | [practice282.py](solutions/python/practice282.py) | Complete |
 | Find Numbers with Even Number of Digits | python | Easy | [practice318.py](solutions/python/practice318.py) | Complete |
 | Find the Missing Number | python | Easy | [practice109.py](solutions/python/practice109.py) | Complete |
@@ -646,7 +646,7 @@ These solutions need headers, test cases, or implementation fixes. They are idea
 | String Split Check | python | [practice57.py](solutions/python/practice57.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | Frequency Counter | python | [practice65.py](solutions/python/practice65.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | Filter Strings by Substring | python | [practice67.py](solutions/python/practice67.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
-| Fibonacci Sequence Generator | python | [practice68.py](solutions/python/practice68.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
+| Fibonacci Sequence Generator | python | [practice68.py](solutions/python/practice68.py) | Incomplete Header (Source (blank)) |
 | String Jump Decoder | python | [practice69.py](solutions/python/practice69.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | Most Frequent Even Number | python | [practice70.py](solutions/python/practice70.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | Time Limit Validator | python | [practice77.py](solutions/python/practice77.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
