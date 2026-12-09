@@ -644,8 +644,8 @@
     "topics": [
       "Strings"
     ],
-    "note": "",
-    "lines": 29,
+    "note": "Counts case-insensitive occurrences of the target character and returns the floored percentage. (Time: O(n), where n is the length of the string.)",
+    "lines": 32,
     "hasTest": true,
     "testPath": "tests/python/test_practice102.py",
     "path": "solutions/python/practice102.py"
