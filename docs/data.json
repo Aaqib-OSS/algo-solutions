@@ -568,7 +568,7 @@
       "Backtracking"
     ],
     "note": "",
-    "lines": 121,
+    "lines": 117,
     "hasTest": true,
     "testPath": "tests/python/test_practice1.py",
     "path": "solutions/python/practice1.py"
