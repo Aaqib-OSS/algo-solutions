@@ -1,5 +1,6 @@
 # Problem: Fibonacci Sequence Generator
-# Source: 
+# Source: https://www.hackerrank.com/challenges/fibonacci-numbers/problem
+# Difficulty: Easy
 # Note: Solves the Fibonacci Sequence Generator problem
 # Description:
 # Generate the first n Fibonacci numbers starting from 0 and 1.
