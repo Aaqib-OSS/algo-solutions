@@ -1,5 +1,6 @@
 # Problem: Fibonacci Sequence Generator
 # Source: 
+# Difficulty: Easy
 # Note: Solves the Fibonacci Sequence Generator problem
 # Description:
 # Generate the first n Fibonacci numbers starting from 0 and 1.
@@ -14,6 +15,7 @@
 # Status: ✅ SOLVED
 
 def generate_fibonacci(n):
+    """Return the first n Fibonacci numbers starting from 0 and 1."""
     if n <= 0:
         return []
     elif n == 1:
