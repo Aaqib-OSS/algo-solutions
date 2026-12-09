@@ -4,6 +4,7 @@
 # Note: Finds numbers equal to a power of their own digit sum and returns the nth number in sorted order.
 
 def pow_sum_dig_term(n):
+    """Return the nth number equal to a power of its own digit sum in sorted order."""
     arr = []
     
     for i in range(2, 9 * len(str(n)) + 1):
