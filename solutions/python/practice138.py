@@ -4,8 +4,7 @@
 # Note: Calculates the difference between digit sums before and after replacing 7 with 1 in concatenated ASCII codes. 
 
 def calc(x):
-    
-"""Return the digit-sum difference after replacing '7' with '1' in ASCII codes."""
+    """Return the digit-sum difference after replacing '7' with '1' in ASCII codes."""
 
     total1 = ''.join(map(str, [ord(c) for c in x]))
     return int(sum(map(int, total1))) - int(sum(map(int,total1.replace('7', '1'))))
