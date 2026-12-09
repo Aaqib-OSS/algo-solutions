@@ -32,10 +32,6 @@
 def totalNQueens(n):
     """Return the number of ways to place n non-attacking queens on an n x n board."""
     def is_safe(board, row, col):
-        # Check row
-        for j in range(n):
-            if board[row][j] == 'Q':
-                return False
 
         # Check column
         for i in range(n):
@@ -95,8 +91,8 @@ def totalNQueens(n):
 
 def totalNQueens(n):
     """Count valid n-queens placements using column and diagonal bitmasks."""
-    if n < 0:
-        raise ValueError("n must be non-negative")
+    if n < 1:
+        raise ValueError("n must satisfy 1 <= n <= 9")
 
     full_mask = (1 << n) - 1
 
@@ -112,7 +108,7 @@ def totalNQueens(n):
             available ^= position
             count += backtrack(
                 columns | position,
-                ((diagonals_left | position) << 1) & full_mask,
+                ((diagonals_left | position) << 1),
                 (diagonals_right | position) >> 1,
             )
 
