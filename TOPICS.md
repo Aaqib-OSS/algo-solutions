@@ -299,7 +299,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 | Buddy Strings Challenge | python | Easy | [practice107.py](solutions/python/practice107.py) | Complete |
 | Build Tower | python | Medium (6 kyu) | [practice432.py](solutions/python/practice432.py) | Complete |
 | Calculate Digit Sum of a String | haskell | Easy | [practice1.hs](solutions/haskell/practice1.hs) | Complete |
-| Calculate Percentage of Letter in String | python | Easy | [practice102.py](solutions/python/practice102.py) | Incomplete Header (Note or Topic (missing)) |
+| Calculate Percentage of Letter in String | python | Easy | [practice102.py](solutions/python/practice102.py) | Complete |
 | CamelCase | python | Easy | [practice382.py](solutions/python/practice382.py) | Incomplete Header (Note or Topic (missing)) |
 | Character Frequency Counter | python | Unspecified | [practice415.py](solutions/python/practice415.py) | Incomplete Header (Difficulty (missing), Note or Topic (missing)) |
 | Character Percentage in String | python | Easy | [practice43.py](solutions/python/practice43.py) | Complete |
@@ -545,12 +545,11 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 ## Solutions Needing Attention
 
 These solutions need headers, test cases, or implementation fixes. They are ideal for contributor PRs.
-**Total needing attention:** 116
+**Total needing attention:** 115
 
 | Problem | Language | File | Needs |
 |---|---|---|---|
 | Group Anagrams | javascript | [practice4.js](solutions/javascript/practice4.js) | In Progress / Needs Work |
-| Calculate Percentage of Letter in String | python | [practice102.py](solutions/python/practice102.py) | Incomplete Header (Note or Topic (missing)) |
 | Multiply Two Strings | python | [practice104.py](solutions/python/practice104.py) | Incomplete Header (Note or Topic (missing)) |
 | Check If All A's Appears Before All B's | python | [practice114.py](solutions/python/practice114.py) | Incomplete Header (Note or Topic (missing)) |
 | Smallest Even Multiple | python | [practice117.py](solutions/python/practice117.py) | Incomplete Header (Note or Topic (missing)) |
