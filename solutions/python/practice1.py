@@ -91,7 +91,7 @@ def totalNQueens(n):
 
 def totalNQueens(n):
     """Count valid n-queens placements using column and diagonal bitmasks."""
-        if n < 1:
+    if n < 1:
         raise ValueError("n must satisfy 1 <= n <= 9")
 
     full_mask = (1 << n) - 1
