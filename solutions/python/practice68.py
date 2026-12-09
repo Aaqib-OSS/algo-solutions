@@ -14,6 +14,7 @@
 # Status: ✅ SOLVED
 
 def generate_fibonacci(n):
+    """Return the first n Fibonacci numbers starting from 0 and 1."""
     if n <= 0:
         return []
     elif n == 1:
