@@ -1,5 +1,6 @@
 # Problem: Sum of Multiples of 3 and 5
-# Source: 
+# Source: https://projecteuler.net/problem=1
+# Difficulty: Easy
 # Note: Solves the Sum of Multiples of 3 and 5 problem
 # Description:
 # Given a limit n, find the sum of all numbers from 0 to n-1 that are multiples of 3 or 5.
