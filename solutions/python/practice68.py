@@ -1,5 +1,5 @@
 # Problem: Fibonacci Sequence Generator
-# Source: https://www.hackerrank.com/challenges/fibonacci-numbers/problem
+# Source: 
 # Difficulty: Easy
 # Note: Solves the Fibonacci Sequence Generator problem
 # Description:
