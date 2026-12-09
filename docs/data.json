@@ -8405,14 +8405,14 @@
     "problemKey": "title:fibonacci sequence generator",
     "source": "",
     "platform": "Unspecified",
-    "difficulty": "Unspecified",
-    "difficultyLabel": "",
+    "difficulty": "Easy",
+    "difficultyLabel": "Easy",
     "topics": [
       "Dynamic Programming",
       "Math"
     ],
     "note": "Solves the Fibonacci Sequence Generator problem Description: Generate the first n Fibonacci numbers starting from 0 and 1. Each number in the sequence is the sum of the two preceding ones.",
-    "lines": 28,
+    "lines": 30,
     "hasTest": true,
     "testPath": "tests/python/test_practice68.py",
     "path": "solutions/python/practice68.py"
