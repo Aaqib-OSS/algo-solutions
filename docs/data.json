@@ -4654,7 +4654,7 @@
       "Math"
     ],
     "note": "Finds numbers equal to a power of their own digit sum and returns the nth number in sorted order.",
-    "lines": 16,
+    "lines": 17,
     "hasTest": true,
     "testPath": "tests/python/test_practice29.py",
     "path": "solutions/python/practice29.py"
