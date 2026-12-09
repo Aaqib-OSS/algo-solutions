@@ -21,10 +21,10 @@ The folder structure remains language-based (`solutions/<language>/practice<n>.<
 
 Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFICULTY_RANKING.md)).
 
-- **Easy**: 254
+- **Easy**: 255
 - **Medium**: 157
 - **Hard**: 23
-- **Unspecified**: 37
+- **Unspecified**: 36
 
 ## Array
 
@@ -257,7 +257,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 | Sum of Even and Odd Numbers | python | Unspecified | [practice419.py](solutions/python/practice419.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | Sum of Multiples | python | Easy | [practice185.py](solutions/python/practice185.py) | Complete |
 | Sum of Multiples | python | Easy | [practice66.py](solutions/python/practice66.py) | Complete |
-| Sum of Multiples of 3 and 5 | python | Unspecified | [practice42.py](solutions/python/practice42.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
+| Sum of Multiples of 3 and 5 | python | Easy | [practice42.py](solutions/python/practice42.py) | Complete |
 | Sum of Multiples of 3, 5, or 7 | python | Easy | [practice88.py](solutions/python/practice88.py) | Incomplete Header (Note or Topic (missing)) |
 | Sum of Odd Cubed Numbers | python | Easy (7 kyu) | [practice222.py](solutions/python/practice222.py) | Complete |
 | Sum of Ones in Binary | python | Unspecified | [practice25.py](solutions/python/practice25.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
@@ -545,7 +545,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 ## Solutions Needing Attention
 
 These solutions need headers, test cases, or implementation fixes. They are ideal for contributor PRs.
-**Total needing attention:** 117
+**Total needing attention:** 116
 
 | Problem | Language | File | Needs |
 |---|---|---|---|
@@ -639,7 +639,6 @@ These solutions need headers, test cases, or implementation fixes. They are idea
 | Palindrome Number | python | [practice417.py](solutions/python/practice417.py) | Incomplete Header (Note or Topic (missing)) |
 | Rank Records | python | [practice418.py](solutions/python/practice418.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | Sum of Even and Odd Numbers | python | [practice419.py](solutions/python/practice419.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
-| Sum of Multiples of 3 and 5 | python | [practice42.py](solutions/python/practice42.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | Rotate List by N Steps | python | [practice47.py](solutions/python/practice47.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | String Unscrambling | python | [practice48.py](solutions/python/practice48.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | Singly Linked List Implementation | python | [practice49.py](solutions/python/practice49.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
