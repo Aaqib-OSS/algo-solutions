@@ -1403,7 +1403,7 @@
       "General"
     ],
     "note": "Calculates the difference between digit sums before and after replacing 7 with 1 in concatenated ASCII codes.",
-    "lines": 10,
+    "lines": 13,
     "hasTest": true,
     "testPath": "tests/python/test_practice138.py",
     "path": "solutions/python/practice138.py"
