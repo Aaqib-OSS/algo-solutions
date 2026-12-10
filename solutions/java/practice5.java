@@ -3,7 +3,7 @@
 // Difficulty: Easy
 // Topic: Binary Search, Arrays
 // Time Complexity: O(log n)
-
+// Status: ✅ Done
 class Solution {
     public int search(int[] nums, int target) {
         int left = 0;
