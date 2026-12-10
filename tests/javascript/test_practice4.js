@@ -1,4 +1,3 @@
-// Note: solutions/javascript/practice4.js is currently marked IN PROGRESS.
 const assert = require("assert");
 const fs = require("fs");
 const path = require("path");
@@ -17,6 +16,10 @@ assert.deepStrictEqual(
   normalize([["bat"], ["nat", "tan"], ["ate", "eat", "tea"]])
 );
 assert.deepStrictEqual(groupAnagrams([""]), [[""]]);
+assert.deepStrictEqual(groupAnagrams(["", ""]), [["", ""]]);
+// every word of a group is kept, in input order, and groups appear in first-seen order
+assert.deepStrictEqual(groupAnagrams(["abc", "x", "cab", "bca", "x"]), [["abc", "cab", "bca"], ["x", "x"]]);
+assert.deepStrictEqual(groupAnagrams([]), []);
 assert.deepStrictEqual(groupAnagrams(["a"]), [["a"]]);
 
 console.log("practice4 Group Anagrams: all cases passed");

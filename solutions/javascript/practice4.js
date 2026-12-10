@@ -2,7 +2,7 @@
 // Source: https://leetcode.com/problems/group-anagrams/
 // Difficulty: Medium
 // Topic: Hash Table, String
-// Status: IN PROGRESS
+// Status: ✅ Done
 
 function groupAnagrams(strs) {
   const groups = new Map();
@@ -13,7 +13,7 @@ function groupAnagrams(strs) {
     if (!groups.has(key)) {
       groups.set(key, [str]);
     } else {
-      groups.set(key, [str]);
+      groups.get(key).push(str);
     }
   }
 
