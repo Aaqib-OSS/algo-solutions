@@ -327,7 +327,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 | First Matching Character From Both Ends | python | Easy | [practice178.py](solutions/python/practice178.py) | Complete |
 | Generate Palindrome ASCII | python | Unspecified | [practice31.py](solutions/python/practice31.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | Generate Parentheses | python | Medium | [practice341.py](solutions/python/practice341.py) | Incomplete Header (Note or Topic (missing)) |
-| Group Anagrams | javascript | Medium | [practice4.js](solutions/javascript/practice4.js) | In Progress / Needs Work |
+| Group Anagrams | javascript | Medium | [practice4.js](solutions/javascript/practice4.js) | Complete |
 | Group Anagrams | python | Medium | [practice314.py](solutions/python/practice314.py) | Complete |
 | Integer to Roman | python | Medium | [practice26.py](solutions/python/practice26.py) | Complete |
 | Integer to Roman | python | Medium | [practice398.py](solutions/python/practice398.py) | Incomplete Header (Note or Topic (missing)) |
@@ -545,11 +545,10 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 ## Solutions Needing Attention
 
 These solutions need headers, test cases, or implementation fixes. They are ideal for contributor PRs.
-**Total needing attention:** 115
+**Total needing attention:** 114
 
 | Problem | Language | File | Needs |
 |---|---|---|---|
-| Group Anagrams | javascript | [practice4.js](solutions/javascript/practice4.js) | In Progress / Needs Work |
 | Multiply Two Strings | python | [practice104.py](solutions/python/practice104.py) | Incomplete Header (Note or Topic (missing)) |
 | Check If All A's Appears Before All B's | python | [practice114.py](solutions/python/practice114.py) | Incomplete Header (Note or Topic (missing)) |
 | Smallest Even Multiple | python | [practice117.py](solutions/python/practice117.py) | Incomplete Header (Note or Topic (missing)) |
