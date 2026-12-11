@@ -17,6 +17,7 @@
 # Status: ✅ SOLVED
 
 def longestCommonPrefix(strs):
+    """Return the longest common prefix shared by all strings in strs."""
     if not strs:
         return ""
     
