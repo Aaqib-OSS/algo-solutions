@@ -7772,7 +7772,7 @@
       "Strings"
     ],
     "note": "",
-    "lines": 18,
+    "lines": 19,
     "hasTest": true,
     "testPath": "tests/python/test_practice434.py",
     "path": "solutions/python/practice434.py"
