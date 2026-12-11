@@ -7223,7 +7223,7 @@
       "Stack & Queue"
     ],
     "note": "Use a stack to match each closing bracket with the latest unmatched opening bracket (Time: O(n), Space: O(n))",
-    "lines": 18,
+    "lines": 19,
     "hasTest": true,
     "testPath": "tests/python/test_practice409.py",
     "path": "solutions/python/practice409.py"
