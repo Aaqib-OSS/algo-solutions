@@ -4,6 +4,7 @@
 # Topic: Math, String
 
 def sun_angle(time):
+    """Return the sun angle in degrees for 06:00–18:00, or a nighttime message."""
     h, m = map(int, time.split(":"))
     total_minutes = h * 60 + m
 
