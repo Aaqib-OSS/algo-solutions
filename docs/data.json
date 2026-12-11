@@ -8044,7 +8044,7 @@
       "Strings"
     ],
     "note": "Solves the Longest Common Prefix problem Description: Write a function to find the longest common prefix string amongst an array of strings. If there is no common prefix, return an empty string \"\".",
-    "lines": 44,
+    "lines": 45,
     "hasTest": true,
     "testPath": "tests/python/test_practice50.py",
     "path": "solutions/python/practice50.py"
