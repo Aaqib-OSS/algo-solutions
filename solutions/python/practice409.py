@@ -5,6 +5,7 @@
 # Time: O(n), Space: O(n)
 
 def is_valid(s):
+    """Checks that parentheses are placed correctly"""
     matching_open = {")": "(", "]": "[", "}": "{"}
     stack = []
 
