@@ -1,5 +1,6 @@
 # Problem: Pair of Gloves
-# Source:
+# Source: https://www.codewars.com/kata/58235a167a8cb37e1a0000db
+# Difficulty: 6 kyu
 # Note: Counts matching pairs of gloves by color
 from collections import Counter
 def number_of_pairs(gloves):
