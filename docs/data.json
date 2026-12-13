@@ -3624,7 +3624,7 @@
       "Arrays"
     ],
     "note": "Finds the lowest index where the sum of elements to the left equals the sum of elements to the right.",
-    "lines": 20,
+    "lines": 21,
     "hasTest": true,
     "testPath": "tests/python/test_practice24.py",
     "path": "solutions/python/practice24.py"
