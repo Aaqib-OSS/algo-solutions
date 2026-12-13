@@ -26,6 +26,7 @@
 
 class Solution(object):
     def intToRoman(self, num):
+        """Convert an integer between 1 and 3999 to its Roman numeral string."""
         # Define the mapping of integers to roman numerals
         roman_map = [
             (1000, 'M'),
