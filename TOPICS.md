@@ -21,10 +21,10 @@ The folder structure remains language-based (`solutions/<language>/practice<n>.<
 
 Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFICULTY_RANKING.md)).
 
-- **Easy**: 257
-- **Medium**: 157
+- **Easy**: 258
+- **Medium**: 158
 - **Hard**: 23
-- **Unspecified**: 35
+- **Unspecified**: 33
 
 ## Array
 
@@ -505,7 +505,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 | N-Queens II (count solutions) | python | Hard | [practice1.py](solutions/python/practice1.py) | Complete |
 | Nearest Value | python | Easy (Elementary+) | [practice74.py](solutions/python/practice74.py) | Complete |
 | Not In Place | python | Unspecified | [practice308.py](solutions/python/practice308.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
-| Pair of Gloves | python | Unspecified | [practice385.py](solutions/python/practice385.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
+| Pair of Gloves | python | Medium (6 kyu) | [practice385.py](solutions/python/practice385.py) | Complete |
 | Permutation Sequence | python | Hard | [practice127.py](solutions/python/practice127.py) | Incomplete Header (Note or Topic (missing)) |
 | Permutation Sequence | python | Hard | [practice13.py](solutions/python/practice13.py) | Complete |
 | Persistent Bugger. | python | Medium (6 kyu) | [practice75.py](solutions/python/practice75.py) | Complete |
@@ -525,7 +525,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 | So Many Permutations! | python | Hard (4 kyu) | [practice402.py](solutions/python/practice402.py) | Complete |
 | Stressful Subject | python | Easy (Simple) | [practice227.py](solutions/python/practice227.py) | Incomplete Header (Note or Topic (missing)) |
 | Strip Comments | python | Hard (4 kyu) | [practice388.py](solutions/python/practice388.py) | Incomplete Header (Note or Topic (missing)) |
-| The Highest Building | python | Unspecified | [practice394.py](solutions/python/practice394.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
+| The Highest Building | python | Easy (Elementary+) | [practice394.py](solutions/python/practice394.py) | Complete |
 | The Hurdle Race | python | Easy | [practice292.py](solutions/python/practice292.py) | Complete |
 | The Minion Game | python | Medium | [practice280.py](solutions/python/practice280.py) | Complete |
 | The Solar System - Lost Moons | python | Medium (6 kyu) | [practice228.py](solutions/python/practice228.py) | Complete |
@@ -546,7 +546,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 ## Solutions Needing Attention
 
 These solutions need headers, test cases, or implementation fixes. They are ideal for contributor PRs.
-**Total needing attention:** 114
+**Total needing attention:** 112
 
 | Problem | Language | File | Needs |
 |---|---|---|---|
@@ -618,13 +618,11 @@ These solutions need headers, test cases, or implementation fixes. They are idea
 | Spiral Matrix | python | [practice379.py](solutions/python/practice379.py) | Incomplete Header (Note or Topic (missing)) |
 | CamelCase | python | [practice382.py](solutions/python/practice382.py) | Incomplete Header (Note or Topic (missing)) |
 | Counting Sort 1 | python | [practice384.py](solutions/python/practice384.py) | Incomplete Header (Note or Topic (missing)) |
-| Pair of Gloves | python | [practice385.py](solutions/python/practice385.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | Strip Comments | python | [practice388.py](solutions/python/practice388.py) | Incomplete Header (Note or Topic (missing)) |
 | Next bigger number with the same digits | python | [practice389.py](solutions/python/practice389.py) | Incomplete Header (Note or Topic (missing)) |
 | Count IP Addresses | python | [practice390.py](solutions/python/practice390.py) | Incomplete Header (Note or Topic (missing)) |
 | Most frequently used words in a text | python | [practice391.py](solutions/python/practice391.py) | Incomplete Header (Note or Topic (missing)) |
 | Tic-Tac-Toe Checker | python | [practice393.py](solutions/python/practice393.py) | Incomplete Header (Note or Topic (missing)) |
-| The Highest Building | python | [practice394.py](solutions/python/practice394.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | Cookies | python | [practice395.py](solutions/python/practice395.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | Combination Sum | python | [practice397.py](solutions/python/practice397.py) | Incomplete Header (Note or Topic (missing)) |
 | Integer to Roman | python | [practice398.py](solutions/python/practice398.py) | Incomplete Header (Note or Topic (missing)) |
