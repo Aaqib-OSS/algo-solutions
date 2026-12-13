@@ -4692,7 +4692,7 @@
       "Sorting"
     ],
     "note": "Returns the middle value of an odd-sized array after sorting, using Python's statistics module.",
-    "lines": 7,
+    "lines": 8,
     "hasTest": true,
     "testPath": "tests/python/test_practice290.py",
     "path": "solutions/python/practice290.py"
