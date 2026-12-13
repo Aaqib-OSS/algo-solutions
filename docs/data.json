@@ -416,6 +416,26 @@
     "path": "solutions/java/practice8.java"
   },
   {
+    "name": "practice9",
+    "language": "java",
+    "filename": "practice9.java",
+    "problem": "Clear Digits",
+    "problemKey": "src:leetcode.com/problems/clear-digits",
+    "source": "https://leetcode.com/problems/clear-digits/",
+    "platform": "LeetCode",
+    "difficulty": "Easy",
+    "difficultyLabel": "Easy",
+    "topics": [
+      "Strings",
+      "Stack & Queue"
+    ],
+    "note": "",
+    "lines": 22,
+    "hasTest": true,
+    "testPath": "tests/java/test_practice9.java",
+    "path": "solutions/java/practice9.java"
+  },
+  {
     "name": "practice1",
     "language": "javascript",
     "filename": "practice1.js",
