@@ -4482,7 +4482,7 @@
       "General"
     ],
     "note": "Solves the Reverse Integer problem Description: Given a 32-bit signed integer, reverse digits of an integer. If reversing x causes the value to go outside the signed 32-bit integer range [-2^31, 2^31 - 1], then return 0.",
-    "lines": 51,
+    "lines": 52,
     "hasTest": true,
     "testPath": "tests/python/test_practice28.py",
     "path": "solutions/python/practice28.py"
