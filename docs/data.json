@@ -4053,7 +4053,7 @@
       "Strings"
     ],
     "note": "Greedy mapping of values to Roman numeral symbols",
-    "lines": 56,
+    "lines": 57,
     "hasTest": true,
     "testPath": "tests/python/test_practice26.py",
     "path": "solutions/python/practice26.py"
