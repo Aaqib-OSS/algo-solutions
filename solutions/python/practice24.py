@@ -5,6 +5,7 @@
 
 from math import floor
 def find_even_index(arr):
+    """Return the lowest index where left and right array sums are equal, or -1."""
     num = floor(len(arr) / 2)
     
     for i in range(num, 1, -1):
