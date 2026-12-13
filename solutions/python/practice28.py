@@ -18,6 +18,7 @@
 import math
 
 def reverseN(n: int):
+    """Reverse the digits of a 32-bit signed integer, returning 0 on overflow."""
     if n == 0:
         return 0
         
