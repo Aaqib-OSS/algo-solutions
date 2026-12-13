@@ -4,4 +4,5 @@
 # Note: Returns the middle value of an odd-sized array after sorting, using Python's statistics module.
 import statistics
 def findMedian(arr):
+    """Return the median of the numbers in arr."""
     return statistics.median(arr)
