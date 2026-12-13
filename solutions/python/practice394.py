@@ -1,5 +1,6 @@
 # Problem: The Highest Building
-# Source:
+# Source: https://py.checkio.org/en/mission/the-highest-building/
+# Difficulty: Elementary+
 # Note: Determines building with highest height
 def highest_building(buildings: list[list[int]]) -> list[int]:
     
