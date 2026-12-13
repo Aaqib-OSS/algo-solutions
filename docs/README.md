@@ -35,7 +35,7 @@ python3 .github/scripts/generate-index.py
 
 ## Topic and Note Metadata
 
-Add `Problem`, `Source`, and `Topic` or `Note` headers at the top of each solution file:
+Add `Problem`, `Source`, and `Topics` or `Note` headers at the top of each solution file:
 
 ```python
 # Problem: Two Sum
