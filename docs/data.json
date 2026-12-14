@@ -1830,7 +1830,7 @@
       "Math"
     ],
     "note": "Sum each prefix slice to build the running sums.",
-    "lines": 15,
+    "lines": 16,
     "hasTest": true,
     "testPath": "tests/python/test_practice154.py",
     "path": "solutions/python/practice154.py"
