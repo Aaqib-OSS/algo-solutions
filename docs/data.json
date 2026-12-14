@@ -594,6 +594,26 @@
     "path": "solutions/javascript/practice7.js"
   },
   {
+    "name": "practice8",
+    "language": "javascript",
+    "filename": "practice8.js",
+    "problem": "Valid Anagram",
+    "problemKey": "src:leetcode.com/problems/valid-anagram",
+    "source": "https://leetcode.com/problems/valid-anagram/",
+    "platform": "LeetCode",
+    "difficulty": "Easy",
+    "difficultyLabel": "Easy",
+    "topics": [
+      "Hash Table",
+      "Strings"
+    ],
+    "note": "Time: O(n), Space: O(n)",
+    "lines": 33,
+    "hasTest": true,
+    "testPath": "tests/javascript/test_practice8.js",
+    "path": "solutions/javascript/practice8.js"
+  },
+  {
     "name": "practice1",
     "language": "php",
     "filename": "practice1.php",
