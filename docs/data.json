@@ -100,6 +100,26 @@
     "path": "solutions/cpp/practice11.cpp"
   },
   {
+    "name": "practice12",
+    "language": "cpp",
+    "filename": "practice12.cpp",
+    "problem": "Maximum Subarray",
+    "problemKey": "src:leetcode.com/problems/maximum-subarray",
+    "source": "https://leetcode.com/problems/maximum-subarray/",
+    "platform": "LeetCode",
+    "difficulty": "Medium",
+    "difficultyLabel": "Medium",
+    "topics": [
+      "Arrays",
+      "Dynamic Programming"
+    ],
+    "note": "",
+    "lines": 32,
+    "hasTest": true,
+    "testPath": "tests/cpp/test_practice12.cpp",
+    "path": "solutions/cpp/practice12.cpp"
+  },
+  {
     "name": "practice2",
     "language": "cpp",
     "filename": "practice2.cpp",
