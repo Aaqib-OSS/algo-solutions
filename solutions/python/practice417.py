@@ -4,6 +4,7 @@
 
 
 def is_palindrome(value):
+    """Return True when value reads the same forwards and backwards."""
     if isinstance(value, bool):
         return False
 
