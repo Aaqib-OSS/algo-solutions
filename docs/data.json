@@ -7456,7 +7456,7 @@
       "Math"
     ],
     "note": "",
-    "lines": 21,
+    "lines": 22,
     "hasTest": true,
     "testPath": "tests/python/test_practice417.py",
     "path": "solutions/python/practice417.py"
