@@ -5,6 +5,7 @@
 
 class Solution(object):
     def runningSum(self, nums):
+        """Return a list containing the running prefix sums of nums."""
         res = []
         for i in range(1, len(nums) + 1):
             print(nums[:i])
