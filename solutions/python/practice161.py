@@ -5,6 +5,7 @@
 
 class Solution(object):
     def findClosest(self, x, y, z):
+        """Return the person closer to z, returning 1 for x and 2 for y."""
         if abs(x - z) == abs(y - z):
             return 0
         elif abs(x - z) > abs(y - z):
