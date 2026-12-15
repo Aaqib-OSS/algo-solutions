@@ -10,7 +10,7 @@ class ListNode(object):
 
 class Solution(object):
     def insertGreatestCommonDivisors(self, head):
-        
+        """Insert nodes with the GCD of adjacent nodes into the linked list."""
         cur = head
         import math
         while cur and cur.next:
