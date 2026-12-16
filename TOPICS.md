@@ -125,7 +125,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 | Sort an array of 0s, 1s and 2s without using any sorting algorithm. | python | Medium | [practice335.py](solutions/python/practice335.py) | Incomplete Header (Note or Topic (missing)) |
 | Sort Array by Increasing Frequency | python | Easy | [practice399.py](solutions/python/practice399.py) | Incomplete Header (Note or Topic (missing)) |
 | Sort arrays - 1 | python | Easy (7 kyu) | [practice376.py](solutions/python/practice376.py) | Complete |
-| Spiral Matrix | python | Medium | [practice131.py](solutions/python/practice131.py) | Incomplete Header (Note or Topic (missing)) |
+| Spiral Matrix | python | Medium | [practice131.py](solutions/python/practice131.py) | Complete |
 | Spiral Matrix | python | Medium | [practice379.py](solutions/python/practice379.py) | Incomplete Header (Note or Topic (missing)) |
 | Spiral Matrix | python | Medium | [practice5.py](solutions/python/practice5.py) | Complete |
 | Spiral Matrix 2 | python | Medium | [practice126.py](solutions/python/practice126.py) | Complete |
@@ -551,14 +551,13 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 ## Solutions Needing Attention
 
 These solutions need headers, test cases, or implementation fixes. They are ideal for contributor PRs.
-**Total needing attention:** 105
+**Total needing attention:** 104
 
 | Problem | Language | File | Needs |
 |---|---|---|---|
 | Keypad Phone Simulator | python | [practice122.py](solutions/python/practice122.py) | Incomplete Header (Source (blank), Difficulty (unrecognized)) |
 | Permutation Sequence | python | [practice127.py](solutions/python/practice127.py) | Incomplete Header (Note or Topic (missing)) |
 | Insert Interval | python | [practice129.py](solutions/python/practice129.py) | Incomplete Header (Note or Topic (missing)) |
-| Spiral Matrix | python | [practice131.py](solutions/python/practice131.py) | Incomplete Header (Note or Topic (missing)) |
 | Jump Game | python | [practice132.py](solutions/python/practice132.py) | Incomplete Header (Note or Topic (missing)) |
 | Longest Substring Without Repeating Characters | python | [practice133.py](solutions/python/practice133.py) | Incomplete Header (Note or Topic (missing)) |
 | 3Sum Closest | python | [practice134.py](solutions/python/practice134.py) | Incomplete Header (Note or Topic (missing)) |
