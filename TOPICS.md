@@ -355,7 +355,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 | Mumbling | python | Easy (7 kyu) | [practice438.py](solutions/python/practice438.py) | Complete |
 | Number of Lines To Write String | python | Easy | [practice276.py](solutions/python/practice276.py) | Complete |
 | Palindrome Number | python | Easy | [practice17.py](solutions/python/practice17.py) | Complete |
-| Palindrome Number | python | Easy | [practice417.py](solutions/python/practice417.py) | Incomplete Header (Note or Topic (missing)) |
+| Palindrome Number | python | Easy | [practice417.py](solutions/python/practice417.py) | Complete |
 | Permutation Difference between Two Strings | python | Easy | [practice147.py](solutions/python/practice147.py) | Complete |
 | Remove Outermost Parentheses | python | Easy | [practice164.py](solutions/python/practice164.py) | Complete |
 | Remove the parentheses | python | Medium (6 kyu) | [practice420.py](solutions/python/practice420.py) | Complete |
@@ -549,7 +549,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 ## Solutions Needing Attention
 
 These solutions need headers, test cases, or implementation fixes. They are ideal for contributor PRs.
-**Total needing attention:** 109
+**Total needing attention:** 108
 
 | Problem | Language | File | Needs |
 |---|---|---|---|
@@ -633,7 +633,6 @@ These solutions need headers, test cases, or implementation fixes. They are idea
 | Word Ladder | python | [practice407.py](solutions/python/practice407.py) | Incomplete Header (Note or Topic (missing)) |
 | Character Frequency Counter | python | [practice415.py](solutions/python/practice415.py) | Incomplete Header (Difficulty (missing), Note or Topic (missing)) |
 | Second Largest Distinct Number | python | [practice416.py](solutions/python/practice416.py) | Incomplete Header (Note or Topic (missing)) |
-| Palindrome Number | python | [practice417.py](solutions/python/practice417.py) | Incomplete Header (Note or Topic (missing)) |
 | Rank Records | python | [practice418.py](solutions/python/practice418.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | Sum of Even and Odd Numbers | python | [practice419.py](solutions/python/practice419.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | Rotate List by N Steps | python | [practice47.py](solutions/python/practice47.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
