@@ -9233,5 +9233,25 @@
     "hasTest": true,
     "testPath": "tests/typescript/test_practice3.ts",
     "path": "solutions/typescript/practice3.ts"
+  },
+  {
+    "name": "practice4",
+    "language": "typescript",
+    "filename": "practice4.ts",
+    "problem": "Container With Most Water",
+    "problemKey": "src:leetcode.com/problems/container-with-most-water",
+    "source": "https://leetcode.com/problems/container-with-most-water/",
+    "platform": "LeetCode",
+    "difficulty": "Medium",
+    "difficultyLabel": "Medium",
+    "topics": [
+      "Arrays",
+      "Two Pointers"
+    ],
+    "note": "Time: O(n), Space: O(1)",
+    "lines": 24,
+    "hasTest": true,
+    "testPath": "tests/typescript/test_practice4.ts",
+    "path": "solutions/typescript/practice4.ts"
   }
 ]
