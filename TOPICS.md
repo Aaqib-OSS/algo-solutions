@@ -183,7 +183,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 | Problem | Language | Difficulty | File | Status |
 |---|---|---|---|---|
 | 10,001st Prime | python | Easy (1%) | [practice73.py](solutions/python/practice73.py) | Complete |
-| 1000-digit Fibonacci Number | python | Easy (5%) | [practice123.py](solutions/python/practice123.py) | Incomplete Header (Note or Topic (missing)) |
+| 1000-digit Fibonacci Number | python | Easy (5%) | [practice123.py](solutions/python/practice123.py) | Complete |
 | 4Sum | python | Medium | [practice224.py](solutions/python/practice224.py) | Complete |
 | A Number After a Double Reversal | python | Easy | [practice100.py](solutions/python/practice100.py) | Complete |
 | Add Two Numbers | python | Medium | [practice125.py](solutions/python/practice125.py) | Complete |
@@ -551,12 +551,11 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 ## Solutions Needing Attention
 
 These solutions need headers, test cases, or implementation fixes. They are ideal for contributor PRs.
-**Total needing attention:** 107
+**Total needing attention:** 106
 
 | Problem | Language | File | Needs |
 |---|---|---|---|
 | Keypad Phone Simulator | python | [practice122.py](solutions/python/practice122.py) | Incomplete Header (Source (blank), Difficulty (unrecognized)) |
-| 1000-digit Fibonacci Number | python | [practice123.py](solutions/python/practice123.py) | Incomplete Header (Note or Topic (missing)) |
 | Spiral Matrix 2 | python | [practice126.py](solutions/python/practice126.py) | Incomplete Header (Note or Topic (missing)) |
 | Permutation Sequence | python | [practice127.py](solutions/python/practice127.py) | Incomplete Header (Note or Topic (missing)) |
 | Insert Interval | python | [practice129.py](solutions/python/practice129.py) | Incomplete Header (Note or Topic (missing)) |
