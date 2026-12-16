@@ -62,7 +62,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 | Insert Interval | python | Medium | [practice129.py](solutions/python/practice129.py) | Complete |
 | Insert Interval | python | Medium | [practice8.py](solutions/python/practice8.py) | Complete |
 | Intersection of Two Arrays | python | Easy | [practice110.py](solutions/python/practice110.py) | Complete |
-| Jump Game | python | Medium | [practice132.py](solutions/python/practice132.py) | Incomplete Header (Note or Topic (missing)) |
+| Jump Game | python | Medium | [practice132.py](solutions/python/practice132.py) | Complete |
 | Jump Game | python | Medium | [practice6.py](solutions/python/practice6.py) | Complete |
 | Jump Game II | python | Medium | [practice334.py](solutions/python/practice334.py) | Incomplete Header (Note or Topic (missing)) |
 | Koko Eating Bananas | python | Medium | [practice436.py](solutions/python/practice436.py) | Complete |
@@ -551,12 +551,11 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 ## Solutions Needing Attention
 
 These solutions need headers, test cases, or implementation fixes. They are ideal for contributor PRs.
-**Total needing attention:** 102
+**Total needing attention:** 101
 
 | Problem | Language | File | Needs |
 |---|---|---|---|
 | Keypad Phone Simulator | python | [practice122.py](solutions/python/practice122.py) | Incomplete Header (Source (blank), Difficulty (unrecognized)) |
-| Jump Game | python | [practice132.py](solutions/python/practice132.py) | Incomplete Header (Note or Topic (missing)) |
 | Longest Substring Without Repeating Characters | python | [practice133.py](solutions/python/practice133.py) | Incomplete Header (Note or Topic (missing)) |
 | 3Sum Closest | python | [practice134.py](solutions/python/practice134.py) | Incomplete Header (Note or Topic (missing)) |
 | Remove Duplicates from Sorted Array | python | [practice135.py](solutions/python/practice135.py) | Incomplete Header (Note or Topic (missing)) |
