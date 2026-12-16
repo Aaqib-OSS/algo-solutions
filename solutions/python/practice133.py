@@ -6,6 +6,7 @@
 
 
 def longest_substring(s):
+    """Return the length of the longest substring without repeating characters."""
     seen = set()
     left = longest = 0
     for right, char in enumerate(s):
