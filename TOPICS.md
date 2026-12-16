@@ -13,9 +13,9 @@ The folder structure remains language-based (`solutions/<language>/practice<n>.<
 - [Hash Map / Set](#hash-map--set) (7)
 - [Math](#math) (90)
 - [Sorting & Search](#sorting--search) (12)
-- [String](#string) (112)
+- [String](#string) (113)
 - [Tree](#tree) (4)
-- [Unclassified](#unclassified) (127)
+- [Unclassified](#unclassified) (126)
 
 ## Difficulty Breakdown
 
@@ -249,7 +249,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 | Product of consecutive Fib numbers | python | Medium (5 kyu) | [practice244.py](solutions/python/practice244.py) | Complete |
 | Second Largest Distinct Number | python | Easy | [practice416.py](solutions/python/practice416.py) | Incomplete Header (Note or Topic (missing)) |
 | Self Dividing Numbers | python | Easy | [practice268.py](solutions/python/practice268.py) | Complete |
-| Smallest Even Multiple | python | Easy | [practice117.py](solutions/python/practice117.py) | Incomplete Header (Note or Topic (missing)) |
+| Smallest Even Multiple | python | Easy | [practice117.py](solutions/python/practice117.py) | Complete |
 | Smallest Multiple That is Even | python | Easy | [practice21.py](solutions/python/practice21.py) | Complete |
 | Smallest possible sum | python | Hard (4 kyu) | [practice23.py](solutions/python/practice23.py) | Complete |
 | Sqrt(x) | python | Easy | [practice76.py](solutions/python/practice76.py) | Complete |
@@ -307,6 +307,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 | Character Percentage in String | python | Easy | [practice43.py](solutions/python/practice43.py) | Complete |
 | Character Triangle Pattern | python | Unspecified | [practice79.py](solutions/python/practice79.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | Character Year Count Mapping | python | Unspecified | [practice237.py](solutions/python/practice237.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
+| Check If All A's Appears Before All B's | python | Easy | [practice114.py](solutions/python/practice114.py) | Complete |
 | Clear Digits | java | Easy | [practice9.java](solutions/java/practice9.java) | Complete |
 | Common Child | python | Medium | [practice437.py](solutions/python/practice437.py) | Complete |
 | Common Words | python | Easy (Elementary+) | [practice396.py](solutions/python/practice396.py) | Complete |
@@ -350,7 +351,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 | Minimum Window Substring | python | Hard | [practice425.py](solutions/python/practice425.py) | Complete |
 | Most frequently used words in a text | python | Hard (4 kyu) | [practice391.py](solutions/python/practice391.py) | Incomplete Header (Note or Topic (missing)) |
 | Multiply Strings | python | Medium | [practice311.py](solutions/python/practice311.py) | Complete |
-| Multiply Two Strings | python | Medium | [practice104.py](solutions/python/practice104.py) | Incomplete Header (Note or Topic (missing)) |
+| Multiply Two Strings | python | Medium | [practice104.py](solutions/python/practice104.py) | Complete |
 | Mumbling | python | Easy (7 kyu) | [practice438.py](solutions/python/practice438.py) | Complete |
 | Number of Lines To Write String | python | Easy | [practice276.py](solutions/python/practice276.py) | Complete |
 | Palindrome Number | python | Easy | [practice17.py](solutions/python/practice17.py) | Complete |
@@ -437,7 +438,6 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 | Chain me | python | Easy (7 kyu) | [practice223.py](solutions/python/practice223.py) | Complete |
 | Changing direction | python | Easy (Simple) | [practice62.py](solutions/python/practice62.py) | Complete |
 | Char Code Calculation | python | Easy (7 kyu) | [practice138.py](solutions/python/practice138.py) | Complete |
-| Check If All A's Appears Before All B's | python | Easy | [practice114.py](solutions/python/practice114.py) | Incomplete Header (Note or Topic (missing)) |
 | Check if the Sentence Is Pangram | python | Easy | [practice277.py](solutions/python/practice277.py) | Complete |
 | Combinations | python | Medium | [practice363.py](solutions/python/practice363.py) | Incomplete Header (Note or Topic (missing)) |
 | Company Logo | python | Medium | [practice171.py](solutions/python/practice171.py) | Complete |
@@ -549,13 +549,10 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 ## Solutions Needing Attention
 
 These solutions need headers, test cases, or implementation fixes. They are ideal for contributor PRs.
-**Total needing attention:** 112
+**Total needing attention:** 109
 
 | Problem | Language | File | Needs |
 |---|---|---|---|
-| Multiply Two Strings | python | [practice104.py](solutions/python/practice104.py) | Incomplete Header (Note or Topic (missing)) |
-| Check If All A's Appears Before All B's | python | [practice114.py](solutions/python/practice114.py) | Incomplete Header (Note or Topic (missing)) |
-| Smallest Even Multiple | python | [practice117.py](solutions/python/practice117.py) | Incomplete Header (Note or Topic (missing)) |
 | Even Fibonacci Numbers Sum | python | [practice120.py](solutions/python/practice120.py) | Incomplete Header (Note or Topic (missing)) |
 | Keypad Phone Simulator | python | [practice122.py](solutions/python/practice122.py) | Incomplete Header (Source (blank), Difficulty (unrecognized)) |
 | 1000-digit Fibonacci Number | python | [practice123.py](solutions/python/practice123.py) | Incomplete Header (Note or Topic (missing)) |
