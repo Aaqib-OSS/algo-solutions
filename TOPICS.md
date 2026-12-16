@@ -7,7 +7,7 @@ The folder structure remains language-based (`solutions/<language>/practice<n>.<
 
 ## Categories
 
-- [Array](#array) (119)
+- [Array](#array) (120)
 - [Dynamic Programming](#dynamic-programming) (4)
 - [Graph](#graph) (2)
 - [Hash Map / Set](#hash-map--set) (7)
@@ -15,7 +15,7 @@ The folder structure remains language-based (`solutions/<language>/practice<n>.<
 - [Sorting & Search](#sorting--search) (12)
 - [String](#string) (113)
 - [Tree](#tree) (4)
-- [Unclassified](#unclassified) (126)
+- [Unclassified](#unclassified) (125)
 
 ## Difficulty Breakdown
 
@@ -59,6 +59,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 | Find the Difference of Two Arrays | python | Easy | [practice330.py](solutions/python/practice330.py) | Incomplete Header (Note or Topic (missing)) |
 | Highest Rank Number in an Array | python | Medium (6 kyu) | [practice219.py](solutions/python/practice219.py) | Complete |
 | Indexes of Subarray Sum | python | Medium | [practice263.py](solutions/python/practice263.py) | Complete |
+| Insert Interval | python | Medium | [practice129.py](solutions/python/practice129.py) | Complete |
 | Insert Interval | python | Medium | [practice8.py](solutions/python/practice8.py) | Complete |
 | Intersection of Two Arrays | python | Easy | [practice110.py](solutions/python/practice110.py) | Complete |
 | Jump Game | python | Medium | [practice132.py](solutions/python/practice132.py) | Incomplete Header (Note or Topic (missing)) |
@@ -489,7 +490,6 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 | Human readable duration format | python | Hard (4 kyu) | [practice243.py](solutions/python/practice243.py) | Complete |
 | Implement Atoi | python | Medium | [practice354.py](solutions/python/practice354.py) | Complete |
 | Insert Greatest Common Divisors in Linked List | python | Medium | [practice160.py](solutions/python/practice160.py) | Complete |
-| Insert Interval | python | Medium | [practice129.py](solutions/python/practice129.py) | Incomplete Header (Note or Topic (missing)) |
 | IP Validation | python | Medium (6 kyu) | [practice211.py](solutions/python/practice211.py) | Complete |
 | Jumping on the Clouds | python | Easy | [practice332.py](solutions/python/practice332.py) | Incomplete Header (Note or Topic (missing)) |
 | Kadane's Algorithm | python | Medium | [practice264.py](solutions/python/practice264.py) | Complete |
@@ -551,12 +551,11 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 ## Solutions Needing Attention
 
 These solutions need headers, test cases, or implementation fixes. They are ideal for contributor PRs.
-**Total needing attention:** 103
+**Total needing attention:** 102
 
 | Problem | Language | File | Needs |
 |---|---|---|---|
 | Keypad Phone Simulator | python | [practice122.py](solutions/python/practice122.py) | Incomplete Header (Source (blank), Difficulty (unrecognized)) |
-| Insert Interval | python | [practice129.py](solutions/python/practice129.py) | Incomplete Header (Note or Topic (missing)) |
 | Jump Game | python | [practice132.py](solutions/python/practice132.py) | Incomplete Header (Note or Topic (missing)) |
 | Longest Substring Without Repeating Characters | python | [practice133.py](solutions/python/practice133.py) | Incomplete Header (Note or Topic (missing)) |
 | 3Sum Closest | python | [practice134.py](solutions/python/practice134.py) | Incomplete Header (Note or Topic (missing)) |
