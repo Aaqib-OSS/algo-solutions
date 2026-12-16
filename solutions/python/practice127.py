@@ -1,6 +1,8 @@
 # Problem: Permutation Sequence
 # Source: https://leetcode.com/problems/permutation-sequence/
 # Difficulty: Hard
+# Topic: Permutation, Enumeration
+# Note: Generate all permutations of 1..n in order with itertools.permutations and return the k-th one.
 
 from itertools import permutations
 def kth_permutation(n, k):
