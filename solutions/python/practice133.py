@@ -1,6 +1,8 @@
 # Problem: Longest Substring Without Repeating Characters
 # Source: https://leetcode.com/problems/longest-substring-without-repeating-characters/
 # Difficulty: Medium
+# Topic: String, Iteration
+# Note: Build a run of distinct characters; on a repeat, save it and restart.
 
 def longest_substring(s):
 
