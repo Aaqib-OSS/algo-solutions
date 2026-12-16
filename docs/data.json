@@ -614,6 +614,26 @@
     "path": "solutions/javascript/practice8.js"
   },
   {
+    "name": "practice9",
+    "language": "javascript",
+    "filename": "practice9.js",
+    "problem": "Daily Temperatures",
+    "problemKey": "src:leetcode.com/problems/daily-temperatures",
+    "source": "https://leetcode.com/problems/daily-temperatures/",
+    "platform": "LeetCode",
+    "difficulty": "Medium",
+    "difficultyLabel": "Medium",
+    "topics": [
+      "Arrays",
+      "Monotonic Stack"
+    ],
+    "note": "Time: O(n), Space: O(n)",
+    "lines": 22,
+    "hasTest": true,
+    "testPath": "tests/javascript/test_practice9.js",
+    "path": "solutions/javascript/practice9.js"
+  },
+  {
     "name": "practice1",
     "language": "php",
     "filename": "practice1.php",
