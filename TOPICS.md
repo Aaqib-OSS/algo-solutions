@@ -128,7 +128,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 | Spiral Matrix | python | Medium | [practice131.py](solutions/python/practice131.py) | Incomplete Header (Note or Topic (missing)) |
 | Spiral Matrix | python | Medium | [practice379.py](solutions/python/practice379.py) | Incomplete Header (Note or Topic (missing)) |
 | Spiral Matrix | python | Medium | [practice5.py](solutions/python/practice5.py) | Complete |
-| Spiral Matrix 2 | python | Medium | [practice126.py](solutions/python/practice126.py) | Incomplete Header (Note or Topic (missing)) |
+| Spiral Matrix 2 | python | Medium | [practice126.py](solutions/python/practice126.py) | Complete |
 | Spiral Matrix Display | python | Medium | [practice121.py](solutions/python/practice121.py) | Complete |
 | Spiral Matrix II | python | Medium | [practice11.py](solutions/python/practice11.py) | Complete |
 | Spiral Matrix II | python | Medium | [practice340.py](solutions/python/practice340.py) | Incomplete Header (Note or Topic (missing)) |
@@ -551,12 +551,11 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 ## Solutions Needing Attention
 
 These solutions need headers, test cases, or implementation fixes. They are ideal for contributor PRs.
-**Total needing attention:** 106
+**Total needing attention:** 105
 
 | Problem | Language | File | Needs |
 |---|---|---|---|
 | Keypad Phone Simulator | python | [practice122.py](solutions/python/practice122.py) | Incomplete Header (Source (blank), Difficulty (unrecognized)) |
-| Spiral Matrix 2 | python | [practice126.py](solutions/python/practice126.py) | Incomplete Header (Note or Topic (missing)) |
 | Permutation Sequence | python | [practice127.py](solutions/python/practice127.py) | Incomplete Header (Note or Topic (missing)) |
 | Insert Interval | python | [practice129.py](solutions/python/practice129.py) | Incomplete Header (Note or Topic (missing)) |
 | Spiral Matrix | python | [practice131.py](solutions/python/practice131.py) | Incomplete Header (Note or Topic (missing)) |
