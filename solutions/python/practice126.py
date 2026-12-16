@@ -1,10 +1,12 @@
 # Problem: Spiral Matrix 2
 # Source: https://leetcode.com/problems/spiral-matrix-ii/
 # Difficulty: Medium
+# Topic: Matrix, Simulation
+# Note: Fill the matrix layer by layer, shrinking the top, bottom, left, and right boundaries after each side.
 
 def spiralMatrix(n):
     """Return an n x n matrix filled with 1..n^2 in spiral order."""
-    
+
     left, right = 0, n - 1
     top, down = 0, n - 1
 
@@ -18,24 +20,25 @@ def spiralMatrix(n):
             matrix[top][i] = iter
             iter += 1
         top += 1
-        
+
 
         for i in range(top, down + 1):
             matrix[i][right] = iter
             iter += 1
-        right -= 1 
+
+        right -= 1
 
         for i in range(right, left - 1, -1):
             matrix[down][i] = iter
-            iter += 1 
+            iter += 1
         down -= 1
 
         for i in range(down, top - 1, -1):
             matrix[i][left] = iter
             iter += 1
         left += 1
-    
-    return matrix        
+
+    return matrix
 
 
 print(spiralMatrix(3)) # == [[1, 2, 3], [8, 9, 4], [7, 6, 5]]
