@@ -1133,11 +1133,11 @@
     "difficulty": "Easy",
     "difficultyLabel": "1%",
     "topics": [
-      "Dynamic Programming",
-      "Math"
+      "Math",
+      "Iteration"
     ],
-    "note": "",
-    "lines": 17,
+    "note": "Iterate through Fibonacci numbers up to the limit, adding each even term to the running total.",
+    "lines": 20,
     "hasTest": true,
     "testPath": "tests/python/test_practice120.py",
     "path": "solutions/python/practice120.py"
