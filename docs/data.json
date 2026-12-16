@@ -760,11 +760,11 @@
     "difficulty": "Medium",
     "difficultyLabel": "Medium",
     "topics": [
-      "Strings",
-      "Math"
+      "Math",
+      "Strings"
     ],
-    "note": "",
-    "lines": 22,
+    "note": "Strips optional quotes from the string inputs, converts them directly to integers, and prints their product. Time Complexity: O(n * m) where n and m are the number of digits in the two input numbers (Python integer multiplication).",
+    "lines": 25,
     "hasTest": true,
     "testPath": "tests/python/test_practice104.py",
     "path": "solutions/python/practice104.py"
@@ -978,10 +978,10 @@
     "difficulty": "Easy",
     "difficultyLabel": "Easy",
     "topics": [
-      "General"
+      "Strings"
     ],
-    "note": "",
-    "lines": 22,
+    "note": "Collects the indices of all 'a' and 'b' characters and verifies that either one list is empty or the last 'a' appears before the first 'b'. Time Complexity: O(n) where n is the length of the string.",
+    "lines": 25,
     "hasTest": true,
     "testPath": "tests/python/test_practice114.py",
     "path": "solutions/python/practice114.py"
@@ -1035,10 +1035,11 @@
     "difficulty": "Easy",
     "difficultyLabel": "Easy",
     "topics": [
-      "Math"
+      "Math",
+      "Number Theory"
     ],
-    "note": "",
-    "lines": 14,
+    "note": "Increments an integer counter starting from 1 until finding the first number divisible by both 2 and n. Time Complexity: O(n) where n is the input integer (checks up to 2n iterations).",
+    "lines": 17,
     "hasTest": true,
     "testPath": "tests/python/test_practice117.py",
     "path": "solutions/python/practice117.py"
