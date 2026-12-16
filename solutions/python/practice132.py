@@ -1,6 +1,8 @@
 # Problem: Jump Game
 # Source: https://leetcode.com/problems/jump-game/
 # Difficulty: Medium
+# Topic: Array, Greedy
+# Note: Track the farthest reachable index; fail if an index lies beyond it.
 
 def can_jump(arr):
     """Return True if the last index is reachable, greedily tracking the farthest reachable index."""
