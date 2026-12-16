@@ -1,10 +1,12 @@
 # Problem: Insert Interval
 # Source: https://leetcode.com/problems/insert-interval/
 # Difficulty: Medium
+# Topic: Array, Intervals
+# Note: Scan the sorted intervals, keep those ending before the new one, merge every overlapping interval into it, and place the merged interval before the rest.
 # CONFUSE
 
 def insert_interval(intervals, new_interval):
-    
+
     res = []
 
     for interval in intervals:
@@ -13,12 +15,11 @@ def insert_interval(intervals, new_interval):
         elif interval[0] > new_interval[1]:
             res.append(new_interval)
             new_interval = interval
-        
         elif interval[1] >= new_interval[0] or interval[0] <= new_interval[1]:
             new_interval = [min(interval[0], new_interval[0]), max(interval[1], new_interval[1])]
-    
+
     res.append(new_interval)
-    
+
     return res
 
 
