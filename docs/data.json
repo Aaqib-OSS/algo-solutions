@@ -475,6 +475,26 @@
     "path": "solutions/javascript/practice1.js"
   },
   {
+    "name": "practice10",
+    "language": "javascript",
+    "filename": "practice10.js",
+    "problem": "Longest Substring Without Repeating Characters",
+    "problemKey": "src:leetcode.com/problems/longest-substring-without-repeating-characters",
+    "source": "https://leetcode.com/problems/longest-substring-without-repeating-characters/",
+    "platform": "LeetCode",
+    "difficulty": "Medium",
+    "difficultyLabel": "Medium",
+    "topics": [
+      "Sliding Window",
+      "Hash Table"
+    ],
+    "note": "",
+    "lines": 24,
+    "hasTest": true,
+    "testPath": "tests/javascript/test_practice10.js",
+    "path": "solutions/javascript/practice10.js"
+  },
+  {
     "name": "practice2",
     "language": "javascript",
     "filename": "practice2.js",
