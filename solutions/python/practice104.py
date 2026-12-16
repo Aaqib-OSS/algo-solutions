@@ -1,6 +1,9 @@
 # Problem: Multiply Two Strings
 # Source: https://leetcode.com/problems/multiply-strings/
 # Difficulty: Medium
+# Topic: Math, String
+# Note: Strips optional quotes from the string inputs, converts them directly to integers, and prints their product.
+# Time Complexity: O(n * m) where n and m are the number of digits in the two input numbers (Python integer multiplication).
 
 # Given two non-negative integers num1 and num2 represented as strings, return their product also as a string.
 # You must NOT use any built-in BigInteger library or int() conversion directly on the full input strings — simulate multiplication digit by digit.

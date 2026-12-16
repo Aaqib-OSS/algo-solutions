@@ -1,6 +1,9 @@
 # Problem: Check If All A's Appears Before All B's
 # Source: https://leetcode.com/problems/check-if-all-as-appears-before-all-bs/
 # Difficulty: Easy
+# Topic: String
+# Note: Collects the indices of all 'a' and 'b' characters and verifies that either one list is empty or the last 'a' appears before the first 'b'.
+# Time Complexity: O(n) where n is the length of the string.
 
 s = input('Enter the string: ')
 
