@@ -346,7 +346,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 | Longest Common Prefix | python | Easy | [practice50.py](solutions/python/practice50.py) | Complete |
 | Longest Common Subsequence | javascript | Medium | [practice6.js](solutions/javascript/practice6.js) | Complete |
 | Longest Palindrome in a String | python | Medium | [practice353.py](solutions/python/practice353.py) | Complete |
-| Longest Substring Without Repeating Characters | python | Medium | [practice133.py](solutions/python/practice133.py) | Incomplete Header (Note or Topic (missing)) |
+| Longest Substring Without Repeating Characters | python | Medium | [practice133.py](solutions/python/practice133.py) | Complete |
 | Longest Substring Without Repeating Characters | python | Medium | [practice252.py](solutions/python/practice252.py) | Complete |
 | Longest Substring Without Repeating Characters | python | Medium | [practice64.py](solutions/python/practice64.py) | Complete |
 | Maximum Number of Words Found in Sentences | python | Easy | [practice187.py](solutions/python/practice187.py) | Complete |
@@ -551,12 +551,11 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 ## Solutions Needing Attention
 
 These solutions need headers, test cases, or implementation fixes. They are ideal for contributor PRs.
-**Total needing attention:** 101
+**Total needing attention:** 100
 
 | Problem | Language | File | Needs |
 |---|---|---|---|
 | Keypad Phone Simulator | python | [practice122.py](solutions/python/practice122.py) | Incomplete Header (Source (blank), Difficulty (unrecognized)) |
-| Longest Substring Without Repeating Characters | python | [practice133.py](solutions/python/practice133.py) | Incomplete Header (Note or Topic (missing)) |
 | 3Sum Closest | python | [practice134.py](solutions/python/practice134.py) | Incomplete Header (Note or Topic (missing)) |
 | Remove Duplicates from Sorted Array | python | [practice135.py](solutions/python/practice135.py) | Incomplete Header (Note or Topic (missing)) |
 | Valid Parentheses | python | [practice137.py](solutions/python/practice137.py) | Incomplete Header (Note or Topic (missing)) |
