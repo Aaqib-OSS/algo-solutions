@@ -1,26 +1,20 @@
 # Problem: Longest Substring Without Repeating Characters
 # Source: https://leetcode.com/problems/longest-substring-without-repeating-characters/
 # Difficulty: Medium
-# Topic: String, Iteration
-# Note: Build a run of distinct characters; on a repeat, save it and restart.
+# Topic: String, Sliding Window
+# Note: Shrink the window only until the duplicate leaves it.
+
 
 def longest_substring(s):
-
-    words = []
-    
-    temp = ""
-    for c in s:
-        if not temp:
-            temp += c
-            continue
-        
-        if c not in temp:
-            temp += c
-        else:
-            words.append(temp)
-            temp = c
-
-    return len(max(words, key=len))
+    seen = set()
+    left = longest = 0
+    for right, char in enumerate(s):
+        while char in seen:
+            seen.remove(s[left])
+            left += 1
+        seen.add(char)
+        longest = max(longest, right - left + 1)
+    return longest
 
 
 print(longest_substring("abcabcbb")) # == 3
