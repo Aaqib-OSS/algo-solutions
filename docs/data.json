@@ -1408,10 +1408,11 @@
     "difficulty": "Medium",
     "difficultyLabel": "Medium",
     "topics": [
-      "Sliding Window"
+      "Strings",
+      "Iteration"
     ],
-    "note": "",
-    "lines": 27,
+    "note": "Build a run of distinct characters; on a repeat, save it and restart.",
+    "lines": 29,
     "hasTest": true,
     "testPath": "tests/python/test_practice133.py",
     "path": "solutions/python/practice133.py"
