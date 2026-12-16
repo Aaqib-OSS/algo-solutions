@@ -1,6 +1,8 @@
 # Problem: Palindrome Number
 # Source: https://leetcode.com/problems/palindrome-number/
 # Difficulty: Easy
+# Topic: Math, String
+# Note: Convert the number to text and compare it with its reverse; negative numbers are never palindromes.
 
 
 def is_palindrome(value):
