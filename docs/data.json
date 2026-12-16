@@ -1191,10 +1191,10 @@
     "difficulty": "Easy",
     "difficultyLabel": "5%",
     "topics": [
-      "Dynamic Programming",
-      "Math"
+      "Math",
+      "Iteration"
     ],
-    "note": "",
+    "note": "Iterate Fibonacci numbers, using log10 to estimate the digit count, until reaching 1000 digits. Return the first 1000-digit fibonacci number index",
     "lines": 17,
     "hasTest": true,
     "testPath": "tests/python/test_practice123.py",
