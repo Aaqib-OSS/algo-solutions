@@ -1432,7 +1432,7 @@
       "Sliding Window"
     ],
     "note": "Shrink the window only until the duplicate leaves it.",
-    "lines": 23,
+    "lines": 24,
     "hasTest": true,
     "testPath": "tests/python/test_practice133.py",
     "path": "solutions/python/practice133.py"
