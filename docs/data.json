@@ -7473,11 +7473,11 @@
     "difficulty": "Easy",
     "difficultyLabel": "Easy",
     "topics": [
-      "Two Pointers",
-      "Math"
+      "Math",
+      "Strings"
     ],
-    "note": "",
-    "lines": 22,
+    "note": "Convert the number to text and compare it with its reverse; negative numbers are never palindromes.",
+    "lines": 24,
     "hasTest": true,
     "testPath": "tests/python/test_practice417.py",
     "path": "solutions/python/practice417.py"
