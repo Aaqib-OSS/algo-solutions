@@ -1,6 +1,8 @@
 # Problem: Spiral Matrix
 # Source: https://leetcode.com/problems/spiral-matrix/
 # Difficulty: Medium
+# Topic: Matrix, Simulation
+# Note: Traverse each side between the top, down, left, and right boundaries, shrinking a boundary after each side.
 
 def spiral_matrix_list(arr):
     
