@@ -511,7 +511,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 | Nearest Value | python | Easy (Elementary+) | [practice74.py](solutions/python/practice74.py) | Complete |
 | Not In Place | python | Unspecified | [practice308.py](solutions/python/practice308.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | Pair of Gloves | python | Medium (6 kyu) | [practice385.py](solutions/python/practice385.py) | Complete |
-| Permutation Sequence | python | Hard | [practice127.py](solutions/python/practice127.py) | Incomplete Header (Note or Topic (missing)) |
+| Permutation Sequence | python | Hard | [practice127.py](solutions/python/practice127.py) | Complete |
 | Permutation Sequence | python | Hard | [practice13.py](solutions/python/practice13.py) | Complete |
 | Persistent Bugger. | python | Medium (6 kyu) | [practice75.py](solutions/python/practice75.py) | Complete |
 | Playing with Passphrases | python | Medium (6 kyu) | [practice221.py](solutions/python/practice221.py) | Complete |
@@ -551,12 +551,11 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 ## Solutions Needing Attention
 
 These solutions need headers, test cases, or implementation fixes. They are ideal for contributor PRs.
-**Total needing attention:** 104
+**Total needing attention:** 103
 
 | Problem | Language | File | Needs |
 |---|---|---|---|
 | Keypad Phone Simulator | python | [practice122.py](solutions/python/practice122.py) | Incomplete Header (Source (blank), Difficulty (unrecognized)) |
-| Permutation Sequence | python | [practice127.py](solutions/python/practice127.py) | Incomplete Header (Note or Topic (missing)) |
 | Insert Interval | python | [practice129.py](solutions/python/practice129.py) | Incomplete Header (Note or Topic (missing)) |
 | Jump Game | python | [practice132.py](solutions/python/practice132.py) | Incomplete Header (Note or Topic (missing)) |
 | Longest Substring Without Repeating Characters | python | [practice133.py](solutions/python/practice133.py) | Incomplete Header (Note or Topic (missing)) |
