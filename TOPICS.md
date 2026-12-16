@@ -207,7 +207,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 | Count the Digits That Divide a Number | python | Easy | [practice186.py](solutions/python/practice186.py) | Complete |
 | Digit Frequency Score | python | Easy | [practice411.py](solutions/python/practice411.py) | Complete |
 | Digit Power Sum | python | Easy (11%) | [practice29.py](solutions/python/practice29.py) | Complete |
-| Even Fibonacci Numbers Sum | python | Easy (1%) | [practice120.py](solutions/python/practice120.py) | Incomplete Header (Note or Topic (missing)) |
+| Even Fibonacci Numbers Sum | python | Easy (1%) | [practice120.py](solutions/python/practice120.py) | Complete |
 | Fibonacci Number | python | Easy | [practice81.py](solutions/python/practice81.py) | Complete |
 | Fibonacci Sequence Generator | python | Easy | [practice68.py](solutions/python/practice68.py) | Incomplete Header (Source (blank)) |
 | Find Digits | python | Easy | [practice282.py](solutions/python/practice282.py) | Complete |
@@ -551,11 +551,10 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 ## Solutions Needing Attention
 
 These solutions need headers, test cases, or implementation fixes. They are ideal for contributor PRs.
-**Total needing attention:** 108
+**Total needing attention:** 107
 
 | Problem | Language | File | Needs |
 |---|---|---|---|
-| Even Fibonacci Numbers Sum | python | [practice120.py](solutions/python/practice120.py) | Incomplete Header (Note or Topic (missing)) |
 | Keypad Phone Simulator | python | [practice122.py](solutions/python/practice122.py) | Incomplete Header (Source (blank), Difficulty (unrecognized)) |
 | 1000-digit Fibonacci Number | python | [practice123.py](solutions/python/practice123.py) | Incomplete Header (Note or Topic (missing)) |
 | Spiral Matrix 2 | python | [practice126.py](solutions/python/practice126.py) | Incomplete Header (Note or Topic (missing)) |
