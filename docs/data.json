@@ -1251,10 +1251,11 @@
     "difficulty": "Medium",
     "difficultyLabel": "Medium",
     "topics": [
-      "Matrix"
+      "Matrix",
+      "Simulation"
     ],
-    "note": "",
-    "lines": 41,
+    "note": "Fill the matrix layer by layer, shrinking the top, bottom, left, and right boundaries after each side.",
+    "lines": 44,
     "hasTest": true,
     "testPath": "tests/python/test_practice126.py",
     "path": "solutions/python/practice126.py"
