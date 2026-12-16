@@ -8,6 +8,14 @@ from practice133 import longest_substring  # noqa: E402
 
 
 class LongestSubstringTest(unittest.TestCase):
+    def test_no_repeat(self):
+        self.assertEqual(longest_substring(""), 0)
+        self.assertEqual(longest_substring("abcd"), 4)
+
+    def test_longest_window_ends_at_last_character(self):
+        self.assertEqual(longest_substring("dvdf"), 3)
+        self.assertEqual(longest_substring("aabcde"), 5)
+
     def test_examples(self):
         self.assertEqual(longest_substring("abcabcbb"), 3)
         self.assertEqual(longest_substring("bbbbb"), 1)
