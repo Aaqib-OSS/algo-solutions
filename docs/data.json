@@ -1389,11 +1389,10 @@
     "difficultyLabel": "Medium",
     "topics": [
       "Arrays",
-      "Greedy",
-      "Simulation"
+      "Greedy"
     ],
-    "note": "",
-    "lines": 22,
+    "note": "Track the farthest reachable index; fail if an index lies beyond it.",
+    "lines": 24,
     "hasTest": true,
     "testPath": "tests/python/test_practice132.py",
     "path": "solutions/python/practice132.py"
