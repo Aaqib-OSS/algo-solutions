@@ -555,6 +555,26 @@
     "path": "solutions/javascript/practice13.js"
   },
   {
+    "name": "practice14",
+    "language": "javascript",
+    "filename": "practice14.js",
+    "problem": "Insert Interval",
+    "problemKey": "src:leetcode.com/problems/insert-interval",
+    "source": "https://leetcode.com/problems/insert-interval/",
+    "platform": "LeetCode",
+    "difficulty": "Medium",
+    "difficultyLabel": "Medium",
+    "topics": [
+      "Arrays",
+      "Intervals"
+    ],
+    "note": "",
+    "lines": 31,
+    "hasTest": true,
+    "testPath": "tests/javascript/test_practice14.js",
+    "path": "solutions/javascript/practice14.js"
+  },
+  {
     "name": "practice2",
     "language": "javascript",
     "filename": "practice2.js",
