@@ -1,6 +1,8 @@
 # Problem: Number Complement
 # Source: https://leetcode.com/problems/number-complement/
 # Difficulty: Easy
+# Topic: Bit Manipulation
+# Note: Takes the binary digits of num, flips each bit, and parses the result back as base 2.
 
 class Solution(object):
     def findComplement(self, num):
