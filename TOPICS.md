@@ -11,9 +11,9 @@ The folder structure remains language-based (`solutions/<language>/practice<n>.<
 - [Dynamic Programming](#dynamic-programming) (4)
 - [Graph](#graph) (2)
 - [Hash Map / Set](#hash-map--set) (7)
-- [Math](#math) (90)
+- [Math](#math) (89)
 - [Sorting & Search](#sorting--search) (12)
-- [String](#string) (114)
+- [String](#string) (115)
 - [Tree](#tree) (4)
 - [Unclassified](#unclassified) (125)
 
@@ -197,7 +197,6 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 | Calculate Alternating Digit Sum | python | Easy | [practice101.py](solutions/python/practice101.py) | Complete |
 | Clear Digits | python | Easy | [practice236.py](solutions/python/practice236.py) | Complete |
 | Clear Digits | python | Easy | [practice72.py](solutions/python/practice72.py) | Complete |
-| Clear Digits | python | Easy | [practice86.py](solutions/python/practice86.py) | Incomplete Header (Note or Topic (missing)) |
 | Combination Sum | python | Medium | [practice397.py](solutions/python/practice397.py) | Incomplete Header (Note or Topic (missing)) |
 | Count Digit Appearances | python | Medium | [practice241.py](solutions/python/practice241.py) | Complete |
 | Count Integers with Even Number of Digits | python | Easy | [practice87.py](solutions/python/practice87.py) | Incomplete Header (Note or Topic (missing)) |
@@ -313,6 +312,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 | Character Year Count Mapping | python | Unspecified | [practice237.py](solutions/python/practice237.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | Check If All A's Appears Before All B's | python | Easy | [practice114.py](solutions/python/practice114.py) | Complete |
 | Clear Digits | java | Easy | [practice9.java](solutions/java/practice9.java) | Complete |
+| Clear Digits | python | Easy | [practice86.py](solutions/python/practice86.py) | Complete |
 | Common Child | python | Medium | [practice437.py](solutions/python/practice437.py) | Complete |
 | Common Words | python | Easy (Elementary+) | [practice396.py](solutions/python/practice396.py) | Complete |
 | Compress the String! | python | Medium | [practice206.py](solutions/python/practice206.py) | Complete |
@@ -553,7 +553,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 ## Solutions Needing Attention
 
 These solutions need headers, test cases, or implementation fixes. They are ideal for contributor PRs.
-**Total needing attention:** 98
+**Total needing attention:** 97
 
 | Problem | Language | File | Needs |
 |---|---|---|---|
@@ -644,7 +644,6 @@ These solutions need headers, test cases, or implementation fixes. They are idea
 | Time Limit Validator | python | [practice77.py](solutions/python/practice77.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | Character Triangle Pattern | python | [practice79.py](solutions/python/practice79.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | Check if All Arrays Have Same Elements | python | [practice80.py](solutions/python/practice80.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
-| Clear Digits | python | [practice86.py](solutions/python/practice86.py) | Incomplete Header (Note or Topic (missing)) |
 | Count Integers with Even Number of Digits | python | [practice87.py](solutions/python/practice87.py) | Incomplete Header (Note or Topic (missing)) |
 | Sum of Multiples of 3, 5, or 7 | python | [practice88.py](solutions/python/practice88.py) | Incomplete Header (Note or Topic (missing)) |
 | Find Strings Containing a Specific Character | python | [practice89.py](solutions/python/practice89.py) | Incomplete Header (Note or Topic (missing)) |
