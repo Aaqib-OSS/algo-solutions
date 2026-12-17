@@ -394,7 +394,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 | Valid Parentheses | go | Easy | [practice1.go](solutions/go/practice1.go) | Complete |
 | Valid Parentheses | java | Easy | [practice1.java](solutions/java/practice1.java) | Complete |
 | Valid Parentheses | javascript | Easy | [practice1.js](solutions/javascript/practice1.js) | Complete |
-| Valid Parentheses | python | Easy | [practice137.py](solutions/python/practice137.py) | Incomplete Header (Note or Topic (missing)) |
+| Valid Parentheses | python | Easy | [practice137.py](solutions/python/practice137.py) | Complete |
 | Valid Parentheses | python | Easy | [practice409.py](solutions/python/practice409.py) | Complete |
 | Valid Parentheses | python | Easy | [practice45.py](solutions/python/practice45.py) | Complete |
 | Valid Parentheses | python | Easy | [practice71.py](solutions/python/practice71.py) | Complete |
@@ -553,12 +553,11 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 ## Solutions Needing Attention
 
 These solutions need headers, test cases, or implementation fixes. They are ideal for contributor PRs.
-**Total needing attention:** 92
+**Total needing attention:** 91
 
 | Problem | Language | File | Needs |
 |---|---|---|---|
 | Keypad Phone Simulator | python | [practice122.py](solutions/python/practice122.py) | Incomplete Header (Source (blank), Difficulty (unrecognized)) |
-| Valid Parentheses | python | [practice137.py](solutions/python/practice137.py) | Incomplete Header (Note or Topic (missing)) |
 | Longest Subarray With Sum Less Than or Equal to S | python | [practice140.py](solutions/python/practice140.py) | Incomplete Header (Source (blank), Difficulty (unrecognized)) |
 | Generate Permutations | python | [practice141.py](solutions/python/practice141.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | Next Greater Element I | python | [practice181.py](solutions/python/practice181.py) | Incomplete Header (Note or Topic (missing)) |
