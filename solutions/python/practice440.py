@@ -6,6 +6,7 @@
 # Note: usus stack of indexes to find the sapan of each day's price.
 
 def calculate_span(price):
+    """Return the stock span for each day: consecutive days up to and including it with price <= that day's price."""
     n = len(price)
     span = [1] * n
     stack = []
