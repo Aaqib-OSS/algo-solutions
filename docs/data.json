@@ -515,6 +515,26 @@
     "path": "solutions/javascript/practice11.js"
   },
   {
+    "name": "practice12",
+    "language": "javascript",
+    "filename": "practice12.js",
+    "problem": "Trapping Rain Water",
+    "problemKey": "src:leetcode.com/problems/trapping-rain-water",
+    "source": "https://leetcode.com/problems/trapping-rain-water/",
+    "platform": "LeetCode",
+    "difficulty": "Hard",
+    "difficultyLabel": "Hard",
+    "topics": [
+      "Arrays",
+      "Two Pointers"
+    ],
+    "note": "",
+    "lines": 28,
+    "hasTest": true,
+    "testPath": "tests/javascript/test_practice12.js",
+    "path": "solutions/javascript/practice12.js"
+  },
+  {
     "name": "practice2",
     "language": "javascript",
     "filename": "practice2.js",
