@@ -8980,8 +8980,8 @@
     "topics": [
       "Math"
     ],
-    "note": "",
-    "lines": 11,
+    "note": "Checks every integer from 1 to n and adds it when it is divisible by 3, 5, or 7.",
+    "lines": 13,
     "hasTest": true,
     "testPath": "tests/python/test_practice88.py",
     "path": "solutions/python/practice88.py"
