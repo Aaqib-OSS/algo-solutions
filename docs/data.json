@@ -8921,11 +8921,10 @@
     "difficulty": "Easy",
     "difficultyLabel": "Easy",
     "topics": [
-      "Matrix",
-      "Math"
+      "Array / Geometry"
     ],
-    "note": "",
-    "lines": 17,
+    "note": "Computes each rectangle's diagonal from its sides and tracks the largest diagonal and area seen so far.",
+    "lines": 19,
     "hasTest": true,
     "testPath": "tests/python/test_practice85.py",
     "path": "solutions/python/practice85.py"
