@@ -1,6 +1,8 @@
 # Problem: Next Greater Element I
 # Source: https://leetcode.com/problems/next-greater-element-i/
 # Difficulty: Easy
+# Topic: Array / Stack
+# Note: For each value in nums1, finds it in nums2 and scans right for the first larger value, else -1.
 
 class Solution(object):
     def nextGreaterElement(self, nums1, nums2):
