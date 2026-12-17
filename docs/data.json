@@ -1487,10 +1487,10 @@
     "difficulty": "Easy",
     "difficultyLabel": "Easy",
     "topics": [
-      "Arrays"
+      "Array / Hash Set"
     ],
-    "note": "",
-    "lines": 10,
+    "note": "Converts the array to a set to drop duplicates, then returns how many distinct values remain.",
+    "lines": 12,
     "hasTest": true,
     "testPath": "tests/python/test_practice135.py",
     "path": "solutions/python/practice135.py"
