@@ -1,6 +1,8 @@
 # Problem: Maximum Area of Longest Diagonal Rectangle
 # Source: https://leetcode.com/problems/maximum-area-of-longest-diagonal-rectangle/
 # Difficulty: Easy
+# Topic: Array / Geometry
+# Note: Computes each rectangle's diagonal from its sides and tracks the largest diagonal and area seen so far.
 
 n = int(input("Enter the number of rectangles: "))
 
