@@ -535,6 +535,26 @@
     "path": "solutions/javascript/practice12.js"
   },
   {
+    "name": "practice13",
+    "language": "javascript",
+    "filename": "practice13.js",
+    "problem": "Container With Most Water",
+    "problemKey": "src:leetcode.com/problems/container-with-most-water",
+    "source": "https://leetcode.com/problems/container-with-most-water/",
+    "platform": "LeetCode",
+    "difficulty": "Medium",
+    "difficultyLabel": "Medium",
+    "topics": [
+      "Arrays",
+      "Two Pointers"
+    ],
+    "note": "",
+    "lines": 26,
+    "hasTest": true,
+    "testPath": "tests/javascript/test_practice13.js",
+    "path": "solutions/javascript/practice13.js"
+  },
+  {
     "name": "practice2",
     "language": "javascript",
     "filename": "practice2.js",
