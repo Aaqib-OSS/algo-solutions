@@ -76,7 +76,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 | Matrix Rotate 90deg Clockwise | python | Medium | [practice139.py](solutions/python/practice139.py) | Complete |
 | Matrix Script | python | Hard | [practice163.py](solutions/python/practice163.py) | Complete |
 | Maximum Area of Longest Diagonal Rectangle | python | Easy | [practice52.py](solutions/python/practice52.py) | Complete |
-| Maximum Area of Longest Diagonal Rectangle | python | Easy | [practice85.py](solutions/python/practice85.py) | Incomplete Header (Note or Topic (missing)) |
+| Maximum Area of Longest Diagonal Rectangle | python | Easy | [practice85.py](solutions/python/practice85.py) | Complete |
 | Maximum Product Subarray | java | Medium | [practice8.java](solutions/java/practice8.java) | Complete |
 | Maximum Product Subarray | python | Medium | [practice370.py](solutions/python/practice370.py) | Complete |
 | Maximum Subarray | c | Medium | [practice2.c](solutions/c/practice2.c) | Complete |
@@ -553,7 +553,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 ## Solutions Needing Attention
 
 These solutions need headers, test cases, or implementation fixes. They are ideal for contributor PRs.
-**Total needing attention:** 99
+**Total needing attention:** 98
 
 | Problem | Language | File | Needs |
 |---|---|---|---|
@@ -644,7 +644,6 @@ These solutions need headers, test cases, or implementation fixes. They are idea
 | Time Limit Validator | python | [practice77.py](solutions/python/practice77.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | Character Triangle Pattern | python | [practice79.py](solutions/python/practice79.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | Check if All Arrays Have Same Elements | python | [practice80.py](solutions/python/practice80.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
-| Maximum Area of Longest Diagonal Rectangle | python | [practice85.py](solutions/python/practice85.py) | Incomplete Header (Note or Topic (missing)) |
 | Clear Digits | python | [practice86.py](solutions/python/practice86.py) | Incomplete Header (Note or Topic (missing)) |
 | Count Integers with Even Number of Digits | python | [practice87.py](solutions/python/practice87.py) | Incomplete Header (Note or Topic (missing)) |
 | Sum of Multiples of 3, 5, or 7 | python | [practice88.py](solutions/python/practice88.py) | Incomplete Header (Note or Topic (missing)) |
