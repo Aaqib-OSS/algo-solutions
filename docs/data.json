@@ -8997,10 +8997,10 @@
     "difficulty": "Easy",
     "difficultyLabel": "Easy",
     "topics": [
-      "Strings"
+      "Array / String"
     ],
-    "note": "",
-    "lines": 15,
+    "note": "Reads the strings, then prints each one where the search character appears in it.",
+    "lines": 17,
     "hasTest": true,
     "testPath": "tests/python/test_practice89.py",
     "path": "solutions/python/practice89.py"
