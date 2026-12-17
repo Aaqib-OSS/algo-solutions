@@ -8959,11 +8959,10 @@
     "difficulty": "Easy",
     "difficultyLabel": "Easy",
     "topics": [
-      "Strings",
-      "Math"
+      "Array / Math"
     ],
-    "note": "",
-    "lines": 11,
+    "note": "Converts each integer to a string and counts it when the digit length is even.",
+    "lines": 13,
     "hasTest": true,
     "testPath": "tests/python/test_practice87.py",
     "path": "solutions/python/practice87.py"
