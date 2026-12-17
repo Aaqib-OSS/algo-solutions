@@ -237,7 +237,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 | Most Frequent Even Number | python | Unspecified | [practice70.py](solutions/python/practice70.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | N-th Fibonacci | python | Medium (6 kyu) | [practice229.py](solutions/python/practice229.py) | Complete |
 | Next bigger number with the same digits | python | Hard (4 kyu) | [practice389.py](solutions/python/practice389.py) | Incomplete Header (Note or Topic (missing)) |
-| Number Complement | python | Easy | [practice182.py](solutions/python/practice182.py) | Incomplete Header (Note or Topic (missing)) |
+| Number Complement | python | Easy | [practice182.py](solutions/python/practice182.py) | Complete |
 | Number Complement | python | Easy | [practice267.py](solutions/python/practice267.py) | Complete |
 | Number Line Jumps | python | Easy | [practice281.py](solutions/python/practice281.py) | Complete |
 | Number of 1 Bits | python | Easy | [practice232.py](solutions/python/practice232.py) | Complete |
@@ -553,14 +553,13 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 ## Solutions Needing Attention
 
 These solutions need headers, test cases, or implementation fixes. They are ideal for contributor PRs.
-**Total needing attention:** 90
+**Total needing attention:** 89
 
 | Problem | Language | File | Needs |
 |---|---|---|---|
 | Keypad Phone Simulator | python | [practice122.py](solutions/python/practice122.py) | Incomplete Header (Source (blank), Difficulty (unrecognized)) |
 | Longest Subarray With Sum Less Than or Equal to S | python | [practice140.py](solutions/python/practice140.py) | Incomplete Header (Source (blank), Difficulty (unrecognized)) |
 | Generate Permutations | python | [practice141.py](solutions/python/practice141.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
-| Number Complement | python | [practice182.py](solutions/python/practice182.py) | Incomplete Header (Note or Topic (missing)) |
 | Counting Valleys | python | [practice202.py](solutions/python/practice202.py) | Incomplete Header (Note or Topic (missing)) |
 | Stressful Subject | python | [practice227.py](solutions/python/practice227.py) | Incomplete Header (Note or Topic (missing)) |
 | Character Year Count Mapping | python | [practice237.py](solutions/python/practice237.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
