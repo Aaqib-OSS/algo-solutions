@@ -7,13 +7,13 @@ The folder structure remains language-based (`solutions/<language>/practice<n>.<
 
 ## Categories
 
-- [Array](#array) (122)
+- [Array](#array) (123)
 - [Dynamic Programming](#dynamic-programming) (4)
 - [Graph](#graph) (2)
 - [Hash Map / Set](#hash-map--set) (7)
 - [Math](#math) (88)
 - [Sorting & Search](#sorting--search) (12)
-- [String](#string) (115)
+- [String](#string) (114)
 - [Tree](#tree) (4)
 - [Unclassified](#unclassified) (125)
 
@@ -57,6 +57,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 | Find Common Elements Between Two Arrays | python | Easy | [practice262.py](solutions/python/practice262.py) | Complete |
 | Find Missing Elements | python | Easy | [practice306.py](solutions/python/practice306.py) | Complete |
 | Find Pivot Index | python | Easy | [practice378.py](solutions/python/practice378.py) | Incomplete Header (Note or Topic (missing)) |
+| Find Strings Containing a Specific Character | python | Easy | [practice89.py](solutions/python/practice89.py) | Complete |
 | Find the Difference of Two Arrays | python | Easy | [practice330.py](solutions/python/practice330.py) | Incomplete Header (Note or Topic (missing)) |
 | Highest Rank Number in an Array | python | Medium (6 kyu) | [practice219.py](solutions/python/practice219.py) | Complete |
 | Indexes of Subarray Sum | python | Medium | [practice263.py](solutions/python/practice263.py) | Complete |
@@ -328,7 +329,6 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 | Decode Ways | python | Medium | [practice428.py](solutions/python/practice428.py) | Complete |
 | Filter Strings by Substring | python | Unspecified | [practice67.py](solutions/python/practice67.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | Find Common Characters | python | Easy | [practice234.py](solutions/python/practice234.py) | Complete |
-| Find Strings Containing a Specific Character | python | Easy | [practice89.py](solutions/python/practice89.py) | Incomplete Header (Note or Topic (missing)) |
 | First Letter to Appear Twice | cpp | Easy | [practice10.cpp](solutions/cpp/practice10.cpp) | Complete |
 | First Letter to Appear Twice | python | Easy | [practice10.py](solutions/python/practice10.py) | Complete |
 | First Letter to Appear Twice | python | Easy | [practice116.py](solutions/python/practice116.py) | Complete |
@@ -553,7 +553,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 ## Solutions Needing Attention
 
 These solutions need headers, test cases, or implementation fixes. They are ideal for contributor PRs.
-**Total needing attention:** 95
+**Total needing attention:** 94
 
 | Problem | Language | File | Needs |
 |---|---|---|---|
@@ -644,7 +644,6 @@ These solutions need headers, test cases, or implementation fixes. They are idea
 | Time Limit Validator | python | [practice77.py](solutions/python/practice77.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | Character Triangle Pattern | python | [practice79.py](solutions/python/practice79.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | Check if All Arrays Have Same Elements | python | [practice80.py](solutions/python/practice80.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
-| Find Strings Containing a Specific Character | python | [practice89.py](solutions/python/practice89.py) | Incomplete Header (Note or Topic (missing)) |
 | Count Valid Pairs with Equal Values and Divisible Product of Indices | python | [practice91.py](solutions/python/practice91.py) | Incomplete Header (Note or Topic (missing)) |
 | Average of Array Excluding Minimum and Maximum | python | [practice92.py](solutions/python/practice92.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | Minimum Operations to Make Integers Divisible by 3 | python | [practice93.py](solutions/python/practice93.py) | Incomplete Header (Note or Topic (missing)) |
