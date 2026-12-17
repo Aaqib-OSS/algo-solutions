@@ -110,7 +110,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 | Rank Elements in an Array | python | Easy | [practice113.py](solutions/python/practice113.py) | Complete |
 | Rank Transform of an Array | python | Easy | [practice16.py](solutions/python/practice16.py) | Complete |
 | Rank Transform of an Array | python | Easy | [practice342.py](solutions/python/practice342.py) | Complete |
-| Remove Duplicates from Sorted Array | python | Easy | [practice135.py](solutions/python/practice135.py) | Incomplete Header (Note or Topic (missing)) |
+| Remove Duplicates from Sorted Array | python | Easy | [practice135.py](solutions/python/practice135.py) | Complete |
 | Remove Duplicates from Sorted List | python | Easy | [practice41.py](solutions/python/practice41.py) | Complete |
 | Remove Duplicates from Sorted List II | python | Medium | [practice365.py](solutions/python/practice365.py) | Incomplete Header (Note or Topic (missing)) |
 | Return the Missing Element | python | Easy (7 kyu) | [practice247.py](solutions/python/practice247.py) | Complete |
@@ -553,12 +553,11 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 ## Solutions Needing Attention
 
 These solutions need headers, test cases, or implementation fixes. They are ideal for contributor PRs.
-**Total needing attention:** 93
+**Total needing attention:** 92
 
 | Problem | Language | File | Needs |
 |---|---|---|---|
 | Keypad Phone Simulator | python | [practice122.py](solutions/python/practice122.py) | Incomplete Header (Source (blank), Difficulty (unrecognized)) |
-| Remove Duplicates from Sorted Array | python | [practice135.py](solutions/python/practice135.py) | Incomplete Header (Note or Topic (missing)) |
 | Valid Parentheses | python | [practice137.py](solutions/python/practice137.py) | Incomplete Header (Note or Topic (missing)) |
 | Longest Subarray With Sum Less Than or Equal to S | python | [practice140.py](solutions/python/practice140.py) | Incomplete Header (Source (blank), Difficulty (unrecognized)) |
 | Generate Permutations | python | [practice141.py](solutions/python/practice141.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
