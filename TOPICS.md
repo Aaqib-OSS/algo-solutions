@@ -7,11 +7,11 @@ The folder structure remains language-based (`solutions/<language>/practice<n>.<
 
 ## Categories
 
-- [Array](#array) (121)
+- [Array](#array) (122)
 - [Dynamic Programming](#dynamic-programming) (4)
 - [Graph](#graph) (2)
 - [Hash Map / Set](#hash-map--set) (7)
-- [Math](#math) (89)
+- [Math](#math) (88)
 - [Sorting & Search](#sorting--search) (12)
 - [String](#string) (115)
 - [Tree](#tree) (4)
@@ -45,6 +45,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 | Contains Duplicate | python | Easy | [practice158.py](solutions/python/practice158.py) | Complete |
 | Convert an Array Into a 2D Array With Conditions | python | Medium | [practice225.py](solutions/python/practice225.py) | Complete |
 | Count Elements Smaller Than Current Element | python | Easy | [practice96.py](solutions/python/practice96.py) | Incomplete Header (Note or Topic (missing)) |
+| Count Integers with Even Number of Digits | python | Easy | [practice87.py](solutions/python/practice87.py) | Complete |
 | Create Target Array in the Given Order | python | Easy | [practice199.py](solutions/python/practice199.py) | Complete |
 | Currying functions: multiply all elements in an array | python | Easy (7 kyu) | [practice386.py](solutions/python/practice386.py) | Complete |
 | Daily Temperatures | javascript | Medium | [practice9.js](solutions/javascript/practice9.js) | Complete |
@@ -199,7 +200,6 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 | Clear Digits | python | Easy | [practice72.py](solutions/python/practice72.py) | Complete |
 | Combination Sum | python | Medium | [practice397.py](solutions/python/practice397.py) | Incomplete Header (Note or Topic (missing)) |
 | Count Digit Appearances | python | Medium | [practice241.py](solutions/python/practice241.py) | Complete |
-| Count Integers with Even Number of Digits | python | Easy | [practice87.py](solutions/python/practice87.py) | Incomplete Header (Note or Topic (missing)) |
 | Count Number of Maximum Bitwise-OR Subsets | python | Medium | [practice157.py](solutions/python/practice157.py) | Complete |
 | Count Number of Pairs With Absolute Difference K | python | Easy | [practice260.py](solutions/python/practice260.py) | Complete |
 | Count Numbers with Even Number of Digits | python | Easy | [practice83.py](solutions/python/practice83.py) | Complete |
@@ -553,7 +553,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 ## Solutions Needing Attention
 
 These solutions need headers, test cases, or implementation fixes. They are ideal for contributor PRs.
-**Total needing attention:** 97
+**Total needing attention:** 96
 
 | Problem | Language | File | Needs |
 |---|---|---|---|
@@ -644,7 +644,6 @@ These solutions need headers, test cases, or implementation fixes. They are idea
 | Time Limit Validator | python | [practice77.py](solutions/python/practice77.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | Character Triangle Pattern | python | [practice79.py](solutions/python/practice79.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | Check if All Arrays Have Same Elements | python | [practice80.py](solutions/python/practice80.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
-| Count Integers with Even Number of Digits | python | [practice87.py](solutions/python/practice87.py) | Incomplete Header (Note or Topic (missing)) |
 | Sum of Multiples of 3, 5, or 7 | python | [practice88.py](solutions/python/practice88.py) | Incomplete Header (Note or Topic (missing)) |
 | Find Strings Containing a Specific Character | python | [practice89.py](solutions/python/practice89.py) | Incomplete Header (Note or Topic (missing)) |
 | Count Valid Pairs with Equal Values and Divisible Product of Indices | python | [practice91.py](solutions/python/practice91.py) | Incomplete Header (Note or Topic (missing)) |
