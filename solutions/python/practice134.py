@@ -1,6 +1,8 @@
 # Problem: 3Sum Closest
 # Source: https://leetcode.com/problems/3sum-closest/
 # Difficulty: Medium
+# Topic: Array / Sorting
+# Note: Ranks distinct values by abs(value) - abs(target), sorts by that rank, and sums the first three.
 
 def three_sum(arr, target):
 
