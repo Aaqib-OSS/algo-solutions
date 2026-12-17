@@ -3304,10 +3304,10 @@
     "difficulty": "Easy",
     "difficultyLabel": "Easy",
     "topics": [
-      "Arrays"
+      "Array / Math"
     ],
-    "note": "",
-    "lines": 17,
+    "note": "Updates each coefficient from the previous one, so no earlier row is stored.",
+    "lines": 19,
     "hasTest": true,
     "testPath": "tests/python/test_practice22.py",
     "path": "solutions/python/practice22.py"
