@@ -30,7 +30,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 
 | Problem | Language | Difficulty | File | Status |
 |---|---|---|---|---|
-| 3Sum Closest | python | Medium | [practice134.py](solutions/python/practice134.py) | Incomplete Header (Note or Topic (missing)) |
+| 3Sum Closest | python | Medium | [practice134.py](solutions/python/practice134.py) | Complete |
 | Array Partition | python | Easy | [practice144.py](solutions/python/practice144.py) | Complete |
 | Array Search | python | Easy (Basic) | [practice265.py](solutions/python/practice265.py) | Complete |
 | Average of Array Excluding Minimum and Maximum | python | Unspecified | [practice92.py](solutions/python/practice92.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
@@ -553,12 +553,11 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 ## Solutions Needing Attention
 
 These solutions need headers, test cases, or implementation fixes. They are ideal for contributor PRs.
-**Total needing attention:** 94
+**Total needing attention:** 93
 
 | Problem | Language | File | Needs |
 |---|---|---|---|
 | Keypad Phone Simulator | python | [practice122.py](solutions/python/practice122.py) | Incomplete Header (Source (blank), Difficulty (unrecognized)) |
-| 3Sum Closest | python | [practice134.py](solutions/python/practice134.py) | Incomplete Header (Note or Topic (missing)) |
 | Remove Duplicates from Sorted Array | python | [practice135.py](solutions/python/practice135.py) | Incomplete Header (Note or Topic (missing)) |
 | Valid Parentheses | python | [practice137.py](solutions/python/practice137.py) | Incomplete Header (Note or Topic (missing)) |
 | Longest Subarray With Sum Less Than or Equal to S | python | [practice140.py](solutions/python/practice140.py) | Incomplete Header (Source (blank), Difficulty (unrecognized)) |
