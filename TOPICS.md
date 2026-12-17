@@ -98,7 +98,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 | Next Greater Element I | python | Easy | [practice181.py](solutions/python/practice181.py) | Incomplete Header (Note or Topic (missing)) |
 | Next Greater Element I | python | Easy | [practice266.py](solutions/python/practice266.py) | Complete |
 | Non-unique Elements | python | Easy (Elementary+) | [practice55.py](solutions/python/practice55.py) | Complete |
-| Pascal Triangle | python | Easy | [practice22.py](solutions/python/practice22.py) | Incomplete Header (Note or Topic (missing)) |
+| Pascal Triangle | python | Easy | [practice22.py](solutions/python/practice22.py) | Complete |
 | Pascal's Triangle | python | Easy | [practice60.py](solutions/python/practice60.py) | Complete |
 | Peak Element | python | Medium | [practice368.py](solutions/python/practice368.py) | Complete |
 | Plus One Array | python | Medium (6 kyu) | [practice381.py](solutions/python/practice381.py) | Complete |
@@ -553,7 +553,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 ## Solutions Needing Attention
 
 These solutions need headers, test cases, or implementation fixes. They are ideal for contributor PRs.
-**Total needing attention:** 100
+**Total needing attention:** 99
 
 | Problem | Language | File | Needs |
 |---|---|---|---|
@@ -566,7 +566,6 @@ These solutions need headers, test cases, or implementation fixes. They are idea
 | Next Greater Element I | python | [practice181.py](solutions/python/practice181.py) | Incomplete Header (Note or Topic (missing)) |
 | Number Complement | python | [practice182.py](solutions/python/practice182.py) | Incomplete Header (Note or Topic (missing)) |
 | Counting Valleys | python | [practice202.py](solutions/python/practice202.py) | Incomplete Header (Note or Topic (missing)) |
-| Pascal Triangle | python | [practice22.py](solutions/python/practice22.py) | Incomplete Header (Note or Topic (missing)) |
 | Stressful Subject | python | [practice227.py](solutions/python/practice227.py) | Incomplete Header (Note or Topic (missing)) |
 | Character Year Count Mapping | python | [practice237.py](solutions/python/practice237.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | Sum of Ones in Binary | python | [practice25.py](solutions/python/practice25.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
