@@ -263,7 +263,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 | Sum of Multiples | python | Easy | [practice185.py](solutions/python/practice185.py) | Complete |
 | Sum of Multiples | python | Easy | [practice66.py](solutions/python/practice66.py) | Complete |
 | Sum of Multiples of 3 and 5 | python | Easy | [practice42.py](solutions/python/practice42.py) | Complete |
-| Sum of Multiples of 3, 5, or 7 | python | Easy | [practice88.py](solutions/python/practice88.py) | Incomplete Header (Note or Topic (missing)) |
+| Sum of Multiples of 3, 5, or 7 | python | Easy | [practice88.py](solutions/python/practice88.py) | Complete |
 | Sum of Odd Cubed Numbers | python | Easy (7 kyu) | [practice222.py](solutions/python/practice222.py) | Complete |
 | Sum of Ones in Binary | python | Unspecified | [practice25.py](solutions/python/practice25.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | Sum of Pairs | python | Medium (5 kyu) | [practice403.py](solutions/python/practice403.py) | Complete |
@@ -553,7 +553,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 ## Solutions Needing Attention
 
 These solutions need headers, test cases, or implementation fixes. They are ideal for contributor PRs.
-**Total needing attention:** 96
+**Total needing attention:** 95
 
 | Problem | Language | File | Needs |
 |---|---|---|---|
@@ -644,7 +644,6 @@ These solutions need headers, test cases, or implementation fixes. They are idea
 | Time Limit Validator | python | [practice77.py](solutions/python/practice77.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | Character Triangle Pattern | python | [practice79.py](solutions/python/practice79.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | Check if All Arrays Have Same Elements | python | [practice80.py](solutions/python/practice80.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
-| Sum of Multiples of 3, 5, or 7 | python | [practice88.py](solutions/python/practice88.py) | Incomplete Header (Note or Topic (missing)) |
 | Find Strings Containing a Specific Character | python | [practice89.py](solutions/python/practice89.py) | Incomplete Header (Note or Topic (missing)) |
 | Count Valid Pairs with Equal Values and Divisible Product of Indices | python | [practice91.py](solutions/python/practice91.py) | Incomplete Header (Note or Topic (missing)) |
 | Average of Array Excluding Minimum and Maximum | python | [practice92.py](solutions/python/practice92.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
