@@ -1002,8 +1002,8 @@
     "topics": [
       "Arrays"
     ],
-    "note": "Brute force: for each index, multiplies every other element into the answer (no division), O(n^2)",
-    "lines": 19,
+    "note": "Combine the products to the left and right of each index without division. (Time: O(n), Space: O(1) beyond the input and result.)",
+    "lines": 23,
     "hasTest": true,
     "testPath": "tests/python/test_practice111.py",
     "path": "solutions/python/practice111.py"
