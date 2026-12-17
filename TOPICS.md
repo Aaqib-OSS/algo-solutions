@@ -97,7 +97,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 | Minimum Distance to the Target Element | python | Easy | [practice293.py](solutions/python/practice293.py) | Complete |
 | Most Frequent Even Element | python | Easy | [practice115.py](solutions/python/practice115.py) | Complete |
 | Move Zeroes | cpp | Easy | [practice3.cpp](solutions/cpp/practice3.cpp) | Complete |
-| Next Greater Element I | python | Easy | [practice181.py](solutions/python/practice181.py) | Incomplete Header (Note or Topic (missing)) |
+| Next Greater Element I | python | Easy | [practice181.py](solutions/python/practice181.py) | Complete |
 | Next Greater Element I | python | Easy | [practice266.py](solutions/python/practice266.py) | Complete |
 | Non-unique Elements | python | Easy (Elementary+) | [practice55.py](solutions/python/practice55.py) | Complete |
 | Pascal Triangle | python | Easy | [practice22.py](solutions/python/practice22.py) | Complete |
@@ -553,14 +553,13 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 ## Solutions Needing Attention
 
 These solutions need headers, test cases, or implementation fixes. They are ideal for contributor PRs.
-**Total needing attention:** 91
+**Total needing attention:** 90
 
 | Problem | Language | File | Needs |
 |---|---|---|---|
 | Keypad Phone Simulator | python | [practice122.py](solutions/python/practice122.py) | Incomplete Header (Source (blank), Difficulty (unrecognized)) |
 | Longest Subarray With Sum Less Than or Equal to S | python | [practice140.py](solutions/python/practice140.py) | Incomplete Header (Source (blank), Difficulty (unrecognized)) |
 | Generate Permutations | python | [practice141.py](solutions/python/practice141.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
-| Next Greater Element I | python | [practice181.py](solutions/python/practice181.py) | Incomplete Header (Note or Topic (missing)) |
 | Number Complement | python | [practice182.py](solutions/python/practice182.py) | Incomplete Header (Note or Topic (missing)) |
 | Counting Valleys | python | [practice202.py](solutions/python/practice202.py) | Incomplete Header (Note or Topic (missing)) |
 | Stressful Subject | python | [practice227.py](solutions/python/practice227.py) | Incomplete Header (Note or Topic (missing)) |
