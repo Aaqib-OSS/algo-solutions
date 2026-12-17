@@ -8054,7 +8054,7 @@
       "Arrays"
     ],
     "note": "usus stack of indexes to find the sapan of each day's price.",
-    "lines": 26,
+    "lines": 27,
     "hasTest": true,
     "testPath": "tests/python/test_practice440.py",
     "path": "solutions/python/practice440.py"
