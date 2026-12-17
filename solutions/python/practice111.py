@@ -1,19 +1,23 @@
 # Problem: Product of Array Except Self
 # Source: https://leetcode.com/problems/product-of-array-except-self/
 # Difficulty: Medium
-# Note: Brute force: for each index, multiplies every other element into the answer (no division), O(n^2)
+# Note: Combine the products to the left and right of each index without division.
+# Time: O(n), Space: O(1) beyond the input and result.
 
 n = int(input('Enter the number of elements: '))
 print(f"Enter {n} elements:")
 arr = list(map(int, input().split()))
 res = [1] * n
 
+prefix = 1
 for i in range(n):
-    for j in range(n):
-        if i == j:
-            continue
+    res[i] = prefix
+    prefix *= arr[i]
 
-        res[i] *= arr[j]
+suffix = 1
+for i in range(n - 1, -1, -1):
+    res[i] *= suffix
+    suffix *= arr[i]
 
 print("Product array is:")
 print(" ".join(map(str, res)))
