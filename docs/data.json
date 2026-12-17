@@ -1525,9 +1525,9 @@
     "difficulty": "Easy",
     "difficultyLabel": "Easy",
     "topics": [
-      "Stack & Queue"
+      "Stack / String"
     ],
-    "note": "",
+    "note": "Maps each closing bracket to its opening partner and uses a list to hold unmatched opening brackets.",
     "lines": 26,
     "hasTest": true,
     "testPath": "tests/python/test_practice137.py",
