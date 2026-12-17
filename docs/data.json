@@ -2470,10 +2470,10 @@
     "difficulty": "Easy",
     "difficultyLabel": "Easy",
     "topics": [
-      "Stack & Queue"
+      "Array / Stack"
     ],
-    "note": "",
-    "lines": 26,
+    "note": "For each value in nums1, finds it in nums2 and scans right for the first larger value, else -1.",
+    "lines": 28,
     "hasTest": true,
     "testPath": "tests/python/test_practice181.py",
     "path": "solutions/python/practice181.py"
