@@ -219,7 +219,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 | Find Numbers with Even Number of Digits | python | Easy | [practice318.py](solutions/python/practice318.py) | Complete |
 | Find the Missing Number | python | Easy | [practice109.py](solutions/python/practice109.py) | Complete |
 | Find the Number of Good Pairs I | python | Easy | [practice198.py](solutions/python/practice198.py) | Complete |
-| Finding 3-Digit Even Numbers | python | Easy | [practice327.py](solutions/python/practice327.py) | Incomplete Header (Note or Topic (missing)) |
+| Finding 3-Digit Even Numbers | python | Easy | [practice327.py](solutions/python/practice327.py) | Complete |
 | GCD of Odd and Even Sums | python | Easy | [practice191.py](solutions/python/practice191.py) | Complete |
 | Happy Number | python | Easy | [practice336.py](solutions/python/practice336.py) | Incomplete Header (Note or Topic (missing)) |
 | How Many Numbers Are Smaller Than the Current Number | python | Easy | [practice153.py](solutions/python/practice153.py) | Complete |
@@ -556,7 +556,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 ## Solutions Needing Attention
 
 These solutions need headers, test cases, or implementation fixes. They are ideal for contributor PRs.
-**Total needing attention:** 87
+**Total needing attention:** 86
 
 | Problem | Language | File | Needs |
 |---|---|---|---|
@@ -577,7 +577,6 @@ These solutions need headers, test cases, or implementation fixes. They are idea
 | Sum of Values at Indices With K Set Bits | python | [practice324.py](solutions/python/practice324.py) | Incomplete Header (Note or Topic (missing)) |
 | Counting Words With a Given Prefix | python | [practice325.py](solutions/python/practice325.py) | Incomplete Header (Note or Topic (missing)) |
 | Minimum Sum of Four Digit Number After Splitting Digits | python | [practice326.py](solutions/python/practice326.py) | Incomplete Header (Note or Topic (missing)) |
-| Finding 3-Digit Even Numbers | python | [practice327.py](solutions/python/practice327.py) | Incomplete Header (Note or Topic (missing)) |
 | Max Consecutive Ones | python | [practice328.py](solutions/python/practice328.py) | Incomplete Header (Note or Topic (missing)) |
 | Print in Order | python | [practice329.py](solutions/python/practice329.py) | Incomplete Header (Note or Topic (missing)) |
 | Find the Difference of Two Arrays | python | [practice330.py](solutions/python/practice330.py) | Incomplete Header (Note or Topic (missing)) |
