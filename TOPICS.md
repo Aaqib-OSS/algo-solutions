@@ -235,7 +235,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 | Minimum Operations to Make Integers Divisible by 3 | python | Easy | [practice93.py](solutions/python/practice93.py) | Incomplete Header (Note or Topic (missing)) |
 | Minimum Operations to Reduce Number to One | python | Medium | [practice105.py](solutions/python/practice105.py) | Complete |
 | Minimum Path Sum | python | Medium | [practice19.py](solutions/python/practice19.py) | Complete |
-| Minimum Sum of Four Digit Number After Splitting Digits | python | Easy | [practice326.py](solutions/python/practice326.py) | Incomplete Header (Note or Topic (missing)) |
+| Minimum Sum of Four Digit Number After Splitting Digits | python | Easy | [practice326.py](solutions/python/practice326.py) | Complete |
 | Mirror Distance of an Integer | python | Easy | [practice162.py](solutions/python/practice162.py) | Complete |
 | Most Frequent Even Number | python | Unspecified | [practice70.py](solutions/python/practice70.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | N-th Fibonacci | python | Medium (6 kyu) | [practice229.py](solutions/python/practice229.py) | Complete |
@@ -556,7 +556,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 ## Solutions Needing Attention
 
 These solutions need headers, test cases, or implementation fixes. They are ideal for contributor PRs.
-**Total needing attention:** 79
+**Total needing attention:** 78
 
 | Problem | Language | File | Needs |
 |---|---|---|---|
@@ -575,7 +575,6 @@ These solutions need headers, test cases, or implementation fixes. They are idea
 | Not In Place | python | [practice308.py](solutions/python/practice308.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | Generate Palindrome ASCII | python | [practice31.py](solutions/python/practice31.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | Sum of Values at Indices With K Set Bits | python | [practice324.py](solutions/python/practice324.py) | Incomplete Header (Note or Topic (missing)) |
-| Minimum Sum of Four Digit Number After Splitting Digits | python | [practice326.py](solutions/python/practice326.py) | Incomplete Header (Note or Topic (missing)) |
 | Max Consecutive Ones | python | [practice328.py](solutions/python/practice328.py) | Incomplete Header (Note or Topic (missing)) |
 | Print in Order | python | [practice329.py](solutions/python/practice329.py) | Incomplete Header (Note or Topic (missing)) |
 | Jumping on the Clouds | python | [practice332.py](solutions/python/practice332.py) | Incomplete Header (Note or Topic (missing)) |
