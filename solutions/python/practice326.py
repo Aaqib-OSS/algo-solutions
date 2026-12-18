@@ -1,6 +1,8 @@
 # Problem: Minimum Sum of Four Digit Number After Splitting Digits
 # Source: https://leetcode.com/problems/minimum-sum-of-four-digit-number-after-splitting-digits/
 # Difficulty: Easy
+# Topic: Math
+# Note: Sorting digits: sorts the four digits and pairs the smallest with the largest and the two middle digits to form the minimum sum.
 
 class Solution:
     def minimumSum(self, num: int) -> int:
