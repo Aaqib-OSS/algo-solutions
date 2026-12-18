@@ -6969,11 +6969,12 @@
     "difficulty": "Hard",
     "difficultyLabel": "4 kyu",
     "topics": [
-      "Strings",
-      "Math"
+      "Permutation",
+      "Next Permutation",
+      "Two Pointers"
     ],
-    "note": "",
-    "lines": 27,
+    "note": "Scan from the right for the first digit smaller than its neighbour (the pivot), returning -1 if there is none; swap the pivot with the rightmost larger digit, then sort the suffix ascending for the smallest larger arrangement.",
+    "lines": 29,
     "hasTest": true,
     "testPath": "tests/python/test_practice389.py",
     "path": "solutions/python/practice389.py"
