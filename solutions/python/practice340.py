@@ -18,16 +18,25 @@ class Solution(object):
                 res[top][i] = cur
                 cur += 1
             top += 1
+
             for i in range(top, bottom + 1):
                 res[i][right] = cur
                 cur += 1
             right -= 1
+
             for i in range(right, left-1, -1):
                 res[bottom][i] = cur
                 cur += 1
             bottom -= 1
+
             for i in range(bottom, top-1, -1):
                 res[i][left] = cur
                 cur += 1
             left += 1
+
         return res
+
+s = Solution()
+print(s.generateMatrix(3)) # [[1,2,3],[8,9,4],[7,6,5]]
+print(s.generateMatrix(1)) # [[1]]
+print(s.generateMatrix(2)) # [[1,2],[4,3]]
