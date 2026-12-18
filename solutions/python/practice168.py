@@ -4,6 +4,7 @@
 # Note: Calculates the total number of vowels across all possible substrings in linear time.
 
 def vowel_recognition(s):
+    """Count vowel occurrences across all substrings of s."""
     vowels = set("aeiouAEIOU")
     count = 0
     n = len(s)
