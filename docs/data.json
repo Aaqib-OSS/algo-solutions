@@ -6758,10 +6758,11 @@
     "difficulty": "Medium",
     "difficultyLabel": "Medium",
     "topics": [
-      "Matrix"
+      "Matrix",
+      "Simulation"
     ],
-    "note": "",
-    "lines": 40,
+    "note": "Walk the four edges with left/right/top/bottom boundaries, shrinking each boundary after traversing its edge and re-checking the bounds before the bottom and left passes so single rows or columns are not revisited.",
+    "lines": 41,
     "hasTest": true,
     "testPath": "tests/python/test_practice379.py",
     "path": "solutions/python/practice379.py"
