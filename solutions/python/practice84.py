@@ -17,6 +17,7 @@
 # Status: ✅ SOLVED
 
 def solveNQueens(n):
+    """Return all distinct solutions to the N-Queens puzzle."""
     def is_safe(board, row, col):
         # Check row
         for j in range(n):
