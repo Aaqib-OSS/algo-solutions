@@ -6740,11 +6740,10 @@
     "difficulty": "Easy",
     "difficultyLabel": "Easy",
     "topics": [
-      "Searching",
       "Arrays"
     ],
-    "note": "",
-    "lines": 16,
+    "note": "Prefix and suffix sums: for each index, compares sum(nums[:i]) with sum(nums[i+1:]) and returns the first index where they are equal, or -1.",
+    "lines": 18,
     "hasTest": true,
     "testPath": "tests/python/test_practice378.py",
     "path": "solutions/python/practice378.py"
