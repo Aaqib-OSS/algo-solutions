@@ -132,7 +132,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 | Sort Array by Increasing Frequency | python | Easy | [practice399.py](solutions/python/practice399.py) | Incomplete Header (Note or Topic (missing)) |
 | Sort arrays - 1 | python | Easy (7 kyu) | [practice376.py](solutions/python/practice376.py) | Complete |
 | Spiral Matrix | python | Medium | [practice131.py](solutions/python/practice131.py) | Complete |
-| Spiral Matrix | python | Medium | [practice379.py](solutions/python/practice379.py) | Incomplete Header (Note or Topic (missing)) |
+| Spiral Matrix | python | Medium | [practice379.py](solutions/python/practice379.py) | Complete |
 | Spiral Matrix | python | Medium | [practice5.py](solutions/python/practice5.py) | Complete |
 | Spiral Matrix 2 | python | Medium | [practice126.py](solutions/python/practice126.py) | Complete |
 | Spiral Matrix Display | python | Medium | [practice121.py](solutions/python/practice121.py) | Complete |
@@ -239,7 +239,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 | Mirror Distance of an Integer | python | Easy | [practice162.py](solutions/python/practice162.py) | Complete |
 | Most Frequent Even Number | python | Unspecified | [practice70.py](solutions/python/practice70.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | N-th Fibonacci | python | Medium (6 kyu) | [practice229.py](solutions/python/practice229.py) | Complete |
-| Next bigger number with the same digits | python | Hard (4 kyu) | [practice389.py](solutions/python/practice389.py) | Incomplete Header (Note or Topic (missing)) |
+| Next bigger number with the same digits | python | Hard (4 kyu) | [practice389.py](solutions/python/practice389.py) | Complete |
 | Number Complement | python | Easy | [practice182.py](solutions/python/practice182.py) | Complete |
 | Number Complement | python | Easy | [practice267.py](solutions/python/practice267.py) | Complete |
 | Number Line Jumps | python | Easy | [practice281.py](solutions/python/practice281.py) | Complete |
@@ -556,7 +556,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 ## Solutions Needing Attention
 
 These solutions need headers, test cases, or implementation fixes. They are ideal for contributor PRs.
-**Total needing attention:** 78
+**Total needing attention:** 76
 
 | Problem | Language | File | Needs |
 |---|---|---|---|
@@ -598,11 +598,9 @@ These solutions need headers, test cases, or implementation fixes. They are idea
 | Reverse Bits | python | [practice366.py](solutions/python/practice366.py) | Incomplete Header (Note or Topic (missing)) |
 | Minimum Absolute Difference | python | [practice367.py](solutions/python/practice367.py) | Incomplete Header (Note or Topic (missing)) |
 | Rotate List | python | [practice377.py](solutions/python/practice377.py) | Incomplete Header (Note or Topic (missing)) |
-| Spiral Matrix | python | [practice379.py](solutions/python/practice379.py) | Incomplete Header (Note or Topic (missing)) |
 | CamelCase | python | [practice382.py](solutions/python/practice382.py) | Incomplete Header (Note or Topic (missing)) |
 | Counting Sort 1 | python | [practice384.py](solutions/python/practice384.py) | Incomplete Header (Note or Topic (missing)) |
 | Strip Comments | python | [practice388.py](solutions/python/practice388.py) | Incomplete Header (Note or Topic (missing)) |
-| Next bigger number with the same digits | python | [practice389.py](solutions/python/practice389.py) | Incomplete Header (Note or Topic (missing)) |
 | Count IP Addresses | python | [practice390.py](solutions/python/practice390.py) | Incomplete Header (Note or Topic (missing)) |
 | Most frequently used words in a text | python | [practice391.py](solutions/python/practice391.py) | Incomplete Header (Note or Topic (missing)) |
 | Tic-Tac-Toe Checker | python | [practice393.py](solutions/python/practice393.py) | Incomplete Header (Note or Topic (missing)) |
