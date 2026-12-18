@@ -9171,11 +9171,10 @@
     "difficulty": "Easy",
     "difficultyLabel": "Easy",
     "topics": [
-      "Arrays",
-      "Math"
+      "Arrays"
     ],
-    "note": "",
-    "lines": 12,
+    "note": "Prefix sum: builds each running total by summing the slice arr[:i] for i from 1 to n.",
+    "lines": 14,
     "hasTest": true,
     "testPath": "tests/python/test_practice94.py",
     "path": "solutions/python/practice94.py"
