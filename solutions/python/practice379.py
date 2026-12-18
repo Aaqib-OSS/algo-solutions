@@ -1,10 +1,11 @@
 # Problem: Spiral Matrix
 # Source: https://leetcode.com/problems/spiral-matrix/
 # Difficulty: Medium
+# Topic: Matrix, Simulation
+# Note: Walk the four edges with left/right/top/bottom boundaries, shrinking each boundary after traversing its edge and re-checking the bounds before the bottom and left passes so single rows or columns are not revisited.
 
 class Solution(object):
     def spiralOrder(self, matrix):
-        
         left = 0
         right = len(matrix[0]) - 1
         top = 0
