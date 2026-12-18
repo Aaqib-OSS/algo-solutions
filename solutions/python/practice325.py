@@ -1,6 +1,8 @@
 # Problem: Counting Words With a Given Prefix
 # Source: https://leetcode.com/problems/counting-words-with-a-given-prefix/
 # Difficulty: Easy
+# Topic: String
+# Note: Prefix scan: iterates over the words and counts those for which startswith matches the given prefix.
 
 class Solution:
     def prefixCount(self, words, pref: str) -> int:
@@ -12,5 +14,5 @@ class Solution:
         return count
 
 s = Solution()
-print(s.prefixCount(["leetcode","win","loops","success"], 'code'))  # 0
-print(s.prefixCount(["pay","attention","practice","attend"], 'at')) # 2
+print(s.prefixCount(["leetcode", "win", "loops", "success"], 'code')) # 0
+print(s.prefixCount(["pay", "attention", "practice", "attend"], 'at')) # 2
