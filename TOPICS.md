@@ -309,7 +309,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 | Build Tower | python | Medium (6 kyu) | [practice432.py](solutions/python/practice432.py) | Complete |
 | Calculate Digit Sum of a String | haskell | Easy | [practice1.hs](solutions/haskell/practice1.hs) | Complete |
 | Calculate Percentage of Letter in String | python | Easy | [practice102.py](solutions/python/practice102.py) | Complete |
-| CamelCase | python | Easy | [practice382.py](solutions/python/practice382.py) | Incomplete Header (Note or Topic (missing)) |
+| CamelCase | python | Easy | [practice382.py](solutions/python/practice382.py) | Complete |
 | Character Frequency Counter | python | Unspecified | [practice415.py](solutions/python/practice415.py) | Incomplete Header (Difficulty (missing), Note or Topic (missing)) |
 | Character Percentage in String | python | Easy | [practice43.py](solutions/python/practice43.py) | Complete |
 | Character Triangle Pattern | python | Unspecified | [practice79.py](solutions/python/practice79.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
@@ -556,7 +556,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 ## Solutions Needing Attention
 
 These solutions need headers, test cases, or implementation fixes. They are ideal for contributor PRs.
-**Total needing attention:** 74
+**Total needing attention:** 73
 
 | Problem | Language | File | Needs |
 |---|---|---|---|
@@ -598,7 +598,6 @@ These solutions need headers, test cases, or implementation fixes. They are idea
 | Reverse Bits | python | [practice366.py](solutions/python/practice366.py) | Incomplete Header (Note or Topic (missing)) |
 | Minimum Absolute Difference | python | [practice367.py](solutions/python/practice367.py) | Incomplete Header (Note or Topic (missing)) |
 | Rotate List | python | [practice377.py](solutions/python/practice377.py) | Incomplete Header (Note or Topic (missing)) |
-| CamelCase | python | [practice382.py](solutions/python/practice382.py) | Incomplete Header (Note or Topic (missing)) |
 | Count IP Addresses | python | [practice390.py](solutions/python/practice390.py) | Incomplete Header (Note or Topic (missing)) |
 | Most frequently used words in a text | python | [practice391.py](solutions/python/practice391.py) | Incomplete Header (Note or Topic (missing)) |
 | Tic-Tac-Toe Checker | python | [practice393.py](solutions/python/practice393.py) | Incomplete Header (Note or Topic (missing)) |
