@@ -229,7 +229,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 | Largest Number At Least Twice of Others | python | Easy | [practice61.py](solutions/python/practice61.py) | Complete |
 | Largest Prime Factor | python | Easy (1%) | [practice439.py](solutions/python/practice439.py) | Complete |
 | Left and Right Sum Differences | python | Easy | [practice145.py](solutions/python/practice145.py) | Complete |
-| Maximum 69 Number | python | Easy | [practice323.py](solutions/python/practice323.py) | Incomplete Header (Note or Topic (missing)) |
+| Maximum 69 Number | python | Easy | [practice323.py](solutions/python/practice323.py) | Complete |
 | Minimum Bit Flips to Convert Number | python | Easy | [practice183.py](solutions/python/practice183.py) | Complete |
 | Minimum Number of Jumps | python | Medium | [practice433.py](solutions/python/practice433.py) | Complete |
 | Minimum Operations to Make Integers Divisible by 3 | python | Easy | [practice93.py](solutions/python/practice93.py) | Incomplete Header (Note or Topic (missing)) |
@@ -556,7 +556,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 ## Solutions Needing Attention
 
 These solutions need headers, test cases, or implementation fixes. They are ideal for contributor PRs.
-**Total needing attention:** 88
+**Total needing attention:** 87
 
 | Problem | Language | File | Needs |
 |---|---|---|---|
@@ -574,7 +574,6 @@ These solutions need headers, test cases, or implementation fixes. They are idea
 | Cable Connection Optimization | python | [practice3.py](solutions/python/practice3.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | Not In Place | python | [practice308.py](solutions/python/practice308.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | Generate Palindrome ASCII | python | [practice31.py](solutions/python/practice31.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
-| Maximum 69 Number | python | [practice323.py](solutions/python/practice323.py) | Incomplete Header (Note or Topic (missing)) |
 | Sum of Values at Indices With K Set Bits | python | [practice324.py](solutions/python/practice324.py) | Incomplete Header (Note or Topic (missing)) |
 | Counting Words With a Given Prefix | python | [practice325.py](solutions/python/practice325.py) | Incomplete Header (Note or Topic (missing)) |
 | Minimum Sum of Four Digit Number After Splitting Digits | python | [practice326.py](solutions/python/practice326.py) | Incomplete Header (Note or Topic (missing)) |
