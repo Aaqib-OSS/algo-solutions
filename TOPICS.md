@@ -57,7 +57,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 | Final Array State After K Multiplication Operations I | python | Easy | [practice200.py](solutions/python/practice200.py) | Complete |
 | Find Common Elements Between Two Arrays | python | Easy | [practice262.py](solutions/python/practice262.py) | Complete |
 | Find Missing Elements | python | Easy | [practice306.py](solutions/python/practice306.py) | Complete |
-| Find Pivot Index | python | Easy | [practice378.py](solutions/python/practice378.py) | Incomplete Header (Note or Topic (missing)) |
+| Find Pivot Index | python | Easy | [practice378.py](solutions/python/practice378.py) | Complete |
 | Find Strings Containing a Specific Character | python | Easy | [practice89.py](solutions/python/practice89.py) | Complete |
 | Find the Difference of Two Arrays | python | Easy | [practice330.py](solutions/python/practice330.py) | Complete |
 | Highest Rank Number in an Array | python | Medium (6 kyu) | [practice219.py](solutions/python/practice219.py) | Complete |
@@ -556,7 +556,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 ## Solutions Needing Attention
 
 These solutions need headers, test cases, or implementation fixes. They are ideal for contributor PRs.
-**Total needing attention:** 81
+**Total needing attention:** 80
 
 | Problem | Language | File | Needs |
 |---|---|---|---|
@@ -600,7 +600,6 @@ These solutions need headers, test cases, or implementation fixes. They are idea
 | Reverse Bits | python | [practice366.py](solutions/python/practice366.py) | Incomplete Header (Note or Topic (missing)) |
 | Minimum Absolute Difference | python | [practice367.py](solutions/python/practice367.py) | Incomplete Header (Note or Topic (missing)) |
 | Rotate List | python | [practice377.py](solutions/python/practice377.py) | Incomplete Header (Note or Topic (missing)) |
-| Find Pivot Index | python | [practice378.py](solutions/python/practice378.py) | Incomplete Header (Note or Topic (missing)) |
 | Spiral Matrix | python | [practice379.py](solutions/python/practice379.py) | Incomplete Header (Note or Topic (missing)) |
 | CamelCase | python | [practice382.py](solutions/python/practice382.py) | Incomplete Header (Note or Topic (missing)) |
 | Counting Sort 1 | python | [practice384.py](solutions/python/practice384.py) | Incomplete Header (Note or Topic (missing)) |
