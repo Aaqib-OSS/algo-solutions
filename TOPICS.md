@@ -326,7 +326,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 | Count CamelCase Words | python | Easy | [practice112.py](solutions/python/practice112.py) | Complete |
 | Count Capital Letters in String | python | Unspecified | [practice4.py](solutions/python/practice4.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | Count Even Letters | python | Unspecified | [practice345.py](solutions/python/practice345.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
-| Counting Words With a Given Prefix | python | Easy | [practice325.py](solutions/python/practice325.py) | Incomplete Header (Note or Topic (missing)) |
+| Counting Words With a Given Prefix | python | Easy | [practice325.py](solutions/python/practice325.py) | Complete |
 | Create Phone Number | python | Medium (6 kyu) | [practice40.py](solutions/python/practice40.py) | Complete |
 | Data Reverse | python | Medium (6 kyu) | [practice217.py](solutions/python/practice217.py) | Complete |
 | Decode Ways | python | Medium | [practice428.py](solutions/python/practice428.py) | Complete |
@@ -556,7 +556,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 ## Solutions Needing Attention
 
 These solutions need headers, test cases, or implementation fixes. They are ideal for contributor PRs.
-**Total needing attention:** 80
+**Total needing attention:** 79
 
 | Problem | Language | File | Needs |
 |---|---|---|---|
@@ -575,7 +575,6 @@ These solutions need headers, test cases, or implementation fixes. They are idea
 | Not In Place | python | [practice308.py](solutions/python/practice308.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | Generate Palindrome ASCII | python | [practice31.py](solutions/python/practice31.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | Sum of Values at Indices With K Set Bits | python | [practice324.py](solutions/python/practice324.py) | Incomplete Header (Note or Topic (missing)) |
-| Counting Words With a Given Prefix | python | [practice325.py](solutions/python/practice325.py) | Incomplete Header (Note or Topic (missing)) |
 | Minimum Sum of Four Digit Number After Splitting Digits | python | [practice326.py](solutions/python/practice326.py) | Incomplete Header (Note or Topic (missing)) |
 | Max Consecutive Ones | python | [practice328.py](solutions/python/practice328.py) | Incomplete Header (Note or Topic (missing)) |
 | Print in Order | python | [practice329.py](solutions/python/practice329.py) | Incomplete Header (Note or Topic (missing)) |
