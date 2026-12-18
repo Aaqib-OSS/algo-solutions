@@ -137,7 +137,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 | Spiral Matrix 2 | python | Medium | [practice126.py](solutions/python/practice126.py) | Complete |
 | Spiral Matrix Display | python | Medium | [practice121.py](solutions/python/practice121.py) | Complete |
 | Spiral Matrix II | python | Medium | [practice11.py](solutions/python/practice11.py) | Complete |
-| Spiral Matrix II | python | Medium | [practice340.py](solutions/python/practice340.py) | Incomplete Header (Note or Topic (missing)) |
+| Spiral Matrix II | python | Medium | [practice340.py](solutions/python/practice340.py) | Complete |
 | Split the Array | python | Easy | [practice321.py](solutions/python/practice321.py) | Complete |
 | Squares of a Sorted Array | python | Easy | [practice180.py](solutions/python/practice180.py) | Complete |
 | Stock Span Problem | python | Medium | [practice440.py](solutions/python/practice440.py) | Complete |
@@ -556,7 +556,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 ## Solutions Needing Attention
 
 These solutions need headers, test cases, or implementation fixes. They are ideal for contributor PRs.
-**Total needing attention:** 82
+**Total needing attention:** 81
 
 | Problem | Language | File | Needs |
 |---|---|---|---|
@@ -584,7 +584,6 @@ These solutions need headers, test cases, or implementation fixes. They are idea
 | Sort an array of 0s, 1s and 2s without using any sorting algorithm. | python | [practice335.py](solutions/python/practice335.py) | Incomplete Header (Note or Topic (missing)) |
 | Merge Intervals | python | [practice337.py](solutions/python/practice337.py) | Incomplete Header (Note or Topic (missing)) |
 | Find the Difference | python | [practice339.py](solutions/python/practice339.py) | Incomplete Header (Note or Topic (missing)) |
-| Spiral Matrix II | python | [practice340.py](solutions/python/practice340.py) | Incomplete Header (Note or Topic (missing)) |
 | Generate Parentheses | python | [practice341.py](solutions/python/practice341.py) | Incomplete Header (Note or Topic (missing)) |
 | Count Even Letters | python | [practice345.py](solutions/python/practice345.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | Vowel and Consonant Counter | python | [practice355.py](solutions/python/practice355.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
