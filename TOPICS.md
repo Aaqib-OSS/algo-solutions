@@ -124,7 +124,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 | Rotting Oranges | python | Medium | [practice435.py](solutions/python/practice435.py) | Complete |
 | Running Sum of 1d Array | cpp | Easy | [practice11.cpp](solutions/cpp/practice11.cpp) | Complete |
 | Running Sum of 1d Array | python | Easy | [practice154.py](solutions/python/practice154.py) | Complete |
-| Running Sum of 1D Array | python | Easy | [practice94.py](solutions/python/practice94.py) | Incomplete Header (Note or Topic (missing)) |
+| Running Sum of 1D Array | python | Easy | [practice94.py](solutions/python/practice94.py) | Complete |
 | Search in Rotated Sorted Array | cpp | Medium | [practice6.cpp](solutions/cpp/practice6.cpp) | Complete |
 | Smallest Range I | python | Easy | [practice233.py](solutions/python/practice233.py) | Complete |
 | Sort an array containing 0s, 1s and 2s | python | Medium | [practice34.py](solutions/python/practice34.py) | Complete |
@@ -556,7 +556,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 ## Solutions Needing Attention
 
 These solutions need headers, test cases, or implementation fixes. They are ideal for contributor PRs.
-**Total needing attention:** 89
+**Total needing attention:** 88
 
 | Problem | Language | File | Needs |
 |---|---|---|---|
@@ -645,7 +645,6 @@ These solutions need headers, test cases, or implementation fixes. They are idea
 | Count Valid Pairs with Equal Values and Divisible Product of Indices | python | [practice91.py](solutions/python/practice91.py) | Incomplete Header (Note or Topic (missing)) |
 | Average of Array Excluding Minimum and Maximum | python | [practice92.py](solutions/python/practice92.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | Minimum Operations to Make Integers Divisible by 3 | python | [practice93.py](solutions/python/practice93.py) | Incomplete Header (Note or Topic (missing)) |
-| Running Sum of 1D Array | python | [practice94.py](solutions/python/practice94.py) | Incomplete Header (Note or Topic (missing)) |
 | Number of Steps to Reduce a Number to Zero | python | [practice95.py](solutions/python/practice95.py) | Incomplete Header (Note or Topic (missing)) |
 | Count Elements Smaller Than Current Element | python | [practice96.py](solutions/python/practice96.py) | Incomplete Header (Note or Topic (missing)) |
 | Days to Wait for a Luckier Day | python | [practice98.py](solutions/python/practice98.py) | Incomplete Header (Note or Topic (missing)) |
