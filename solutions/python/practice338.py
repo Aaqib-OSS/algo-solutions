@@ -1,6 +1,8 @@
 # Problem: Maximum Subarray
 # Source: https://leetcode.com/problems/maximum-subarray/
 # Difficulty: Medium
+# Topic: Array
+# Note: Kadane's algorithm: resets the running sum to zero when it turns negative, adds each value, and keeps the largest sum seen.
 
 class Solution:
     def maxSubArray(self, nums) -> int:
@@ -10,13 +12,11 @@ class Solution:
         for n in nums:
             if cur_sum < 0:
                 cur_sum = 0
-            
             cur_sum += n
             max_sub = max(max_sub, cur_sum)
-        
         return max_sub
 
 s = Solution()
 print(s.maxSubArray([-2,1,-3,4,-1,2,1,-5,4])) # 6
-print(s.maxSubArray([5,4,-1,7,8]))            # 23
-print(s.maxSubArray([1]))                     # 1
+print(s.maxSubArray([5,4,-1,7,8])) # 23
+print(s.maxSubArray([1])) # 1
