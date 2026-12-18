@@ -5582,8 +5582,8 @@
     "topics": [
       "Math"
     ],
-    "note": "",
-    "lines": 19,
+    "note": "Digit-flip search: tries changing each 6 to a 9, keeps the largest resulting number, and restores the digit after each try.",
+    "lines": 21,
     "hasTest": true,
     "testPath": "tests/python/test_practice323.py",
     "path": "solutions/python/practice323.py"
