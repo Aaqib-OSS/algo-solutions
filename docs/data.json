@@ -5736,11 +5736,10 @@
     "difficulty": "Easy",
     "difficultyLabel": "Easy",
     "topics": [
-      "Searching",
       "Arrays"
     ],
-    "note": "",
-    "lines": 12,
+    "note": "Set difference: deduplicates each array with set() and keeps values from the first that are absent from the second, and vice versa.",
+    "lines": 14,
     "hasTest": true,
     "testPath": "tests/python/test_practice330.py",
     "path": "solutions/python/practice330.py"
