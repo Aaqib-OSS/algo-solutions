@@ -68,7 +68,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 | Intersection of Two Arrays | python | Easy | [practice110.py](solutions/python/practice110.py) | Complete |
 | Jump Game | python | Medium | [practice132.py](solutions/python/practice132.py) | Complete |
 | Jump Game | python | Medium | [practice6.py](solutions/python/practice6.py) | Complete |
-| Jump Game II | python | Medium | [practice334.py](solutions/python/practice334.py) | Incomplete Header (Note or Topic (missing)) |
+| Jump Game II | python | Medium | [practice334.py](solutions/python/practice334.py) | Complete |
 | Koko Eating Bananas | python | Medium | [practice436.py](solutions/python/practice436.py) | Complete |
 | Largest Local Values in a Matrix | python | Easy | [practice151.py](solutions/python/practice151.py) | Complete |
 | Longest Consecutive Sequence | cpp | Medium | [practice5.cpp](solutions/cpp/practice5.cpp) | Complete |
@@ -556,7 +556,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 ## Solutions Needing Attention
 
 These solutions need headers, test cases, or implementation fixes. They are ideal for contributor PRs.
-**Total needing attention:** 86
+**Total needing attention:** 85
 
 | Problem | Language | File | Needs |
 |---|---|---|---|
@@ -582,7 +582,6 @@ These solutions need headers, test cases, or implementation fixes. They are idea
 | Find the Difference of Two Arrays | python | [practice330.py](solutions/python/practice330.py) | Incomplete Header (Note or Topic (missing)) |
 | Jumping on the Clouds | python | [practice332.py](solutions/python/practice332.py) | Incomplete Header (Note or Topic (missing)) |
 | Bigger is Greater | python | [practice333.py](solutions/python/practice333.py) | Incomplete Header (Note or Topic (missing)) |
-| Jump Game II | python | [practice334.py](solutions/python/practice334.py) | Incomplete Header (Note or Topic (missing)) |
 | Sort an array of 0s, 1s and 2s without using any sorting algorithm. | python | [practice335.py](solutions/python/practice335.py) | Incomplete Header (Note or Topic (missing)) |
 | Happy Number | python | [practice336.py](solutions/python/practice336.py) | Incomplete Header (Note or Topic (missing)) |
 | Merge Intervals | python | [practice337.py](solutions/python/practice337.py) | Incomplete Header (Note or Topic (missing)) |
