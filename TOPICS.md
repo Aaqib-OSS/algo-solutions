@@ -59,7 +59,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 | Find Missing Elements | python | Easy | [practice306.py](solutions/python/practice306.py) | Complete |
 | Find Pivot Index | python | Easy | [practice378.py](solutions/python/practice378.py) | Incomplete Header (Note or Topic (missing)) |
 | Find Strings Containing a Specific Character | python | Easy | [practice89.py](solutions/python/practice89.py) | Complete |
-| Find the Difference of Two Arrays | python | Easy | [practice330.py](solutions/python/practice330.py) | Incomplete Header (Note or Topic (missing)) |
+| Find the Difference of Two Arrays | python | Easy | [practice330.py](solutions/python/practice330.py) | Complete |
 | Highest Rank Number in an Array | python | Medium (6 kyu) | [practice219.py](solutions/python/practice219.py) | Complete |
 | Indexes of Subarray Sum | python | Medium | [practice263.py](solutions/python/practice263.py) | Complete |
 | Insert Interval | javascript | Medium | [practice14.js](solutions/javascript/practice14.js) | Complete |
@@ -556,7 +556,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 ## Solutions Needing Attention
 
 These solutions need headers, test cases, or implementation fixes. They are ideal for contributor PRs.
-**Total needing attention:** 85
+**Total needing attention:** 84
 
 | Problem | Language | File | Needs |
 |---|---|---|---|
@@ -579,7 +579,6 @@ These solutions need headers, test cases, or implementation fixes. They are idea
 | Minimum Sum of Four Digit Number After Splitting Digits | python | [practice326.py](solutions/python/practice326.py) | Incomplete Header (Note or Topic (missing)) |
 | Max Consecutive Ones | python | [practice328.py](solutions/python/practice328.py) | Incomplete Header (Note or Topic (missing)) |
 | Print in Order | python | [practice329.py](solutions/python/practice329.py) | Incomplete Header (Note or Topic (missing)) |
-| Find the Difference of Two Arrays | python | [practice330.py](solutions/python/practice330.py) | Incomplete Header (Note or Topic (missing)) |
 | Jumping on the Clouds | python | [practice332.py](solutions/python/practice332.py) | Incomplete Header (Note or Topic (missing)) |
 | Bigger is Greater | python | [practice333.py](solutions/python/practice333.py) | Incomplete Header (Note or Topic (missing)) |
 | Sort an array of 0s, 1s and 2s without using any sorting algorithm. | python | [practice335.py](solutions/python/practice335.py) | Incomplete Header (Note or Topic (missing)) |
