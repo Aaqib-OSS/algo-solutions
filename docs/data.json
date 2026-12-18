@@ -6874,10 +6874,12 @@
     "difficulty": "Easy",
     "difficultyLabel": "Easy",
     "topics": [
-      "Sorting"
+      "Sorting",
+      "Frequency Array",
+      "Hash Table"
     ],
-    "note": "",
-    "lines": 34,
+    "note": "Count occurrences with Counter, then emit the count for every value from 0 to 100 in order; Counter returns 0 for values that never appear.",
+    "lines": 36,
     "hasTest": true,
     "testPath": "tests/python/test_practice384.py",
     "path": "solutions/python/practice384.py"
@@ -6951,10 +6953,11 @@
     "difficulty": "Hard",
     "difficultyLabel": "4 kyu",
     "topics": [
-      "General"
+      "Strings",
+      "Parsing"
     ],
-    "note": "",
-    "lines": 21,
+    "note": "Split the text into lines, find the earliest comment marker on each line, truncate there and rstrip trailing spaces, then rejoin the lines with newlines.",
+    "lines": 23,
     "hasTest": true,
     "testPath": "tests/python/test_practice388.py",
     "path": "solutions/python/practice388.py"
