@@ -5813,12 +5813,10 @@
     "difficulty": "Medium",
     "difficultyLabel": "Medium",
     "topics": [
-      "Arrays",
-      "Greedy",
-      "Simulation"
+      "Arrays"
     ],
-    "note": "",
-    "lines": 27,
+    "note": "Greedy range expansion: repeatedly extends the reachable window [l, r] to the farthest index reachable from it, counting one jump per expansion.",
+    "lines": 29,
     "hasTest": true,
     "testPath": "tests/python/test_practice334.py",
     "path": "solutions/python/practice334.py"
