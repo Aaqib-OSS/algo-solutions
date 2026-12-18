@@ -7,12 +7,12 @@ The folder structure remains language-based (`solutions/<language>/practice<n>.<
 
 ## Categories
 
-- [Array](#array) (126)
+- [Array](#array) (127)
 - [Dynamic Programming](#dynamic-programming) (4)
 - [Graph](#graph) (2)
 - [Hash Map / Set](#hash-map--set) (7)
 - [Math](#math) (88)
-- [Sorting & Search](#sorting--search) (12)
+- [Sorting & Search](#sorting--search) (11)
 - [String](#string) (115)
 - [Tree](#tree) (4)
 - [Unclassified](#unclassified) (124)
@@ -47,6 +47,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 | Convert an Array Into a 2D Array With Conditions | python | Medium | [practice225.py](solutions/python/practice225.py) | Complete |
 | Count Elements Smaller Than Current Element | python | Easy | [practice96.py](solutions/python/practice96.py) | Incomplete Header (Note or Topic (missing)) |
 | Count Integers with Even Number of Digits | python | Easy | [practice87.py](solutions/python/practice87.py) | Complete |
+| Counting Sort 1 | python | Easy | [practice384.py](solutions/python/practice384.py) | Complete |
 | Create Target Array in the Given Order | python | Easy | [practice199.py](solutions/python/practice199.py) | Complete |
 | Currying functions: multiply all elements in an array | python | Easy (7 kyu) | [practice386.py](solutions/python/practice386.py) | Complete |
 | Daily Temperatures | javascript | Medium | [practice9.js](solutions/javascript/practice9.js) | Complete |
@@ -282,7 +283,6 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 
 | Problem | Language | Difficulty | File | Status |
 |---|---|---|---|---|
-| Counting Sort 1 | python | Easy | [practice384.py](solutions/python/practice384.py) | Incomplete Header (Note or Topic (missing)) |
 | Merge k Sorted Lists | python | Hard | [practice429.py](solutions/python/practice429.py) | Complete |
 | Merge Two Sorted Lists | java | Easy | [practice7.java](solutions/java/practice7.java) | Complete |
 | Merge Two Sorted Lists | python | Easy | [practice38.py](solutions/python/practice38.py) | Complete |
@@ -556,7 +556,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 ## Solutions Needing Attention
 
 These solutions need headers, test cases, or implementation fixes. They are ideal for contributor PRs.
-**Total needing attention:** 75
+**Total needing attention:** 74
 
 | Problem | Language | File | Needs |
 |---|---|---|---|
@@ -599,7 +599,6 @@ These solutions need headers, test cases, or implementation fixes. They are idea
 | Minimum Absolute Difference | python | [practice367.py](solutions/python/practice367.py) | Incomplete Header (Note or Topic (missing)) |
 | Rotate List | python | [practice377.py](solutions/python/practice377.py) | Incomplete Header (Note or Topic (missing)) |
 | CamelCase | python | [practice382.py](solutions/python/practice382.py) | Incomplete Header (Note or Topic (missing)) |
-| Counting Sort 1 | python | [practice384.py](solutions/python/practice384.py) | Incomplete Header (Note or Topic (missing)) |
 | Count IP Addresses | python | [practice390.py](solutions/python/practice390.py) | Incomplete Header (Note or Topic (missing)) |
 | Most frequently used words in a text | python | [practice391.py](solutions/python/practice391.py) | Incomplete Header (Note or Topic (missing)) |
 | Tic-Tac-Toe Checker | python | [practice393.py](solutions/python/practice393.py) | Incomplete Header (Note or Topic (missing)) |
