@@ -6836,10 +6836,11 @@
     "difficulty": "Easy",
     "difficultyLabel": "Easy",
     "topics": [
-      "Strings"
+      "Strings",
+      "Counting"
     ],
-    "note": "",
-    "lines": 10,
+    "note": "Each uppercase letter starts a new word, so the answer is the count of uppercase letters plus one for the first word, with an empty string returning 0.",
+    "lines": 12,
     "hasTest": true,
     "testPath": "tests/python/test_practice382.py",
     "path": "solutions/python/practice382.py"
