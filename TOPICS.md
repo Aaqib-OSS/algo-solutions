@@ -13,9 +13,9 @@ The folder structure remains language-based (`solutions/<language>/practice<n>.<
 - [Hash Map / Set](#hash-map--set) (7)
 - [Math](#math) (88)
 - [Sorting & Search](#sorting--search) (12)
-- [String](#string) (114)
+- [String](#string) (115)
 - [Tree](#tree) (4)
-- [Unclassified](#unclassified) (125)
+- [Unclassified](#unclassified) (124)
 
 ## Difficulty Breakdown
 
@@ -382,6 +382,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 | String Jump Decoder | python | Unspecified | [practice69.py](solutions/python/practice69.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | String Split Check | python | Unspecified | [practice57.py](solutions/python/practice57.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | String Unscrambling | python | Unspecified | [practice48.py](solutions/python/practice48.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
+| Strip Comments | python | Hard (4 kyu) | [practice388.py](solutions/python/practice388.py) | Complete |
 | Sun Angle | python | Easy (Simple) | [practice434.py](solutions/python/practice434.py) | Complete |
 | The Speed of Letters | python | Easy (7 kyu) | [practice410.py](solutions/python/practice410.py) | Complete |
 | The Vowel Code | python | Medium (6 kyu) | [practice218.py](solutions/python/practice218.py) | Complete |
@@ -534,7 +535,6 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 | Smallest Positive Missing | python | Easy | [practice351.py](solutions/python/practice351.py) | Complete |
 | So Many Permutations! | python | Hard (4 kyu) | [practice402.py](solutions/python/practice402.py) | Complete |
 | Stressful Subject | python | Easy (Simple) | [practice227.py](solutions/python/practice227.py) | Incomplete Header (Note or Topic (missing)) |
-| Strip Comments | python | Hard (4 kyu) | [practice388.py](solutions/python/practice388.py) | Incomplete Header (Note or Topic (missing)) |
 | The Highest Building | python | Easy (Elementary+) | [practice394.py](solutions/python/practice394.py) | Complete |
 | The Hurdle Race | python | Easy | [practice292.py](solutions/python/practice292.py) | Complete |
 | The Minion Game | python | Medium | [practice280.py](solutions/python/practice280.py) | Complete |
@@ -556,7 +556,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 ## Solutions Needing Attention
 
 These solutions need headers, test cases, or implementation fixes. They are ideal for contributor PRs.
-**Total needing attention:** 76
+**Total needing attention:** 75
 
 | Problem | Language | File | Needs |
 |---|---|---|---|
@@ -600,7 +600,6 @@ These solutions need headers, test cases, or implementation fixes. They are idea
 | Rotate List | python | [practice377.py](solutions/python/practice377.py) | Incomplete Header (Note or Topic (missing)) |
 | CamelCase | python | [practice382.py](solutions/python/practice382.py) | Incomplete Header (Note or Topic (missing)) |
 | Counting Sort 1 | python | [practice384.py](solutions/python/practice384.py) | Incomplete Header (Note or Topic (missing)) |
-| Strip Comments | python | [practice388.py](solutions/python/practice388.py) | Incomplete Header (Note or Topic (missing)) |
 | Count IP Addresses | python | [practice390.py](solutions/python/practice390.py) | Incomplete Header (Note or Topic (missing)) |
 | Most frequently used words in a text | python | [practice391.py](solutions/python/practice391.py) | Incomplete Header (Note or Topic (missing)) |
 | Tic-Tac-Toe Checker | python | [practice393.py](solutions/python/practice393.py) | Incomplete Header (Note or Topic (missing)) |
