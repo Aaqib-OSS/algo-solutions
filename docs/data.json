@@ -5639,11 +5639,10 @@
     "difficulty": "Easy",
     "difficultyLabel": "Easy",
     "topics": [
-      "Strings",
       "Math"
     ],
-    "note": "",
-    "lines": 14,
+    "note": "Sorting digits: sorts the four digits and pairs the smallest with the largest and the two middle digits to form the minimum sum.",
+    "lines": 16,
     "hasTest": true,
     "testPath": "tests/python/test_practice326.py",
     "path": "solutions/python/practice326.py"
