@@ -5622,8 +5622,8 @@
     "topics": [
       "Strings"
     ],
-    "note": "",
-    "lines": 16,
+    "note": "Prefix scan: iterates over the words and counts those for which startswith matches the given prefix.",
+    "lines": 18,
     "hasTest": true,
     "testPath": "tests/python/test_practice325.py",
     "path": "solutions/python/practice325.py"
