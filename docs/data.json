@@ -8963,7 +8963,7 @@
       "Backtracking"
     ],
     "note": "Solves the N-Queens problem Description: The n-queens puzzle is the problem of placing n queens on an n x n chessboard such that no two queens threaten each other. Given an integer n, return all distinct solutions to the n-queens puzzle.",
-    "lines": 73,
+    "lines": 74,
     "hasTest": true,
     "testPath": "tests/python/test_practice84.py",
     "path": "solutions/python/practice84.py"
