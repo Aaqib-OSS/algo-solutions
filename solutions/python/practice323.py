@@ -1,6 +1,8 @@
 # Problem: Maximum 69 Number
 # Source: https://leetcode.com/problems/maximum-69-number/
 # Difficulty: Easy
+# Topic: Math
+# Note: Digit-flip search: tries changing each 6 to a 9, keeps the largest resulting number, and restores the digit after each try.
 
 class Solution:
     def maximum69Number (self, num: int) -> int:
@@ -14,6 +16,6 @@ class Solution:
         return maxs
 
 s = Solution()
-print(s.maximum69Number(9999)) # 9999
-print(s.maximum69Number(9996)) # 9999
-print(s.maximum69Number(9669)) # 9969
+print(s.maximum69Number(9999))  # 9999
+print(s.maximum69Number(9996))  # 9999
+print(s.maximum69Number(9669))  # 9969
