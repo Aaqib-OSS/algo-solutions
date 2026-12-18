@@ -5661,8 +5661,8 @@
     "topics": [
       "Math"
     ],
-    "note": "",
-    "lines": 23,
+    "note": "Frequency counting: counts the available digits, then checks each even number from 100 to 998 can be formed without exceeding those counts.",
+    "lines": 25,
     "hasTest": true,
     "testPath": "tests/python/test_practice327.py",
     "path": "solutions/python/practice327.py"
