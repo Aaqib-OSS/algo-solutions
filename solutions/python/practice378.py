@@ -1,16 +1,18 @@
 # Problem: Find Pivot Index
 # Source: https://leetcode.com/problems/find-pivot-index/
 # Difficulty: Easy
+# Topic: Array
+# Note: Prefix and suffix sums: for each index, compares sum(nums[:i]) with sum(nums[i+1:]) and returns the first index where they are equal, or -1.
 
 class Solution(object):
-    def pivotIndex(self, nums):        
+    def pivotIndex(self, nums):
         for i in range(len(nums)):
             if sum(nums[:i]) == sum(nums[i+1:]):
                 return i
-        
+
         return -1
 
 s = Solution()
-print(s.pivotIndex([1,7,3,6,5,6]))   # 3
-print(s.pivotIndex([2,1,-1]))        # 0
-print(s.pivotIndex([1,2,3]))         # -1
+print(s.pivotIndex([1,7,3,6,5,6])) # 3
+print(s.pivotIndex([2,1,-1])) # 0
+print(s.pivotIndex([1,2,3])) # -1
