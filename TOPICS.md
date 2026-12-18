@@ -88,7 +88,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 | Maximum Subarray | javascript | Medium | [practice11.js](solutions/javascript/practice11.js) | Complete |
 | Maximum Subarray | javascript | Medium | [practice5.js](solutions/javascript/practice5.js) | Complete |
 | Maximum Subarray | python | Medium | [practice2.py](solutions/python/practice2.py) | Complete |
-| Maximum Subarray | python | Medium | [practice338.py](solutions/python/practice338.py) | Incomplete Header (Note or Topic (missing)) |
+| Maximum Subarray | python | Medium | [practice338.py](solutions/python/practice338.py) | Complete |
 | Maximum subarray sum | python | Medium (5 kyu) | [practice250.py](solutions/python/practice250.py) | Complete |
 | Merge Intervals | javascript | Medium | [practice7.js](solutions/javascript/practice7.js) | Complete |
 | Merge Intervals | python | Medium | [practice130.py](solutions/python/practice130.py) | Complete |
@@ -556,7 +556,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 ## Solutions Needing Attention
 
 These solutions need headers, test cases, or implementation fixes. They are ideal for contributor PRs.
-**Total needing attention:** 83
+**Total needing attention:** 82
 
 | Problem | Language | File | Needs |
 |---|---|---|---|
@@ -583,7 +583,6 @@ These solutions need headers, test cases, or implementation fixes. They are idea
 | Bigger is Greater | python | [practice333.py](solutions/python/practice333.py) | Incomplete Header (Note or Topic (missing)) |
 | Sort an array of 0s, 1s and 2s without using any sorting algorithm. | python | [practice335.py](solutions/python/practice335.py) | Incomplete Header (Note or Topic (missing)) |
 | Merge Intervals | python | [practice337.py](solutions/python/practice337.py) | Incomplete Header (Note or Topic (missing)) |
-| Maximum Subarray | python | [practice338.py](solutions/python/practice338.py) | Incomplete Header (Note or Topic (missing)) |
 | Find the Difference | python | [practice339.py](solutions/python/practice339.py) | Incomplete Header (Note or Topic (missing)) |
 | Spiral Matrix II | python | [practice340.py](solutions/python/practice340.py) | Incomplete Header (Note or Topic (missing)) |
 | Generate Parentheses | python | [practice341.py](solutions/python/practice341.py) | Incomplete Header (Note or Topic (missing)) |
