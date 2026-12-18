@@ -2246,7 +2246,7 @@
       "Strings"
     ],
     "note": "Calculates the total number of vowels across all possible substrings in linear time.",
-    "lines": 16,
+    "lines": 17,
     "hasTest": true,
     "testPath": "tests/python/test_practice168.py",
     "path": "solutions/python/practice168.py"
