@@ -5889,11 +5889,9 @@
     "difficulty": "Medium",
     "difficultyLabel": "Medium",
     "topics": [
-      "Dynamic Programming",
-      "Sliding Window",
       "Arrays"
     ],
-    "note": "",
+    "note": "Kadane's algorithm: resets the running sum to zero when it turns negative, adds each value, and keeps the largest sum seen.",
     "lines": 22,
     "hasTest": true,
     "testPath": "tests/python/test_practice338.py",
