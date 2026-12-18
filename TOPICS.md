@@ -221,7 +221,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 | Find the Number of Good Pairs I | python | Easy | [practice198.py](solutions/python/practice198.py) | Complete |
 | Finding 3-Digit Even Numbers | python | Easy | [practice327.py](solutions/python/practice327.py) | Complete |
 | GCD of Odd and Even Sums | python | Easy | [practice191.py](solutions/python/practice191.py) | Complete |
-| Happy Number | python | Easy | [practice336.py](solutions/python/practice336.py) | Incomplete Header (Note or Topic (missing)) |
+| Happy Number | python | Easy | [practice336.py](solutions/python/practice336.py) | Complete |
 | How Many Numbers Are Smaller Than the Current Number | python | Easy | [practice153.py](solutions/python/practice153.py) | Complete |
 | Is Prime Number | python | Easy | [practice118.py](solutions/python/practice118.py) | Complete |
 | Kids With the Greatest Number of Candies | python | Easy | [practice148.py](solutions/python/practice148.py) | Complete |
@@ -556,7 +556,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 ## Solutions Needing Attention
 
 These solutions need headers, test cases, or implementation fixes. They are ideal for contributor PRs.
-**Total needing attention:** 84
+**Total needing attention:** 83
 
 | Problem | Language | File | Needs |
 |---|---|---|---|
@@ -582,7 +582,6 @@ These solutions need headers, test cases, or implementation fixes. They are idea
 | Jumping on the Clouds | python | [practice332.py](solutions/python/practice332.py) | Incomplete Header (Note or Topic (missing)) |
 | Bigger is Greater | python | [practice333.py](solutions/python/practice333.py) | Incomplete Header (Note or Topic (missing)) |
 | Sort an array of 0s, 1s and 2s without using any sorting algorithm. | python | [practice335.py](solutions/python/practice335.py) | Incomplete Header (Note or Topic (missing)) |
-| Happy Number | python | [practice336.py](solutions/python/practice336.py) | Incomplete Header (Note or Topic (missing)) |
 | Merge Intervals | python | [practice337.py](solutions/python/practice337.py) | Incomplete Header (Note or Topic (missing)) |
 | Maximum Subarray | python | [practice338.py](solutions/python/practice338.py) | Incomplete Header (Note or Topic (missing)) |
 | Find the Difference | python | [practice339.py](solutions/python/practice339.py) | Incomplete Header (Note or Topic (missing)) |
