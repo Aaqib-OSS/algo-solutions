@@ -1,24 +1,26 @@
 # Problem: Jump Game II
 # Source: https://leetcode.com/problems/jump-game-ii/
 # Difficulty: Medium
+# Topic: Array
+# Note: Greedy range expansion: repeatedly extends the reachable window [l, r] to the farthest index reachable from it, counting one jump per expansion.
 
 class Solution:
     def jumps(self, arr):
         jump = 0
-        
+
         l, r = 0, 0
-        
+
         while r < len(arr) - 1:
             farthest = 0
-            
+
             for i in range(l, r + 1):
                 farthest = max(farthest, i + arr[i])
-            
+
             l = r
             r = farthest
-            
+
             jump += 1
-        
+
         return jump
 
 s = Solution()
