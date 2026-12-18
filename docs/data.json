@@ -5853,7 +5853,7 @@
     "topics": [
       "Math"
     ],
-    "note": "",
+    "note": "Hash-set cycle detection: repeatedly replaces n with the sum of the squares of its digits, returning False if a sum repeats and True once it reaches 1.",
     "lines": 27,
     "hasTest": true,
     "testPath": "tests/python/test_practice336.py",
