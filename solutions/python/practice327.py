@@ -12,9 +12,11 @@ class Solution:
         D = Counter(map(str, digits))
 
         for i in range(100, 999, 2):
-            C = Counter(str(i))
-            if all(C[d] <= D[d] for d in C):
+            temp = Counter(str(i))
+
+            if all(temp[k] <= D[k] for k in temp):
                 arr.append(i)
+
         return arr
 
 s = Solution()
