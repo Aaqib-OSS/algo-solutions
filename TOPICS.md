@@ -22,9 +22,9 @@ The folder structure remains language-based (`solutions/<language>/practice<n>.<
 Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFICULTY_RANKING.md)).
 
 - **Easy**: 260
-- **Medium**: 165
+- **Medium**: 166
 - **Hard**: 24
-- **Unspecified**: 33
+- **Unspecified**: 32
 
 ## Array
 
@@ -342,7 +342,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 | Group Anagrams | python | Medium | [practice314.py](solutions/python/practice314.py) | Complete |
 | Integer to Roman | python | Medium | [practice26.py](solutions/python/practice26.py) | Complete |
 | Integer to Roman | python | Medium | [practice398.py](solutions/python/practice398.py) | Incomplete Header (Note or Topic (missing)) |
-| Keypad Phone Simulator | python | Unspecified | [practice122.py](solutions/python/practice122.py) | Incomplete Header (Source (blank), Difficulty (unrecognized)) |
+| Keypad Phone Simulator (Multi-tap Keypad Text Entry) | python | Medium (6 kyu) | [practice122.py](solutions/python/practice122.py) | Complete |
 | Length of Last Word | cpp | Easy | [practice9.cpp](solutions/cpp/practice9.cpp) | Complete |
 | Length of Last Word | python | Easy | [practice128.py](solutions/python/practice128.py) | Complete |
 | Length of Last Word | python | Easy | [practice9.py](solutions/python/practice9.py) | Complete |
@@ -556,11 +556,10 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 ## Solutions Needing Attention
 
 These solutions need headers, test cases, or implementation fixes. They are ideal for contributor PRs.
-**Total needing attention:** 73
+**Total needing attention:** 72
 
 | Problem | Language | File | Needs |
 |---|---|---|---|
-| Keypad Phone Simulator | python | [practice122.py](solutions/python/practice122.py) | Incomplete Header (Source (blank), Difficulty (unrecognized)) |
 | Longest Subarray With Sum Less Than or Equal to S | python | [practice140.py](solutions/python/practice140.py) | Incomplete Header (Source (blank), Difficulty (unrecognized)) |
 | Generate Permutations | python | [practice141.py](solutions/python/practice141.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | Counting Valleys | python | [practice202.py](solutions/python/practice202.py) | Incomplete Header (Note or Topic (missing)) |
