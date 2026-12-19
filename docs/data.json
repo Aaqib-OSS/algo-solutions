@@ -2265,7 +2265,7 @@
       "General"
     ],
     "note": "Counts broke events based on daily expenditure thresholds over 1, 3, or 7 consecutive days.",
-    "lines": 25,
+    "lines": 26,
     "hasTest": true,
     "testPath": "tests/python/test_practice169.py",
     "path": "solutions/python/practice169.py"
