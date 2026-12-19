@@ -4,6 +4,7 @@
 # Note: Counts broke events based on daily expenditure thresholds over 1, 3, or 7 consecutive days.
 
 def broke_count(exp):
+    """Count nonoverlapping broke periods, trying seven days, three days, then one day."""
     n = len(exp)
     i = 0
     count = 0
