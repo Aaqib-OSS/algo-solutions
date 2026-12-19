@@ -1,0 +1,339 @@
+name: Co-authored Merge
+
+on:
+  workflow_run:
+    workflows:
+      - "Validate solution headers"
+      - "Validate solution tests"
+    types: [completed]
+  issue_comment:
+    types: [created]
+  workflow_dispatch:
+    inputs:
+      pr_number:
+        description: "Pull request number to merge"
+        required: true
+        type: number
+      force:
+        description: "Merge even if CI checks are pending or failing"
+        required: false
+        default: false
+        type: boolean
+
+concurrency:
+  group: coauthor-merge-${{ github.event.issue.number || github.event.workflow_run.head_sha || inputs.pr_number }}
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+  checks: read
+  statuses: read
+
+jobs:
+  merge-with-coauthor:
+    if: >
+      github.event_name == 'workflow_dispatch' ||
+      (
+        github.event_name == 'workflow_run' &&
+        github.event.workflow_run.event == 'pull_request' &&
+        github.event.workflow_run.conclusion == 'success'
+      ) ||
+      (
+        github.event_name == 'issue_comment' &&
+        github.event.issue.pull_request != null &&
+        startsWith(github.event.comment.body, '/merge')
+      )
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: Merge PR with Co-authored-by trailer
+        uses: actions/github-script@v7
+        env:
+          COAUTHOR_LOGIN: ${{ vars.COAUTHOR_LOGIN || 'Huerte' }}
+          COAUTHOR_NAME: ${{ vars.COAUTHOR_NAME || 'Huerte' }}
+          COAUTHOR_EMAIL: ${{ vars.COAUTHOR_EMAIL || 'huertejerald@gmail.com' }}
+          EVENT_NAME: ${{ github.event_name }}
+          INPUT_PR_NUMBER: ${{ inputs.pr_number }}
+          INPUT_FORCE: ${{ inputs.force }}
+        with:
+          script: |
+            const { owner, repo } = context.repo;
+            const eventName = process.env.EVENT_NAME;
+            const coauthorLogin = (process.env.COAUTHOR_LOGIN || "Huerte").trim();
+            const coauthorName = (process.env.COAUTHOR_NAME || "Huerte").trim();
+            const coauthorEmail = (process.env.COAUTHOR_EMAIL || "huertejerald@gmail.com").trim();
+            const trailer = `Co-authored-by: ${coauthorName} <${coauthorEmail}>`;
+
+            let prNumber = null;
+            let commentId = null;
+            let forceMerge = process.env.INPUT_FORCE === "true";
+            let actor = context.actor;
+            const isAutoWorkflowRun = eventName === "workflow_run";
+
+            const reactToComment = async (content) => {
+              if (!commentId) return;
+              try {
+                await github.rest.reactions.createForIssueComment({
+                  owner,
+                  repo,
+                  comment_id: commentId,
+                  content,
+                });
+              } catch (err) {
+                console.log(`Could not react to comment: ${err.message}`);
+              }
+            };
+
+            const postReply = async (message) => {
+              if (!prNumber || isAutoWorkflowRun) return;
+              await github.rest.issues.createComment({
+                owner,
+                repo,
+                issue_number: prNumber,
+                body: message,
+              });
+            };
+
+            const hasWriteAccess = async (username) => {
+              try {
+                const { data: perm } = await github.rest.repos.getCollaboratorPermissionLevel({
+                  owner,
+                  repo,
+                  username,
+                });
+                return ["admin", "maintain", "write"].includes(perm.permission);
+              } catch {
+                return false;
+              }
+            };
+
+            // 1. Resolve PR number and validate trigger
+            if (eventName === "workflow_dispatch") {
+              prNumber = Number.parseInt(process.env.INPUT_PR_NUMBER || "", 10);
+            } else if (eventName === "issue_comment") {
+              const comment = context.payload.comment;
+              const body = (comment?.body || "").trim();
+              if (!/^\/merge(?:\s+--force)?\s*$/i.test(body)) {
+                console.log(`Comment "${body}" does not match /merge command. Skipping.`);
+                return;
+              }
+              forceMerge = /\s--force\b/i.test(body);
+              prNumber = context.payload.issue.number;
+              commentId = comment.id;
+              actor = comment.user.login;
+            } else if (eventName === "workflow_run") {
+              const run = context.payload.workflow_run;
+              const prs = run?.pull_requests || [];
+              if (prs.length > 0) {
+                prNumber = prs[0].number;
+              } else if (run?.head_sha) {
+                // Fork PRs often have an empty pull_requests array in workflow_run payloads
+                const openPrs = await github.paginate(github.rest.pulls.list, {
+                  owner,
+                  repo,
+                  state: "open",
+                  per_page: 100,
+                });
+                const match = openPrs.find((p) => p.head?.sha === run.head_sha);
+                if (match) {
+                  prNumber = match.number;
+                }
+              }
+              if (!prNumber) {
+                console.log("No open PR found for workflow_run head_sha. Skipping.");
+                return;
+              }
+            }
+
+            if (!Number.isFinite(prNumber) || prNumber <= 0) {
+              core.setFailed("Invalid pull request number.");
+              return;
+            }
+
+            // 2. Authorization check
+            if (!isAutoWorkflowRun) {
+              const allowed = await hasWriteAccess(actor);
+              if (!allowed) {
+                await reactToComment("-1");
+                await postReply(`@${actor} Only repository maintainers with write access can run \`/merge\`.`);
+                return;
+              }
+              await reactToComment("eyes");
+            }
+
+            // 3. Fetch PR details and wait briefly if GitHub is still computing mergeability
+            let pr;
+            for (let attempt = 0; attempt < 4; attempt++) {
+              const res = await github.rest.pulls.get({
+                owner,
+                repo,
+                pull_number: prNumber,
+              });
+              pr = res.data;
+              if (pr.mergeable !== null || pr.state !== "open") break;
+              await new Promise((resolve) => setTimeout(resolve, 2500));
+            }
+
+            if (pr.state !== "open") {
+              console.log(`PR #${prNumber} is ${pr.state}. Skipping.`);
+              await postReply(`PR #${prNumber} is already \`${pr.state}\` and cannot be merged.`);
+              return;
+            }
+            if (pr.draft) {
+              console.log(`PR #${prNumber} is a draft. Skipping.`);
+              await postReply(`PR #${prNumber} is still a draft. Mark it ready for review before merging.`);
+              return;
+            }
+            if (pr.base?.ref !== "main") {
+              console.log(`PR #${prNumber} targets ${pr.base?.ref}, not main. Skipping.`);
+              await postReply(`PR #${prNumber} targets \`${pr.base?.ref}\` instead of \`main\`. Merge aborted.`);
+              return;
+            }
+            if (pr.mergeable === false || pr.mergeable_state === "dirty") {
+              console.log(`PR #${prNumber} has merge conflicts (${pr.mergeable_state}).`);
+              await reactToComment("confused");
+              await postReply(`PR #${prNumber} has merge conflicts (\`${pr.mergeable_state}\`). Please resolve conflicts before merging.`);
+              return;
+            }
+
+            // 4. On automatic workflow_run, require at least one maintainer approval and no blocking change requests
+            if (isAutoWorkflowRun) {
+              const reviews = await github.paginate(github.rest.pulls.listReviews, {
+                owner,
+                repo,
+                pull_number: prNumber,
+                per_page: 100,
+              });
+
+              const latestDecisionByUser = new Map();
+              for (const rev of reviews) {
+                const login = rev.user?.login;
+                if (!login) continue;
+                if (rev.state === "APPROVED" || rev.state === "CHANGES_REQUESTED" || rev.state === "DISMISSED") {
+                  latestDecisionByUser.set(login, rev.state);
+                }
+              }
+
+              let hasMaintainerApproval = false;
+              for (const [reviewer, state] of latestDecisionByUser.entries()) {
+                if (state === "CHANGES_REQUESTED" && (await hasWriteAccess(reviewer))) {
+                  console.log(`PR #${prNumber} has unresolved CHANGES_REQUESTED from maintainer @${reviewer}. Skipping auto-merge.`);
+                  return;
+                }
+                if (state === "APPROVED" && (await hasWriteAccess(reviewer))) {
+                  hasMaintainerApproval = true;
+                }
+              }
+
+              if (!hasMaintainerApproval) {
+                console.log(`PR #${prNumber} is not approved by a maintainer yet. Skipping auto-merge.`);
+                return;
+              }
+            }
+
+            // 5. Verify all CI check-runs on head commit unless --force is passed
+            if (!forceMerge) {
+              const { data: checks } = await github.rest.checks.listForRef({
+                owner,
+                repo,
+                ref: pr.head.sha,
+                per_page: 100,
+              });
+              const relevant = (checks.check_runs || []).filter(
+                (run) => run.name !== "Merge PR with Co-authored-by trailer"
+              );
+              const pending = relevant.filter((run) => run.status !== "completed");
+              const failed = relevant.filter(
+                (run) =>
+                  run.status === "completed" &&
+                  !["success", "neutral", "skipped"].includes(run.conclusion || "")
+              );
+
+              if (failed.length > 0) {
+                const names = failed.map((r) => `\`${r.name}\` (${r.conclusion})`).join(", ");
+                console.log(`Failing checks on PR #${prNumber}: ${names}`);
+                await reactToComment("-1");
+                await postReply(`Cannot merge PR #${prNumber}: failing checks: ${names}. Use \`/merge --force\` to override.`);
+                return;
+              }
+              if (pending.length > 0) {
+                const names = pending.map((r) => `\`${r.name}\``).join(", ");
+                console.log(`Pending checks on PR #${prNumber}: ${names}. Waiting for completion.`);
+                await reactToComment("confused");
+                await postReply(`Cannot merge PR #${prNumber}: checks still running (${names}). Wait for them to finish or use \`/merge --force\`.`);
+                return;
+              }
+            }
+
+            // 6. Inspect PR commits to avoid duplicate trailers and handle self-authored / bot PRs
+            const commits = await github.paginate(github.rest.pulls.listCommits, {
+              owner,
+              repo,
+              pull_number: prNumber,
+              per_page: 100,
+            });
+
+            const prAuthorLogin = pr.user?.login || "";
+            const isBotAuthor = pr.user?.type === "Bot" || /\[bot\]$/i.test(prAuthorLogin);
+            const isSelfPr = prAuthorLogin.toLowerCase() === coauthorLogin.toLowerCase();
+
+            const alreadyHasTrailer = commits.some((c) => {
+              const msg = c.commit?.message || "";
+              return (
+                msg.toLowerCase().includes(coauthorEmail.toLowerCase()) ||
+                new RegExp(`^Co-authored-by:\\s*${coauthorName.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}\\s*<`, "im").test(msg)
+              );
+            });
+
+            const cleanPrBody = (pr.body || "").trim();
+            const messageParts = [];
+            if (cleanPrBody) {
+              messageParts.push(cleanPrBody);
+            }
+            if (!isSelfPr && !isBotAuthor && !alreadyHasTrailer) {
+              messageParts.push(trailer);
+            } else {
+              console.log(
+                `Skipping trailer (isSelfPr=${isSelfPr}, isBotAuthor=${isBotAuthor}, alreadyHasTrailer=${alreadyHasTrailer}).`
+              );
+            }
+
+            const commitTitle = `${pr.title} (#${prNumber})`;
+            const commitMessage = messageParts.join("\n\n");
+
+            // 7. Merge via squash (preferred so the trailer lands on main), falling back to merge commit if squash is disabled
+            const attemptMerge = async (mergeMethod) => {
+              return github.rest.pulls.merge({
+                owner,
+                repo,
+                pull_number: prNumber,
+                sha: pr.head.sha,
+                merge_method: mergeMethod,
+                commit_title: commitTitle,
+                commit_message: commitMessage,
+              });
+            };
+
+            try {
+              await attemptMerge("squash");
+              await reactToComment("rocket");
+              console.log(`Merged PR #${prNumber} via squash.`);
+            } catch (err) {
+              if (err.status === 405 && /squash/i.test(err.message || "")) {
+                console.log("Squash merge disabled on repository; falling back to merge commit.");
+                await attemptMerge("merge");
+                await reactToComment("rocket");
+                console.log(`Merged PR #${prNumber} via merge commit.`);
+              } else if (err.status === 409) {
+                console.log(`PR #${prNumber} head SHA changed during merge (409).`);
+                await reactToComment("confused");
+                await postReply(`PR #${prNumber} head SHA changed while merging (\`409\`). Please run \`/merge\` again.`);
+              } else {
+                await reactToComment("-1");
+                await postReply(`Failed to merge PR #${prNumber}: ${err.message}`);
+                core.setFailed(err.message);
+              }
+            }
