@@ -28,6 +28,7 @@ permissions:
   contents: write
   pull-requests: write
   issues: write
+  actions: write
   checks: read
   statuses: read
 
@@ -317,16 +318,43 @@ jobs:
               });
             };
 
+            const triggerDownstreamWorkflows = async () => {
+              // Merges performed with GITHUB_TOKEN do not trigger push/pull_request_target workflows,
+              // so we explicitly dispatch post-merge workflows (workflow_dispatch is allowed for GITHUB_TOKEN).
+              const dispatches = [
+                { workflow_id: "pr-merged-thanks.yml", inputs: { pr_number: String(prNumber) } },
+                { workflow_id: "update-contributors.yml", inputs: {} },
+                { workflow_id: "update-index.yml", inputs: {} },
+                { workflow_id: "update-topics.yml", inputs: {} },
+              ];
+              for (const item of dispatches) {
+                try {
+                  await github.rest.actions.createWorkflowDispatch({
+                    owner,
+                    repo,
+                    workflow_id: item.workflow_id,
+                    ref: "main",
+                    inputs: item.inputs,
+                  });
+                  console.log(`Dispatched ${item.workflow_id}`);
+                } catch (dispatchErr) {
+                  console.log(`Could not dispatch ${item.workflow_id}: ${dispatchErr.message}`);
+                }
+              }
+            };
+
             try {
               await attemptMerge("squash");
               await reactToComment("rocket");
               console.log(`Merged PR #${prNumber} via squash.`);
+              await triggerDownstreamWorkflows();
             } catch (err) {
               if (err.status === 405 && /squash/i.test(err.message || "")) {
                 console.log("Squash merge disabled on repository; falling back to merge commit.");
                 await attemptMerge("merge");
                 await reactToComment("rocket");
                 console.log(`Merged PR #${prNumber} via merge commit.`);
+                await triggerDownstreamWorkflows();
               } else if (err.status === 409) {
                 console.log(`PR #${prNumber} head SHA changed during merge (409).`);
                 await reactToComment("confused");
