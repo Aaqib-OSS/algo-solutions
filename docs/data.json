@@ -297,6 +297,26 @@
     "path": "solutions/java/practice1.java"
   },
   {
+    "name": "practice10",
+    "language": "java",
+    "filename": "practice10.java",
+    "problem": "Find Pivot Index",
+    "problemKey": "src:leetcode.com/problems/find-pivot-index",
+    "source": "https://leetcode.com/problems/find-pivot-index/",
+    "platform": "LeetCode",
+    "difficulty": "Easy",
+    "difficultyLabel": "Easy",
+    "topics": [
+      "Arrays",
+      "Prefix Sum"
+    ],
+    "note": "",
+    "lines": 24,
+    "hasTest": true,
+    "testPath": "tests/java/test_practice10.java",
+    "path": "solutions/java/practice10.java"
+  },
+  {
     "name": "practice2",
     "language": "java",
     "filename": "practice2.java",
@@ -1415,7 +1435,7 @@
       "Intervals"
     ],
     "note": "Scan the sorted intervals, keep those ending before the new one, merge every overlapping interval into it, and place the merged interval before the rest. CONFUSE",
-    "lines": 27,
+    "lines": 28,
     "hasTest": true,
     "testPath": "tests/python/test_practice129.py",
     "path": "solutions/python/practice129.py"
@@ -2477,7 +2497,7 @@
       "Strings"
     ],
     "note": "Returns a sentence containing only the first k words using string splitting and joining.",
-    "lines": 7,
+    "lines": 8,
     "hasTest": true,
     "testPath": "tests/python/test_practice179.py",
     "path": "solutions/python/practice179.py"
