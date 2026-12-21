@@ -5696,11 +5696,10 @@
     "difficulty": "Easy",
     "difficultyLabel": "Easy",
     "topics": [
-      "Sliding Window",
-      "Bit Manipulation"
+      "Arrays"
     ],
-    "note": "",
-    "lines": 27,
+    "note": "Collects each run of ones and returns the longest.",
+    "lines": 29,
     "hasTest": true,
     "testPath": "tests/python/test_practice328.py",
     "path": "solutions/python/practice328.py"
