@@ -485,7 +485,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 | Find Indices of Stable Mountains | python | Easy | [practice189.py](solutions/python/practice189.py) | Complete |
 | Find the Difference | python | Easy | [practice339.py](solutions/python/practice339.py) | Incomplete Header (Note or Topic (missing)) |
 | Find the Median | python | Easy | [practice290.py](solutions/python/practice290.py) | Complete |
-| FizzBuzz with Twist | python | Easy | [practice251.py](solutions/python/practice251.py) | Incomplete Header (Note or Topic (missing)) |
+| FizzBuzz with Twist | python | Easy | [practice251.py](solutions/python/practice251.py) | Complete |
 | FizzBuzz++ | python | Medium (6 kyu) | [practice375.py](solutions/python/practice375.py) | Complete |
 | Furthest Point From Origin | python | Easy | [practice317.py](solutions/python/practice317.py) | Complete |
 | Gas Station | python | Medium | [practice414.py](solutions/python/practice414.py) | Complete |
@@ -557,7 +557,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 ## Solutions Needing Attention
 
 These solutions need headers, test cases, or implementation fixes. They are ideal for contributor PRs.
-**Total needing attention:** 68
+**Total needing attention:** 67
 
 | Problem | Language | File | Needs |
 |---|---|---|---|
@@ -565,7 +565,6 @@ These solutions need headers, test cases, or implementation fixes. They are idea
 | Generate Permutations | python | [practice141.py](solutions/python/practice141.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | Character Year Count Mapping | python | [practice237.py](solutions/python/practice237.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | Sum of Ones in Binary | python | [practice25.py](solutions/python/practice25.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
-| FizzBuzz with Twist | python | [practice251.py](solutions/python/practice251.py) | Incomplete Header (Note or Topic (missing)) |
 | Coin Change (Minimum Coins) | python | [practice254.py](solutions/python/practice254.py) | Incomplete Header (Note or Topic (missing)) |
 | Binary Palindrome | python | [practice27.py](solutions/python/practice27.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | Punctuation Score | python | [practice284.py](solutions/python/practice284.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
