@@ -5620,12 +5620,10 @@
     "difficulty": "Easy",
     "difficultyLabel": "Easy",
     "topics": [
-      "Arrays",
-      "Math",
       "Bit Manipulation"
     ],
-    "note": "",
-    "lines": 11,
+    "note": "Sums values whose index has k set bits.",
+    "lines": 13,
     "hasTest": true,
     "testPath": "tests/python/test_practice324.py",
     "path": "solutions/python/practice324.py"
