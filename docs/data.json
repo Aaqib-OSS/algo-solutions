@@ -1899,7 +1899,7 @@
       "Strings"
     ],
     "note": "Counts asterisks outside pairs of vertical bars.",
-    "lines": 20,
+    "lines": 21,
     "hasTest": true,
     "testPath": "tests/python/test_practice150.py",
     "path": "solutions/python/practice150.py"
