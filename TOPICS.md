@@ -372,7 +372,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 | Remove Trailing Zeros From a String | python | Easy | [practice319.py](solutions/python/practice319.py) | Complete |
 | Repeated String | python | Easy | [practice283.py](solutions/python/practice283.py) | Complete |
 | Replace All Digits with Characters | python | Easy | [practice90.py](solutions/python/practice90.py) | Complete |
-| Reverse Bits | python | Easy | [practice366.py](solutions/python/practice366.py) | Incomplete Header (Note or Topic (missing)) |
+| Reverse Bits | python | Easy | [practice366.py](solutions/python/practice366.py) | Complete |
 | Reverse Integer | python | Medium | [practice28.py](solutions/python/practice28.py) | Complete |
 | Reverse String II | python | Easy | [practice12.py](solutions/python/practice12.py) | Complete |
 | Roman Numerals Decoder | python | Medium (6 kyu) | [practice214.py](solutions/python/practice214.py) | Complete |
@@ -557,7 +557,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 ## Solutions Needing Attention
 
 These solutions need headers, test cases, or implementation fixes. They are ideal for contributor PRs.
-**Total needing attention:** 66
+**Total needing attention:** 65
 
 | Problem | Language | File | Needs |
 |---|---|---|---|
@@ -589,7 +589,6 @@ These solutions need headers, test cases, or implementation fixes. They are idea
 | Combinations | python | [practice363.py](solutions/python/practice363.py) | Incomplete Header (Note or Topic (missing)) |
 | Valid Number | python | [practice364.py](solutions/python/practice364.py) | Incomplete Header (Note or Topic (missing)) |
 | Remove Duplicates from Sorted List II | python | [practice365.py](solutions/python/practice365.py) | Incomplete Header (Note or Topic (missing)) |
-| Reverse Bits | python | [practice366.py](solutions/python/practice366.py) | Incomplete Header (Note or Topic (missing)) |
 | Minimum Absolute Difference | python | [practice367.py](solutions/python/practice367.py) | Incomplete Header (Note or Topic (missing)) |
 | Rotate List | python | [practice377.py](solutions/python/practice377.py) | Incomplete Header (Note or Topic (missing)) |
 | Count IP Addresses | python | [practice390.py](solutions/python/practice390.py) | Incomplete Header (Note or Topic (missing)) |
