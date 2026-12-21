@@ -13,9 +13,9 @@ The folder structure remains language-based (`solutions/<language>/practice<n>.<
 - [Hash Map / Set](#hash-map--set) (7)
 - [Math](#math) (88)
 - [Sorting & Search](#sorting--search) (11)
-- [String](#string) (115)
+- [String](#string) (116)
 - [Tree](#tree) (4)
-- [Unclassified](#unclassified) (123)
+- [Unclassified](#unclassified) (122)
 
 ## Difficulty Breakdown
 
@@ -380,6 +380,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 | Shuffle String | python | Easy | [practice159.py](solutions/python/practice159.py) | Complete |
 | Sort Characters By Frequency | python | Medium | [practice119.py](solutions/python/practice119.py) | Complete |
 | Split a String in Balanced Strings | python | Easy | [practice156.py](solutions/python/practice156.py) | Complete |
+| Stressful Subject | python | Easy (Simple) | [practice227.py](solutions/python/practice227.py) | Complete |
 | String incrementer | python | Medium (5 kyu) | [practice245.py](solutions/python/practice245.py) | Complete |
 | String Jump Decoder | python | Unspecified | [practice69.py](solutions/python/practice69.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | String Split Check | python | Unspecified | [practice57.py](solutions/python/practice57.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
@@ -535,7 +536,6 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 | Singly Linked List Implementation | python | Unspecified | [practice49.py](solutions/python/practice49.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | Smallest Positive Missing | python | Easy | [practice351.py](solutions/python/practice351.py) | Complete |
 | So Many Permutations! | python | Hard (4 kyu) | [practice402.py](solutions/python/practice402.py) | Complete |
-| Stressful Subject | python | Easy (Simple) | [practice227.py](solutions/python/practice227.py) | Incomplete Header (Note or Topic (missing)) |
 | The Highest Building | python | Easy (Elementary+) | [practice394.py](solutions/python/practice394.py) | Complete |
 | The Hurdle Race | python | Easy | [practice292.py](solutions/python/practice292.py) | Complete |
 | The Minion Game | python | Medium | [practice280.py](solutions/python/practice280.py) | Complete |
@@ -557,13 +557,12 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 ## Solutions Needing Attention
 
 These solutions need headers, test cases, or implementation fixes. They are ideal for contributor PRs.
-**Total needing attention:** 69
+**Total needing attention:** 68
 
 | Problem | Language | File | Needs |
 |---|---|---|---|
 | Longest Subarray With Sum Less Than or Equal to S | python | [practice140.py](solutions/python/practice140.py) | Incomplete Header (Source (blank), Difficulty (unrecognized)) |
 | Generate Permutations | python | [practice141.py](solutions/python/practice141.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
-| Stressful Subject | python | [practice227.py](solutions/python/practice227.py) | Incomplete Header (Note or Topic (missing)) |
 | Character Year Count Mapping | python | [practice237.py](solutions/python/practice237.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | Sum of Ones in Binary | python | [practice25.py](solutions/python/practice25.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | FizzBuzz with Twist | python | [practice251.py](solutions/python/practice251.py) | Incomplete Header (Note or Topic (missing)) |
