@@ -164,7 +164,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 
 | Problem | Language | Difficulty | File | Status |
 |---|---|---|---|---|
-| Coin Change (Minimum Coins) | python | Medium | [practice254.py](solutions/python/practice254.py) | Incomplete Header (Note or Topic (missing)) |
+| Coin Change (Minimum Coins) | python | Medium | [practice254.py](solutions/python/practice254.py) | Complete |
 | The Longest Increasing Subsequence | python | Hard (Advanced) | [practice302.py](solutions/python/practice302.py) | Complete |
 | Unique Paths | python | Medium | [practice15.py](solutions/python/practice15.py) | Complete |
 | Unique Paths II | python | Medium | [practice18.py](solutions/python/practice18.py) | Complete |
@@ -557,7 +557,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 ## Solutions Needing Attention
 
 These solutions need headers, test cases, or implementation fixes. They are ideal for contributor PRs.
-**Total needing attention:** 67
+**Total needing attention:** 66
 
 | Problem | Language | File | Needs |
 |---|---|---|---|
@@ -565,7 +565,6 @@ These solutions need headers, test cases, or implementation fixes. They are idea
 | Generate Permutations | python | [practice141.py](solutions/python/practice141.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | Character Year Count Mapping | python | [practice237.py](solutions/python/practice237.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | Sum of Ones in Binary | python | [practice25.py](solutions/python/practice25.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
-| Coin Change (Minimum Coins) | python | [practice254.py](solutions/python/practice254.py) | Incomplete Header (Note or Topic (missing)) |
 | Binary Palindrome | python | [practice27.py](solutions/python/practice27.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | Punctuation Score | python | [practice284.py](solutions/python/practice284.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | Cable Connection Optimization | python | [practice3.py](solutions/python/practice3.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
