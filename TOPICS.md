@@ -273,7 +273,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 | Sum of Odd Cubed Numbers | python | Easy (7 kyu) | [practice222.py](solutions/python/practice222.py) | Complete |
 | Sum of Ones in Binary | python | Unspecified | [practice25.py](solutions/python/practice25.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | Sum of Pairs | python | Medium (5 kyu) | [practice403.py](solutions/python/practice403.py) | Complete |
-| Sum of Values at Indices With K Set Bits | python | Easy | [practice324.py](solutions/python/practice324.py) | Incomplete Header (Note or Topic (missing)) |
+| Sum of Values at Indices With K Set Bits | python | Easy | [practice324.py](solutions/python/practice324.py) | Complete |
 | Take a Number And Sum Its Digits Raised To The Consecutive Powers And ....¡Eureka!! | python | Medium (6 kyu) | [practice212.py](solutions/python/practice212.py) | Complete |
 | Valid Number | python | Hard | [practice20.py](solutions/python/practice20.py) | Complete |
 | Valid Number | python | Hard | [practice364.py](solutions/python/practice364.py) | Incomplete Header (Note or Topic (missing)) |
@@ -557,7 +557,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 ## Solutions Needing Attention
 
 These solutions need headers, test cases, or implementation fixes. They are ideal for contributor PRs.
-**Total needing attention:** 71
+**Total needing attention:** 70
 
 | Problem | Language | File | Needs |
 |---|---|---|---|
@@ -573,7 +573,6 @@ These solutions need headers, test cases, or implementation fixes. They are idea
 | Cable Connection Optimization | python | [practice3.py](solutions/python/practice3.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | Not In Place | python | [practice308.py](solutions/python/practice308.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | Generate Palindrome ASCII | python | [practice31.py](solutions/python/practice31.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
-| Sum of Values at Indices With K Set Bits | python | [practice324.py](solutions/python/practice324.py) | Incomplete Header (Note or Topic (missing)) |
 | Max Consecutive Ones | python | [practice328.py](solutions/python/practice328.py) | Incomplete Header (Note or Topic (missing)) |
 | Print in Order | python | [practice329.py](solutions/python/practice329.py) | Incomplete Header (Note or Topic (missing)) |
 | Jumping on the Clouds | python | [practice332.py](solutions/python/practice332.py) | Incomplete Header (Note or Topic (missing)) |
