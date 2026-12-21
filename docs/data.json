@@ -1493,7 +1493,7 @@
       "Simulation"
     ],
     "note": "Traverse each side between the top, down, left, and right boundaries, shrinking a boundary after each side.",
-    "lines": 38,
+    "lines": 39,
     "hasTest": true,
     "testPath": "tests/python/test_practice131.py",
     "path": "solutions/python/practice131.py"
