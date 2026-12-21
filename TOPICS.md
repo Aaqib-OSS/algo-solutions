@@ -462,7 +462,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 | Count Triplets | python | Medium | [practice408.py](solutions/python/practice408.py) | Complete |
 | Count Valid Pairs with Equal Values and Divisible Product of Indices | python | Easy | [practice91.py](solutions/python/practice91.py) | Incomplete Header (Note or Topic (missing)) |
 | Counting Bits | python | Easy | [practice347.py](solutions/python/practice347.py) | Complete |
-| Counting Valleys | python | Easy | [practice202.py](solutions/python/practice202.py) | Incomplete Header (Note or Topic (missing)) |
+| Counting Valleys | python | Easy | [practice202.py](solutions/python/practice202.py) | Complete |
 | Counting Valleys | python | Easy | [practice287.py](solutions/python/practice287.py) | Complete |
 | Cut the Sticks | python | Easy | [practice309.py](solutions/python/practice309.py) | Complete |
 | Daily Temperatures | python | Medium | [practice413.py](solutions/python/practice413.py) | Complete |
@@ -557,13 +557,12 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 ## Solutions Needing Attention
 
 These solutions need headers, test cases, or implementation fixes. They are ideal for contributor PRs.
-**Total needing attention:** 72
+**Total needing attention:** 71
 
 | Problem | Language | File | Needs |
 |---|---|---|---|
 | Longest Subarray With Sum Less Than or Equal to S | python | [practice140.py](solutions/python/practice140.py) | Incomplete Header (Source (blank), Difficulty (unrecognized)) |
 | Generate Permutations | python | [practice141.py](solutions/python/practice141.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
-| Counting Valleys | python | [practice202.py](solutions/python/practice202.py) | Incomplete Header (Note or Topic (missing)) |
 | Stressful Subject | python | [practice227.py](solutions/python/practice227.py) | Incomplete Header (Note or Topic (missing)) |
 | Character Year Count Mapping | python | [practice237.py](solutions/python/practice237.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | Sum of Ones in Binary | python | [practice25.py](solutions/python/practice25.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
