@@ -3536,10 +3536,10 @@
     "difficulty": "Easy",
     "difficultyLabel": "Simple",
     "topics": [
-      "General"
+      "Strings"
     ],
-    "note": "",
-    "lines": 29,
+    "note": "Checks caps, trailing !!!, and red-flag words.",
+    "lines": 31,
     "hasTest": true,
     "testPath": "tests/python/test_practice227.py",
     "path": "solutions/python/practice227.py"
