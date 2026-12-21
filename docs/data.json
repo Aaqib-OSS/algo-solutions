@@ -3018,10 +3018,10 @@
     "difficulty": "Easy",
     "difficultyLabel": "Easy",
     "topics": [
-      "Simulation"
+      "Implementation"
     ],
-    "note": "",
-    "lines": 19,
+    "note": "Counts returns to sea level from below on an up step.",
+    "lines": 21,
     "hasTest": true,
     "testPath": "tests/python/test_practice202.py",
     "path": "solutions/python/practice202.py"
