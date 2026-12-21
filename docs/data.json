@@ -1861,7 +1861,7 @@
       "Math"
     ],
     "note": "Counts pairs of elements whose sum is strictly less than the target.",
-    "lines": 13,
+    "lines": 14,
     "hasTest": true,
     "testPath": "tests/python/test_practice149.py",
     "path": "solutions/python/practice149.py"
