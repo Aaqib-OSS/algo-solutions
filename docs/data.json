@@ -6505,10 +6505,10 @@
     "difficulty": "Easy",
     "difficultyLabel": "Easy",
     "topics": [
-      "Math"
+      "Bit Manipulation"
     ],
-    "note": "",
-    "lines": 12,
+    "note": "Reverses the zero-padded 32-bit binary string.",
+    "lines": 14,
     "hasTest": true,
     "testPath": "tests/python/test_practice366.py",
     "path": "solutions/python/practice366.py"
