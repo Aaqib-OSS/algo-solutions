@@ -7,7 +7,7 @@ The folder structure remains language-based (`solutions/<language>/practice<n>.<
 
 ## Categories
 
-- [Array](#array) (128)
+- [Array](#array) (129)
 - [Dynamic Programming](#dynamic-programming) (4)
 - [Graph](#graph) (2)
 - [Hash Map / Set](#hash-map--set) (7)
@@ -15,7 +15,7 @@ The folder structure remains language-based (`solutions/<language>/practice<n>.<
 - [Sorting & Search](#sorting--search) (11)
 - [String](#string) (115)
 - [Tree](#tree) (4)
-- [Unclassified](#unclassified) (124)
+- [Unclassified](#unclassified) (123)
 
 ## Difficulty Breakdown
 
@@ -81,6 +81,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 | Matrix Diagonal Sum | python | Easy | [practice261.py](solutions/python/practice261.py) | Complete |
 | Matrix Rotate 90deg Clockwise | python | Medium | [practice139.py](solutions/python/practice139.py) | Complete |
 | Matrix Script | python | Hard | [practice163.py](solutions/python/practice163.py) | Complete |
+| Max Consecutive Ones | python | Easy | [practice328.py](solutions/python/practice328.py) | Complete |
 | Maximum Area of Longest Diagonal Rectangle | python | Easy | [practice52.py](solutions/python/practice52.py) | Complete |
 | Maximum Area of Longest Diagonal Rectangle | python | Easy | [practice85.py](solutions/python/practice85.py) | Complete |
 | Maximum Product Subarray | java | Medium | [practice8.java](solutions/java/practice8.java) | Complete |
@@ -502,7 +503,6 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 | Kadane's Algorithm | python | Medium | [practice264.py](solutions/python/practice264.py) | Complete |
 | Keyboard Row | python | Easy | [practice273.py](solutions/python/practice273.py) | Complete |
 | Kth Largest in a Stream | python | Medium | [practice344.py](solutions/python/practice344.py) | Complete |
-| Max Consecutive Ones | python | Easy | [practice328.py](solutions/python/practice328.py) | Incomplete Header (Note or Topic (missing)) |
 | Maximize It! | python | Hard | [practice172.py](solutions/python/practice172.py) | Complete |
 | Meeting | python | Medium (6 kyu) | [practice270.py](solutions/python/practice270.py) | Complete |
 | Merge the Tools! | python | Medium | [practice173.py](solutions/python/practice173.py) | Complete |
@@ -557,7 +557,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 ## Solutions Needing Attention
 
 These solutions need headers, test cases, or implementation fixes. They are ideal for contributor PRs.
-**Total needing attention:** 70
+**Total needing attention:** 69
 
 | Problem | Language | File | Needs |
 |---|---|---|---|
@@ -573,7 +573,6 @@ These solutions need headers, test cases, or implementation fixes. They are idea
 | Cable Connection Optimization | python | [practice3.py](solutions/python/practice3.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | Not In Place | python | [practice308.py](solutions/python/practice308.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | Generate Palindrome ASCII | python | [practice31.py](solutions/python/practice31.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
-| Max Consecutive Ones | python | [practice328.py](solutions/python/practice328.py) | Incomplete Header (Note or Topic (missing)) |
 | Print in Order | python | [practice329.py](solutions/python/practice329.py) | Incomplete Header (Note or Topic (missing)) |
 | Jumping on the Clouds | python | [practice332.py](solutions/python/practice332.py) | Incomplete Header (Note or Topic (missing)) |
 | Bigger is Greater | python | [practice333.py](solutions/python/practice333.py) | Incomplete Header (Note or Topic (missing)) |
