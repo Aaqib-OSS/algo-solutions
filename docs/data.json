@@ -4120,10 +4120,10 @@
     "difficulty": "Medium",
     "difficultyLabel": "Medium",
     "topics": [
-      "Dynamic Programming"
+      "Greedy"
     ],
-    "note": "",
-    "lines": 19,
+    "note": "Takes the largest coin not exceeding the remainder.",
+    "lines": 21,
     "hasTest": true,
     "testPath": "tests/python/test_practice254.py",
     "path": "solutions/python/practice254.py"
