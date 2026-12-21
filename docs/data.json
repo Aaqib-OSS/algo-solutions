@@ -4062,10 +4062,10 @@
     "difficulty": "Easy",
     "difficultyLabel": "Easy",
     "topics": [
-      "Simulation"
+      "Math"
     ],
-    "note": "",
-    "lines": 18,
+    "note": "Appends Fizz/Buzz/Pop for multiples of 3/5/7.",
+    "lines": 20,
     "hasTest": true,
     "testPath": "tests/python/test_practice251.py",
     "path": "solutions/python/practice251.py"
