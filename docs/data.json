@@ -2382,7 +2382,7 @@
       "General"
     ],
     "note": "Splits a string into substrings of length k and removes duplicate characters while preserving their original order.",
-    "lines": 28,
+    "lines": 29,
     "hasTest": true,
     "testPath": "tests/python/test_practice173.py",
     "path": "solutions/python/practice173.py"
