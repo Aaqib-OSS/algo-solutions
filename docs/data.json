@@ -8897,13 +8897,13 @@
     "problemKey": "title:check if all arrays have same elements",
     "source": "",
     "platform": "Unspecified",
-    "difficulty": "Unspecified",
-    "difficultyLabel": "",
+    "difficulty": "Easy",
+    "difficultyLabel": "Easy",
     "topics": [
       "Arrays"
     ],
     "note": "Solves the Check if All Arrays Have Same Elements problem Description: Given a list of arrays, determine if all arrays contain the same elements (regardless of order). The function should return True if all arrays have the same elements, False otherwise.",
-    "lines": 22,
+    "lines": 23,
     "hasTest": true,
     "testPath": "tests/python/test_practice80.py",
     "path": "solutions/python/practice80.py"
