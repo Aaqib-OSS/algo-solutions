@@ -2053,7 +2053,7 @@
       "Hash Table"
     ],
     "note": "Checks whether an array contains any duplicate elements using a set.",
-    "lines": 12,
+    "lines": 13,
     "hasTest": true,
     "testPath": "tests/python/test_practice158.py",
     "path": "solutions/python/practice158.py"
