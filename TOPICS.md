@@ -21,10 +21,10 @@ The folder structure remains language-based (`solutions/<language>/practice<n>.<
 
 Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFICULTY_RANKING.md)).
 
-- **Easy**: 261
+- **Easy**: 262
 - **Medium**: 166
 - **Hard**: 24
-- **Unspecified**: 32
+- **Unspecified**: 31
 
 ## Array
 
@@ -38,7 +38,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 | Best Time to Buy and Sell Stock | python | Easy | [practice32.py](solutions/python/practice32.py) | Complete |
 | Best Time to Buy and Sell Stock | typescript | Easy | [practice3.ts](solutions/typescript/practice3.ts) | Complete |
 | Binary Search | java | Easy | [practice5.java](solutions/java/practice5.java) | Complete |
-| Check if All Arrays Have Same Elements | python | Unspecified | [practice80.py](solutions/python/practice80.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
+| Check if All Arrays Have Same Elements | python | Easy | [practice80.py](solutions/python/practice80.py) | Complete |
 | Circular Array Rotation | python | Easy | [practice331.py](solutions/python/practice331.py) | Complete |
 | Container With Most Water | javascript | Medium | [practice13.js](solutions/javascript/practice13.js) | Complete |
 | Container With Most Water | typescript | Medium | [practice4.ts](solutions/typescript/practice4.ts) | Complete |
@@ -557,7 +557,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 ## Solutions Needing Attention
 
 These solutions need headers, test cases, or implementation fixes. They are ideal for contributor PRs.
-**Total needing attention:** 65
+**Total needing attention:** 64
 
 | Problem | Language | File | Needs |
 |---|---|---|---|
@@ -619,7 +619,6 @@ These solutions need headers, test cases, or implementation fixes. They are idea
 | Most Frequent Even Number | python | [practice70.py](solutions/python/practice70.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | Time Limit Validator | python | [practice77.py](solutions/python/practice77.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | Character Triangle Pattern | python | [practice79.py](solutions/python/practice79.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
-| Check if All Arrays Have Same Elements | python | [practice80.py](solutions/python/practice80.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | Count Valid Pairs with Equal Values and Divisible Product of Indices | python | [practice91.py](solutions/python/practice91.py) | Incomplete Header (Note or Topic (missing)) |
 | Average of Array Excluding Minimum and Maximum | python | [practice92.py](solutions/python/practice92.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | Minimum Operations to Make Integers Divisible by 3 | python | [practice93.py](solutions/python/practice93.py) | Incomplete Header (Note or Topic (missing)) |
