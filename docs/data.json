@@ -120,6 +120,25 @@
     "path": "solutions/cpp/practice12.cpp"
   },
   {
+    "name": "practice13",
+    "language": "cpp",
+    "filename": "practice13.cpp",
+    "problem": "Count Capital Letters in String",
+    "problemKey": "title:count capital letters in string",
+    "source": "",
+    "platform": "Unspecified",
+    "difficulty": "Unspecified",
+    "difficultyLabel": "",
+    "topics": [
+      "Strings"
+    ],
+    "note": "Solves the Count Capital Letters in String problem from practice4.py in the python solutions folder",
+    "lines": 44,
+    "hasTest": true,
+    "testPath": "tests/cpp/test_practice13.cpp",
+    "path": "solutions/cpp/practice13.cpp"
+  },
+  {
     "name": "practice2",
     "language": "cpp",
     "filename": "practice2.cpp",
