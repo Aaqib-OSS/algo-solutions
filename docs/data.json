@@ -6181,7 +6181,7 @@
       "General"
     ],
     "note": "Rounds student grades up to the next multiple of 5 when the difference is less than 3, provided the grade is at least 38.",
-    "lines": 23,
+    "lines": 26,
     "hasTest": true,
     "testPath": "tests/python/test_practice35.py",
     "path": "solutions/python/practice35.py"
@@ -6393,7 +6393,7 @@
       "Hash Table"
     ],
     "note": "Groups numbers by decreasing frequency, sorting numbers in ascending order when their frequencies are equal.",
-    "lines": 29,
+    "lines": 39,
     "hasTest": true,
     "testPath": "tests/python/test_practice36.py",
     "path": "solutions/python/practice36.py"
@@ -6606,7 +6606,7 @@
       "Math"
     ],
     "note": "Adds two numbers represented by reverse-order linked lists and returns their sum as a linked list.",
-    "lines": 114,
+    "lines": 124,
     "hasTest": true,
     "testPath": "tests/python/test_practice37.py",
     "path": "solutions/python/practice37.py"
@@ -6818,7 +6818,7 @@
       "Linked Lists"
     ],
     "note": "Merges two sorted linked lists into one sorted linked list.",
-    "lines": 72,
+    "lines": 83,
     "hasTest": true,
     "testPath": "tests/python/test_practice38.py",
     "path": "solutions/python/practice38.py"
@@ -7035,7 +7035,7 @@
       "General"
     ],
     "note": "Solves the Better Days problem Description: Given an array representing temperatures for n days, for each day find how many days you have to wait until a warmer temperature. If there is no future day for which this is possible, put 0 instead. This is similar to the \"Daily Temperatures\" problem.",
-    "lines": 54,
+    "lines": 66,
     "hasTest": true,
     "testPath": "tests/python/test_practice39.py",
     "path": "solutions/python/practice39.py"
