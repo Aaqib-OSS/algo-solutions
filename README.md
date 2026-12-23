@@ -65,6 +65,7 @@ Prefer video? Watch this: [How to contribute on GitHub (YouTube)](https://youtu.
 | Make my first contribution | [`good first issue`](https://github.com/Huerte/algo-solutions/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) |
 | Help without writing code | [`no-code-needed`](https://github.com/Huerte/algo-solutions/issues?q=is%3Aissue+is%3Aopen+label%3Ano-code-needed) |
 | Add a solution in any language | [`any-language`](https://github.com/Huerte/algo-solutions/issues?q=is%3Aissue+is%3Aopen+label%3Aany-language) |
+| Make an existing solution better | [Submit an improvement](CONTRIBUTING.md#2-improving-an-existing-solution) |
 | Improve docs or explanations | [`documentation`](https://github.com/Huerte/algo-solutions/issues?q=is%3Aissue+is%3Aopen+label%3Adocumentation) |
 | Spend only 5 minutes | [`5-minutes`](https://github.com/Huerte/algo-solutions/issues?q=is%3Aissue+is%3Aopen+label%3A5-minutes) |
 | Be mentored through my first PR | [`first-timers-only`](https://github.com/Huerte/algo-solutions/issues?q=is%3Aissue+is%3Aopen+label%3Afirst-timers-only) |

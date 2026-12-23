@@ -7,6 +7,8 @@ labels: enhancement
 
 ## Problem link
 
+First search the [website](https://huerte.github.io/algo-solutions/). If it is already solved and you know a better way, use the "Improve a solution" template instead.
+
 Paste a direct link to the problem.
 
 ## Problem platform
