@@ -5125,7 +5125,7 @@
       "Math"
     ],
     "note": "Solves the Alternating Digit Sum problem Description: Given a positive integer n, return the alternating digit sum of n. The alternating digit sum is the sum of the digits where the sign alternates starting with positive for the leftmost digit.",
-    "lines": 51,
+    "lines": 52,
     "hasTest": true,
     "testPath": "tests/python/test_practice30.py",
     "path": "solutions/python/practice30.py"
