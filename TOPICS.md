@@ -21,10 +21,10 @@ The folder structure remains language-based (`solutions/<language>/practice<n>.<
 
 Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFICULTY_RANKING.md)).
 
-- **Easy**: 229
+- **Easy**: 230
 - **Medium**: 143
 - **Hard**: 21
-- **Unspecified**: 30
+- **Unspecified**: 29
 
 ## Array
 
@@ -282,7 +282,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 | Consonant value | python | Medium (6 kyu) | [practice230.py](solutions/python/practice230.py) | Complete |
 | Convert PascalCase string into snake_case | python | Medium (5 kyu) | [practice392.py](solutions/python/practice392.py) | Complete |
 | Count Binary Substrings | python | Easy | [practice275.py](solutions/python/practice275.py) | Complete |
-| Count Capital Letters in String | cpp | Unspecified | [practice13.cpp](solutions/cpp/practice13.cpp) | Incomplete Header (Source (blank), Difficulty (missing)) |
+| Count Capital Letters in String | cpp | Easy | [practice13.cpp](solutions/cpp/practice13.cpp) | Complete |
 | Count Capital Letters in String | python | Unspecified | [practice4.py](solutions/python/practice4.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | Count Even Letters | python | Unspecified | [practice345.py](solutions/python/practice345.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | Counting Words With a Given Prefix | python | Easy | [practice325.py](solutions/python/practice325.py) | Complete |
@@ -497,11 +497,10 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 ## Solutions Needing Attention
 
 These solutions need headers, test cases, or implementation fixes. They are ideal for contributor PRs.
-**Total needing attention:** 53
+**Total needing attention:** 52
 
 | Problem | Language | File | Needs |
 |---|---|---|---|
-| Count Capital Letters in String | cpp | [practice13.cpp](solutions/cpp/practice13.cpp) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | Longest Subarray With Sum Less Than or Equal to S | python | [practice140.py](solutions/python/practice140.py) | Incomplete Header (Source (blank), Difficulty (unrecognized)) |
 | Generate Permutations | python | [practice141.py](solutions/python/practice141.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | Character Year Count Mapping | python | [practice237.py](solutions/python/practice237.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
