@@ -3,7 +3,7 @@
 # Programming Problem Solving
 
 <p align="center">
-    <img src="assets/solution.png" alt="Solution Image">
+    <a href="https://huerte.github.io/algo-solutions/"><img src="docs/social-preview.png" alt="algo-solutions: solved coding problems, in more than one language"></a>
 </p>
 
 [![License](https://img.shields.io/badge/license-MIT-green.svg)](#license)
