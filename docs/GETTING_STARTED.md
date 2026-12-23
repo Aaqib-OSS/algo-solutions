@@ -347,6 +347,8 @@ If you are adding a Python solution, your file goes inside `solutions/python/`.
 2. Find the highest number. For example, if the last file is `practice440.py`, your new file should be named `practice441.py`.
 3. If your language folder does not exist yet, create it. Name it with all lowercase letters (for example: `solutions/ruby/`). Your first file inside it will be `practice1.rb`.
 
+Each problem has 1 main solution per language. If yours is already solved and you have a better way, follow [Improving an Existing Solution](../CONTRIBUTING.md#2-improving-an-existing-solution) instead.
+
 For the full naming rules, see [CONTRIBUTING.md](../CONTRIBUTING.md#1-how-to-name-and-place-a-solution-file).
 
 ### Creating the file
@@ -394,7 +396,7 @@ class Solution:
 
 Save the file when you are done.
 
-For the full header format rules, difficulty scale mappings, and more examples, see [CONTRIBUTING.md](../CONTRIBUTING.md#3-header-comment-format) and [DIFFICULTY_RANKING.md](DIFFICULTY_RANKING.md).
+For the full header format rules, difficulty scale mappings, and more examples, see [CONTRIBUTING.md](../CONTRIBUTING.md#4-header-comment-format) and [DIFFICULTY_RANKING.md](DIFFICULTY_RANKING.md).
 
 ---
 
@@ -499,7 +501,7 @@ A Pull Request is how you officially ask for your changes to be added to the ori
    ```
    Replace `142` with the actual issue number. This links your PR to the issue automatically.
 
-   For more tips on writing good PR titles and descriptions, see [CONTRIBUTING.md](../CONTRIBUTING.md#5-what-a-good-pull-request-title-looks-like).
+   For more tips on writing good PR titles and descriptions, see [CONTRIBUTING.md](../CONTRIBUTING.md#6-what-a-good-pull-request-title-looks-like).
 
 6. Click the green **Create pull request** button.
 

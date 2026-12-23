@@ -69,7 +69,7 @@ def build_body(missing: list[dict[str, str]], repo: str) -> str:
         "",
         f"**{len(missing)} solution(s)** still have a blank or unverified difficulty (`Unspecified`).",
         "",
-        f"See the [Difficulty Ranking Approach](https://github.com/{repo}/blob/main/docs/DIFFICULTY_RANKING.md) and [CONTRIBUTING.md](https://github.com/{repo}/blob/main/CONTRIBUTING.md#3-header-comment-format) for supported formats and platform mappings.",
+        f"See the [Difficulty Ranking Approach](https://github.com/{repo}/blob/main/docs/DIFFICULTY_RANKING.md) and [CONTRIBUTING.md](https://github.com/{repo}/blob/main/CONTRIBUTING.md#4-header-comment-format) for supported formats and platform mappings.",
         "",
         "## How to Contribute (No Code Needed)",
         "",

@@ -5,13 +5,24 @@ import argparse
 import os
 import platform
 import re
+import shutil
 import signal
 import subprocess
+import sys
 import tempfile
 from pathlib import Path
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
-SOLUTION_FILENAME = re.compile(r"^practice\d+\.[A-Za-z0-9]+$")
+if str(REPO_ROOT) not in sys.path:
+    sys.path.insert(0, str(REPO_ROOT))
+
+from scripts.solution_files import (  # noqa: E402
+    SOLUTION_FILENAME,
+    is_in_improvements_dir,
+    parse_improvement_path,
+    relative_posix,
+)
+
 IGNORED_SUFFIXES = {".pyc", ".pyo", ".pyd", ".class", ".o", ".out", ".exe"}
 
 TEST_TIMEOUT_SECONDS = 30
@@ -143,72 +154,86 @@ def _run(
     return proc.returncode, (stdout + stderr).strip()
 
 
+def tree_root(test_file: Path) -> Path:
+    """Return the folder that holds the solutions/ and tests/ directories for a test."""
+    return test_file.resolve().parents[2]
+
+
+def _run_in(test_file: Path, cmd: list[str], **kwargs) -> tuple[int, str]:
+    """Run a command from the test's own tree, so relative paths never reach another copy."""
+    kwargs.setdefault("cwd", tree_root(test_file))
+    return _run(cmd, **kwargs)
+
+
 def run_python(test_file: Path) -> tuple[bool, str]:
-    code, out = _run(["python", "-m", "pytest", str(test_file), "-v", "--tb=short"])
+    code, out = _run_in(test_file, ["python", "-m", "pytest", str(test_file), "-v", "--tb=short"])
     return code == 0, out
 
 
 def run_javascript(test_file: Path) -> tuple[bool, str]:
-    code, out = _run(["node", str(test_file)])
+    code, out = _run_in(test_file, ["node", str(test_file)])
     return code == 0, out
 
 
 def run_typescript(test_file: Path) -> tuple[bool, str]:
-    code, out = _run(["node", "--experimental-strip-types", str(test_file)])
+    code, out = _run_in(test_file, ["node", "--experimental-strip-types", str(test_file)])
     return code == 0, out
 
 
 def run_java(test_file: Path) -> tuple[bool, str]:
     stem = test_file.stem[len("test_"):]
-    solution_file = REPO_ROOT / "solutions" / "java" / f"{stem}.java"
+    solution_file = tree_root(test_file) / "solutions" / "java" / f"{stem}.java"
     solution_dir = solution_file.parent
 
     with tempfile.TemporaryDirectory() as tmp:
         classpath = f"{solution_dir}{os.pathsep}{test_file.parent}{os.pathsep}{tmp}"
-        code, out = _run(
+        code, out = _run_in(
+            test_file,
             ["javac", "-cp", classpath, "-d", tmp, str(solution_file), str(test_file)],
             timeout=COMPILE_TIMEOUT_SECONDS,
         )
         if code != 0:
             return False, f"Compilation failed:\n{out}"
-        code, out = _run(["java", "-cp", tmp, test_file.stem], timeout=TEST_TIMEOUT_SECONDS)
+        code, out = _run_in(test_file, ["java", "-cp", tmp, test_file.stem], timeout=TEST_TIMEOUT_SECONDS)
         return code == 0, out
 
 
 def run_cpp(test_file: Path) -> tuple[bool, str]:
     with tempfile.TemporaryDirectory() as tmp:
         binary = Path(tmp) / "test_binary"
-        code, out = _run(
+        code, out = _run_in(
+            test_file,
             ["g++", "-std=c++17", str(test_file), "-o", str(binary)],
             timeout=COMPILE_TIMEOUT_SECONDS,
         )
         if code != 0:
             return False, f"Compilation failed:\n{out}"
-        code, out = _run([str(binary)], timeout=TEST_TIMEOUT_SECONDS)
+        code, out = _run_in(test_file, [str(binary)], timeout=TEST_TIMEOUT_SECONDS)
         return code == 0, out
 
 
 def run_c(test_file: Path) -> tuple[bool, str]:
     with tempfile.TemporaryDirectory() as tmp:
         binary = Path(tmp) / "test_binary"
-        code, out = _run(
+        code, out = _run_in(
+            test_file,
             ["gcc", str(test_file), "-o", str(binary)],
             timeout=COMPILE_TIMEOUT_SECONDS,
         )
         if code != 0:
             return False, f"Compilation failed:\n{out}"
-        code, out = _run([str(binary)], timeout=TEST_TIMEOUT_SECONDS)
+        code, out = _run_in(test_file, [str(binary)], timeout=TEST_TIMEOUT_SECONDS)
         return code == 0, out
 
 
 def run_haskell(test_file: Path) -> tuple[bool, str]:
-    code, out = _run(["runghc", str(test_file)])
+    code, out = _run_in(test_file, ["runghc", str(test_file)])
     return code == 0, out
 
 
 def run_go(test_file: Path) -> tuple[bool, str]:
     stem = test_file.stem[len("test_"):]
-    solution_file = REPO_ROOT / "solutions" / "go" / f"{stem}.go"
+    solution_file = tree_root(test_file) / "solutions" / "go" / f"{stem}.go"
     test_src = test_file.read_text(encoding="utf-8-sig", errors="replace")
     uses_testing_pkg = "testing.T" in test_src or "testing.B" in test_src
     references_solution_path = "solutions/go/" in test_src or f"{stem}.go" in test_src
@@ -225,33 +250,33 @@ def run_go(test_file: Path) -> tuple[bool, str]:
 
         if uses_testing_pkg:
             (tmp_path / f"{stem}_test.go").write_text(test_src, encoding="utf-8")
-            code, out = _run(["go", "test", "-v", "."], cwd=tmp_path)
+            code, out = _run_in(test_file, ["go", "test", "-v", "."], cwd=tmp_path)
             return code == 0, out
 
         (tmp_path / test_file.name).write_text(test_src, encoding="utf-8")
-        cwd = REPO_ROOT if references_solution_path else tmp_path
+        cwd = tree_root(test_file) if references_solution_path else tmp_path
         target = str(test_file) if references_solution_path else "."
-        code, out = _run(["go", "run", target], cwd=cwd)
+        code, out = _run_in(test_file, ["go", "run", target], cwd=cwd)
         return code == 0, out
 
 
 def run_php(test_file: Path) -> tuple[bool, str]:
     stem = test_file.stem[len("test_"):]
-    solution_file = REPO_ROOT / "solutions" / "php" / f"{stem}.php"
+    solution_file = tree_root(test_file) / "solutions" / "php" / f"{stem}.php"
     if solution_file.is_file():
-        code, out = _run(["php", "-l", str(solution_file)])
+        code, out = _run_in(test_file, ["php", "-l", str(solution_file)])
         if code == -2:
             return True, out
         if code != 0:
             return False, f"Syntax check failed:\n{out}"
 
-    code, out = _run(["php", "-l", str(test_file)])
+    code, out = _run_in(test_file, ["php", "-l", str(test_file)])
     if code == -2:
         return True, out
     if code != 0:
         return False, f"Syntax check failed:\n{out}"
 
-    code, out = _run(["php", str(test_file)])
+    code, out = _run_in(test_file, ["php", str(test_file)])
     if code == -2:
         return True, out
     if code == 0 and re.search(r"(?m)^\s*FAILED?:", out):
@@ -260,7 +285,7 @@ def run_php(test_file: Path) -> tuple[bool, str]:
 
 
 def run_ruby(test_file: Path) -> tuple[bool, str]:
-    code, out = _run(["ruby", str(test_file)])
+    code, out = _run_in(test_file, ["ruby", str(test_file)])
     if code == -2:
         return True, out
     return code == 0, out
@@ -269,7 +294,8 @@ def run_ruby(test_file: Path) -> tuple[bool, str]:
 def run_rust(test_file: Path) -> tuple[bool, str]:
     with tempfile.TemporaryDirectory() as tmp:
         binary = Path(tmp) / "test_binary"
-        code, out = _run(
+        code, out = _run_in(
+            test_file,
             ["rustc", str(test_file), "-o", str(binary)],
             timeout=COMPILE_TIMEOUT_SECONDS,
         )
@@ -277,17 +303,18 @@ def run_rust(test_file: Path) -> tuple[bool, str]:
             return True, out
         if code != 0:
             return False, f"Compilation failed:\n{out}"
-        code, out = _run([str(binary)], timeout=TEST_TIMEOUT_SECONDS)
+        code, out = _run_in(test_file, [str(binary)], timeout=TEST_TIMEOUT_SECONDS)
         return code == 0, out
 
 
 def run_kotlin(test_file: Path) -> tuple[bool, str]:
     stem = test_file.stem[len("test_"):]
-    solution_file = REPO_ROOT / "solutions" / "kotlin" / f"{stem}.kt"
+    solution_file = tree_root(test_file) / "solutions" / "kotlin" / f"{stem}.kt"
     sources = [str(solution_file), str(test_file)] if solution_file.is_file() else [str(test_file)]
     with tempfile.TemporaryDirectory() as tmp:
         jar = Path(tmp) / "test.jar"
-        code, out = _run(
+        code, out = _run_in(
+            test_file,
             ["kotlinc", *sources, "-include-runtime", "-d", str(jar)],
             timeout=COMPILE_TIMEOUT_SECONDS,
         )
@@ -295,33 +322,33 @@ def run_kotlin(test_file: Path) -> tuple[bool, str]:
             return True, out
         if code != 0:
             return False, f"Compilation failed:\n{out}"
-        code, out = _run(["java", "-jar", str(jar)], timeout=TEST_TIMEOUT_SECONDS)
+        code, out = _run_in(test_file, ["java", "-jar", str(jar)], timeout=TEST_TIMEOUT_SECONDS)
         return code == 0, out
 
 
 def run_swift(test_file: Path) -> tuple[bool, str]:
-    code, out = _run(["swift", str(test_file)])
+    code, out = _run_in(test_file, ["swift", str(test_file)])
     if code == -2:
         return True, out
     return code == 0, out
 
 
 def run_dart(test_file: Path) -> tuple[bool, str]:
-    code, out = _run(["dart", "run", str(test_file)])
+    code, out = _run_in(test_file, ["dart", "run", str(test_file)])
     if code == -2:
         return True, out
     return code == 0, out
 
 
 def run_perl(test_file: Path) -> tuple[bool, str]:
-    code, out = _run(["perl", str(test_file)])
+    code, out = _run_in(test_file, ["perl", str(test_file)])
     if code == -2:
         return True, out
     return code == 0, out
 
 
 def run_bash(test_file: Path) -> tuple[bool, str]:
-    code, out = _run(["bash", str(test_file)])
+    code, out = _run_in(test_file, ["bash", str(test_file)])
     if code == -2:
         return True, out
     return code == 0, out
@@ -361,8 +388,50 @@ def _indent(text: str, spaces: int) -> str:
     return "\n".join(pad + line for line in text.splitlines())
 
 
+def validate_improvement(path: Path) -> list[str]:
+    """Run the main solution's test against an improvement, inside a temporary copy of the layout.
+
+    Tests find their solution by relative path or module name, so placing the improvement at the
+    main solution's path is enough to reuse the test unchanged.
+    """
+    rel_path = relative_posix(path, REPO_ROOT)
+    parsed = parse_improvement_path(rel_path)
+    if parsed is None:
+        return ["not a valid improvement path; expected improvements/practice<n>/<your-github-username>.<ext>"]
+    if not (REPO_ROOT / parsed.solution_path).is_file():
+        return [f"there is no '{parsed.solution_path}' to improve"]
+    test_file = REPO_ROOT / parsed.test_path
+    if not test_file.is_file():
+        return [f"'{parsed.solution_path}' has no test yet; add '{parsed.test_path}' so this version can be checked"]
+
+    runner = RUNNERS.get(parsed.language)
+    if runner is None:
+        print(f"Warning: no test runner configured for '{parsed.language}'; skipping '{rel_path}'.")
+        return []
+
+    with tempfile.TemporaryDirectory() as tmp:
+        staged_solution = Path(tmp) / parsed.solution_path
+        staged_test = Path(tmp) / parsed.test_path
+        for source, target in ((path, staged_solution), (test_file, staged_test)):
+            target.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copyfile(source, target)
+        passed, output = runner(staged_test)
+
+    if passed:
+        if output.startswith("[SKIP]"):
+            print(f"Warning: {output}")
+        return []
+    return [
+        f"does not pass '{parsed.test_path}'. Keep the same function or class names as "
+        f"'{parsed.solution_path}'.\n    Output:\n{_indent(output, 6)}"
+    ]
+
+
 def validate_solution(solution: Path) -> list[str]:
     errors: list[str] = []
+
+    if is_in_improvements_dir(relative_posix(solution, REPO_ROOT)):
+        return validate_improvement(solution)
 
     if not SOLUTION_FILENAME.fullmatch(solution.name):
         return errors
@@ -435,6 +504,7 @@ def main() -> int:
                 print(f"    - {err}")
         print(
             "\nFix guide:\n"
+            "  Improvements reuse the main solution's test, so they need no test file of their own.\n"
             "  1. Add tests/<lang>/test_<filename> with at least one assertion.\n"
             "  2. Run it locally before pushing:\n"
             "       Python:     python -m pytest tests/python/test_practiceN.py\n"

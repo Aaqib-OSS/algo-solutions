@@ -1,0 +1,265 @@
+/* Desktop: two panels that fill the window and scroll on their own. */
+.problem-body {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+}
+
+.topbar {
+    flex-shrink: 0;
+}
+
+.workspace {
+    display: grid;
+    flex: 1;
+    grid-template-columns: minmax(300px, 2fr) minmax(0, 3fr);
+    gap: 8px;
+    min-height: 0;
+    padding: 8px;
+}
+
+.workspace.is-comparing {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+}
+
+.workspace > .message {
+    grid-column: 1 / -1;
+}
+
+.panel {
+    min-width: 0;
+    min-height: 0;
+    border-radius: 8px;
+    background: var(--surface);
+}
+
+.details {
+    padding: 20px 24px 32px;
+    overflow-y: auto;
+}
+
+.details h1 {
+    margin-top: 16px;
+    font-size: 24px;
+    font-weight: 650;
+    line-height: 1.3;
+}
+
+.details h2 {
+    margin-block: 28px 6px;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.details p {
+    max-width: 65ch;
+    overflow-wrap: anywhere;
+}
+
+.back {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    margin-left: -4px;
+    color: var(--text-soft);
+    font-size: 14px;
+}
+
+.meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 20px;
+    margin-top: 8px;
+}
+
+.meta a {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 14px;
+}
+
+.tags a {
+    padding: 3px 10px;
+    border-radius: 12px;
+    background: var(--raised);
+    color: var(--text-soft);
+    font-size: 13px;
+}
+
+.tags a:hover {
+    color: var(--text);
+    text-decoration: none;
+}
+
+.solved-toggle {
+    width: fit-content;
+    margin-top: 14px;
+}
+
+.versions button {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    padding: 8px 12px;
+    border-radius: 6px;
+    text-align: left;
+}
+
+.versions button:hover,
+.versions button[aria-pressed="true"] {
+    background: var(--raised);
+}
+
+.primary-btn {
+    display: inline-block;
+    margin-top: 14px;
+    padding: 8px 16px;
+    border-radius: 6px;
+    background: var(--text);
+    color: var(--canvas);
+    font-weight: 600;
+}
+
+.primary-btn:hover {
+    background: #fff;
+    text-decoration: none;
+}
+
+.hint {
+    margin-top: 10px;
+    color: var(--text-muted);
+    font-size: 13px;
+}
+
+code {
+    font-family: var(--font-code);
+}
+
+/* Code */
+.code-panel {
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+.code-bar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 4px 16px;
+    padding: 6px 12px;
+    background: #303030;
+    font-size: 14px;
+}
+
+.tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px;
+}
+
+.tabs button {
+    height: 32px;
+    padding-inline: 10px;
+    border-radius: 6px;
+    color: var(--text-soft);
+}
+
+.tabs button:hover {
+    color: var(--text);
+}
+
+.tabs button[aria-pressed="true"] {
+    background: #454545;
+    color: var(--text);
+}
+
+.code-bar select {
+    height: 32px;
+    padding-inline: 8px;
+    border: 0;
+    border-radius: 6px;
+    background: #454545;
+}
+
+.code-actions {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    min-height: 32px;
+}
+
+.code-actions a,
+.code-actions button {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    color: var(--text-soft);
+}
+
+.code-actions a:hover,
+.code-actions button:hover,
+.code-actions button[aria-pressed="true"] {
+    color: var(--text);
+}
+
+.code-scroll {
+    flex: 1;
+    min-height: 0;
+    padding-block: 12px;
+    overflow: auto;
+}
+
+.code-scroll:focus-visible {
+    outline-offset: -2px;
+}
+
+.code-table {
+    border-collapse: collapse;
+    font: 14px/1.6 var(--font-code);
+    tab-size: 4;
+}
+
+.code-ln {
+    min-width: 52px;
+    padding: 0 16px 0 14px;
+    color: #85878d;
+    text-align: right;
+    vertical-align: top;
+    user-select: none;
+}
+
+.code-line {
+    padding: 0 16px 0 0;
+    white-space: pre;
+}
+
+.tok-comment { color: var(--syn-comment); }
+.tok-string { color: var(--syn-string); }
+.tok-keyword { color: var(--syn-keyword); }
+.tok-number { color: var(--syn-number); }
+.tok-type { color: var(--syn-type); }
+
+@media (max-width: 860px) {
+    .problem-body {
+        display: block;
+        height: auto;
+    }
+
+    .workspace,
+    .workspace.is-comparing {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .details {
+        padding: 16px 16px 24px;
+    }
+}

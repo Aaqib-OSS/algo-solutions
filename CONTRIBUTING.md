@@ -52,13 +52,50 @@ algo-solutions/
 ### Rules for placing and naming your file:
 - **Folder path:** Place your solution in `solutions/<language>/practice<next_number>.<ext>`.
 - **Lowercase folder names:** Always use a lowercase name for the language folder (e.g., `python`, `javascript`, `typescript`, `java`, `cpp`, `c`, `csharp`, `go`, `rust`, `kotlin`, `swift`, `php`, `ruby`).
-- **File numbering:** Look inside the language folder to find the highest `practice<n>` number currently there, and add `1`. 
-  - *Example:* If the highest file in `solutions/python/` is `practice408.py`, name your new file `practice409.py`.
+- **File numbering:** Look inside the language folder to find the highest `practice<n>` number currently there, and add `1`. Gaps in the numbering are normal, so don't fill them. If someone else's pull request takes your number first, rename your files to the next free one.
+  - *Example:* If the highest file in `solutions/python/` is `practice440.py`, name your new file `practice441.py`.
+- **Check that it isn't solved yet:** Search the [website](https://huerte.github.io/algo-solutions/) first. CI rejects a second solution to the same problem in the same language; use an [improvement](#2-improving-an-existing-solution) instead.
 - **Adding a new language:** Don't see a folder for your language yet? Create it and name your file `practice1.<ext>` (for example, `solutions/javascript/practice1.js`). You'll be the very first contributor for that language!
 
 ---
 
-## 2. Adding a Test File (Required for New Solutions)
+## 2. Improving an Existing Solution
+
+Each problem has **1 main solution per language**. If you know a faster, shorter, or clearer way, you don't edit that file and you don't add a second `practice<n>`. You add your version next to it, in a file named after you:
+
+```text
+solutions/<language>/improvements/practice<n>/<your-github-username>.<ext>
+```
+
+For example, if `octocat` improves `solutions/python/practice124.py`:
+
+```text
+solutions/python/
+├── practice124.py                    ← main solution, left as it is
+└── improvements/
+    └── practice124/
+        ├── octocat.py                ← octocat's version
+        └── another-user.py           ← someone else's version
+```
+
+Nobody else writes to your file, so any number of people can improve the same solution at the same time **without merge conflicts**.
+
+**The quickest way:** open the problem on the [website](https://huerte.github.io/algo-solutions/) and click **Submit an improvement**. GitHub opens a new file in the right folder with the current code filled in. Change the filename to your GitHub username, make your edits, and open the pull request.
+
+### Rules for an improvement
+- **Say what is better.** Start the file with a `Note:` comment, such as `# Note: O(n) with a hash map instead of nested loops`. Problem, Source, and Difficulty come from the main solution, so you can leave them out. In PHP, put the note on the line after `<?php`.
+- **Keep the same function or class names** as the main solution. CI runs the main solution's test against your version, so you don't write a new test.
+- **One file per person per solution.** To improve your version later, edit your own file.
+
+Your version appears on the problem's page, where readers can compare it with the main solution.
+
+**Fixing a bug** in the main solution is different: edit `practice<n>` directly and explain the bug in your pull request.
+
+**For maintainers:** to promote an improvement, copy its code into `practice<n>`, keep the full header, and delete the improvement file.
+
+---
+
+## 3. Adding a Test File (Required for New Solutions)
 
 Test files live in `tests/<language>/` — mirroring the solution folder. This keeps everything tidy and consistent across all languages.
 
@@ -101,7 +138,7 @@ if __name__ == "__main__":
 
 ---
 
-## 3. Header Comment Format
+## 4. Header Comment Format
 
 Every solution file must start with a header comment at the very top that includes:
 1. **Problem:** The name of the problem.
@@ -135,7 +172,7 @@ Or with Note instead:
 
 ---
 
-## 4. How to Run or Check Your Solution Before Submitting
+## 5. How to Run or Check Your Solution Before Submitting
 
 Before opening your Pull Request, please make sure your code runs without syntax errors and solves the problem:
 
@@ -150,13 +187,14 @@ Before opening your Pull Request, please make sure your code runs without syntax
 
 ---
 
-## 5. What a Good Pull Request Title Looks Like
+## 6. What a Good Pull Request Title Looks Like
 
 A good PR title is short, clear, and tells reviewers what you did at a glance.
 
 ### Good PR Title Examples:
 - `Add Python solution for Two Sum (practice409)`
 - `Add JavaScript solution for Valid Palindrome (practice1)`
+- `Improve Python solution for Two Sum (practice124)`
 - `Add test for Trap Rain Water (practice423)`
 - `Docs: Add CONTRIBUTING.md for new contributors`
 - `Fix typo in README.md`
@@ -170,7 +208,7 @@ A good PR title is short, clear, and tells reviewers what you did at a glance.
 
 ---
 
-## 6. Where to Ask for Help
+## 7. Where to Ask for Help
 
 Stuck on a git command, unsure where a file goes, or confused by a review comment? **Please ask!**
 

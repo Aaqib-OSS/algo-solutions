@@ -1,53 +1,46 @@
+const DEFAULT_SORT = "multi";
+
 function parseList(raw) {
-    if (!raw) return [];
-    return raw.split(",").map((s) => s.trim()).filter(Boolean);
+    return raw ? raw.split(",").map((s) => s.trim()).filter(Boolean) : [];
 }
 
 export function readStateFromUrl() {
     const params = new URLSearchParams(window.location.search);
-    const parsedPage = Number.parseInt(params.get("page") || "1", 10);
-
-    const languages = parseList(params.get("langs") || params.get("lang"));
-    const topics = parseList(params.get("topics") || params.get("topic"));
-    const platforms = parseList(params.get("platforms") || params.get("platform"));
-    const difficulties = parseList(params.get("difficulties") || params.get("difficulty"));
+    const page = Number.parseInt(params.get("page") || "1", 10);
     const flags = parseList(params.get("has"));
-    if (params.get("multi") === "1" && !flags.includes("multi")) {
-        flags.push("multi");
-    }
+    // Links shared before the redesign used multi=1.
+    if (params.get("multi") === "1" && !flags.includes("multi")) flags.push("multi");
+    const status = params.get("status");
 
     return {
         query: params.get("q") || "",
-        languages,
-        topics,
+        languages: parseList(params.get("langs") || params.get("lang")),
+        topics: parseList(params.get("topics") || params.get("topic")),
         topicMode: params.get("topicMode") === "all" ? "all" : "any",
-        platforms,
-        difficulties,
+        platforms: parseList(params.get("platforms") || params.get("platform")),
+        difficulties: parseList(params.get("difficulties") || params.get("difficulty")),
         flags,
-        view: params.get("view") === "files" ? "files" : "problems",
-        sort: params.get("sort") || "multi",
-        page: Number.isFinite(parsedPage) && parsedPage > 0 ? parsedPage : 1,
+        status: status === "solved" || status === "todo" ? status : "",
+        sort: params.get("sort") || DEFAULT_SORT,
+        page: page > 0 ? page : 1,
     };
 }
 
 export function writeStateToUrl(state, { push = false } = {}) {
     const params = new URLSearchParams();
-    if (state.query) params.set("q", state.query);
-    if (state.languages.length) params.set("langs", state.languages.join(","));
-    if (state.topics.length) params.set("topics", state.topics.join(","));
-    if (state.topicMode === "all" && state.topics.length > 1) params.set("topicMode", "all");
-    if (state.platforms.length) params.set("platforms", state.platforms.join(","));
-    if (state.difficulties.length) params.set("difficulties", state.difficulties.join(","));
-    if (state.flags.length) params.set("has", state.flags.join(","));
-    if (state.view !== "problems") params.set("view", state.view);
-    if (state.sort !== "multi") params.set("sort", state.sort);
-    if (state.page > 1) params.set("page", String(state.page));
+    const set = (key, value) => value && params.set(key, value);
+    set("q", state.query);
+    set("langs", state.languages.join(","));
+    set("topics", state.topics.join(","));
+    set("topicMode", state.topicMode === "all" && state.topics.length > 1 ? "all" : "");
+    set("platforms", state.platforms.join(","));
+    set("difficulties", state.difficulties.join(","));
+    set("has", state.flags.join(","));
+    set("status", state.status);
+    set("sort", state.sort === DEFAULT_SORT ? "" : state.sort);
+    set("page", state.page > 1 ? String(state.page) : "");
 
-    const qs = params.toString();
-    const nextUrl = qs ? `${window.location.pathname}?${qs}` : window.location.pathname;
-    if (push) {
-        window.history.pushState(null, "", nextUrl);
-    } else {
-        window.history.replaceState(null, "", nextUrl);
-    }
+    const query = params.toString();
+    const url = query ? `${window.location.pathname}?${query}` : window.location.pathname;
+    window.history[push ? "pushState" : "replaceState"](null, "", url);
 }

@@ -1,0 +1,234 @@
+:root {
+    --canvas: #1a1a1a;
+    --surface: #262626;
+    --raised: #363636;
+    --line: #3d3d3d;
+
+    --text: #f0f0f0;
+    --text-soft: #b8babf;
+    --text-muted: #9a9ca3;
+
+    /* Each colour has one meaning across the site. */
+    --link: #6cb0ff;
+    --easy: #1cbaba;
+    --medium: #ffb700;
+    --hard: #ff6b66;
+    --done: #2cbb5d;
+
+    --syn-keyword: #c792ea;
+    --syn-string: #a5d6a7;
+    --syn-comment: #8a8d94;
+    --syn-number: #f5b971;
+    --syn-type: #82b1ff;
+
+    --font: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    --font-code: ui-monospace, "Cascadia Code", "SF Mono", Menlo, Consolas, monospace;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: var(--canvas);
+    color: var(--text);
+    font: 15px/1.5 var(--font);
+}
+
+h1,
+h2,
+p,
+ul,
+fieldset {
+    margin: 0;
+    padding: 0;
+    border: 0;
+}
+
+ul {
+    list-style: none;
+}
+
+a {
+    color: var(--link);
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+button,
+input,
+select {
+    font: inherit;
+    color: inherit;
+}
+
+button {
+    padding: 0;
+    border: 0;
+    background: none;
+    cursor: pointer;
+}
+
+button:disabled {
+    opacity: 0.4;
+    cursor: default;
+}
+
+svg {
+    flex-shrink: 0;
+}
+
+:focus-visible {
+    outline: 2px solid var(--link);
+    outline-offset: 2px;
+}
+
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+}
+
+.shell {
+    width: min(100% - 32px, 1080px);
+    margin-inline: auto;
+}
+
+.topbar {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+    height: 50px;
+    padding-inline: 20px;
+    background: var(--surface);
+}
+
+.brand {
+    color: var(--text);
+    font-size: 17px;
+    font-weight: 650;
+    white-space: nowrap;
+}
+
+.topbar-nav {
+    display: flex;
+    gap: 24px;
+}
+
+.topbar-nav a {
+    color: var(--text-soft);
+}
+
+.topbar-nav a:hover,
+.topbar-nav a[aria-current] {
+    color: var(--text);
+}
+
+.count {
+    color: var(--text-muted);
+    font-size: 13px;
+    font-variant-numeric: tabular-nums;
+}
+
+.message {
+    padding: 48px 16px;
+    color: var(--text-soft);
+    text-align: center;
+}
+
+.text-btn {
+    color: var(--link);
+}
+
+.text-btn:hover {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.difficulty-easy { color: var(--easy); }
+.difficulty-medium { color: var(--medium); }
+.difficulty-hard { color: var(--hard); }
+
+.option {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-height: 32px;
+    cursor: pointer;
+}
+
+.option input {
+    flex-shrink: 0;
+    width: 16px;
+    height: 16px;
+    margin: 0;
+    accent-color: var(--link);
+}
+
+.option .count {
+    margin-left: auto;
+}
+
+/* Empty ring until solved, then a green check. */
+.solved-box,
+.option .solved-box {
+    appearance: none;
+    flex-shrink: 0;
+    width: 18px;
+    height: 18px;
+    margin: 0;
+    border: 2px solid #6b6d73;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.solved-box:hover {
+    border-color: var(--done);
+}
+
+.solved-box:checked {
+    border-color: var(--done);
+    background: var(--done) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231a1a1a' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12.5l4 4 8-9'/%3E%3C/svg%3E") center / 14px no-repeat;
+}
+
+@media (max-width: 640px) {
+    .topbar {
+        gap: 16px;
+        padding-inline: 16px;
+    }
+
+    .topbar-nav {
+        gap: 14px;
+        font-size: 14px;
+    }
+
+    .brand {
+        font-size: 15px;
+    }
+
+    .wide-only {
+        display: none;
+    }
+}
+
+/* The footer and every solution still link to the repository. */
+@media (max-width: 420px) {
+    .topbar-nav a:last-child {
+        display: none;
+    }
+}

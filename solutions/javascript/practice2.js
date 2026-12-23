@@ -2,7 +2,7 @@
 // Source: https://leetcode.com/problems/alternating-digit-sum/
 // Difficulty: Easy
 // Note: Add and subtract consecutive digits from left to right.
-// Ported from: python/practice101.py
+// Ported from: python/practice101.py (since replaced by practice30.py)
 // Time: O(d), where d is the number of digits.
 
 const readline = require('readline');

@@ -14,6 +14,13 @@ if str(REPO_ROOT) not in sys.path:
     sys.path.insert(0, str(REPO_ROOT))
 
 from scripts.difficulty import normalize_difficulty  # noqa: E402
+from scripts.solution_files import (  # noqa: E402
+    PLACEHOLDER_AUTHOR,
+    SOLUTION_FILENAME,
+    is_in_improvements_dir,
+    parse_improvement_path,
+    relative_posix,
+)
 
 # Problem, Source, and Difficulty are always required.
 # Fourth field: Note OR Topic (at least one, non-empty).
@@ -23,7 +30,6 @@ THIRD_FIELD_ALTERNATIVES = ("Note", "Topic")
 # Matches any supported comment prefix followed by field: value
 # s? handles plural "Topics:"
 HEADER_PATTERN = r"^\s*(?:#|//|--|/\*+|\*|<!--|;|%|\{{-)\s*{field}s?\s*:\s*(.*?)\s*(?:\*/|-->|-\}})?\s*$"
-SOLUTION_FILENAME = re.compile(r"^practice\d+\.[A-Za-z0-9]+$")
 IGNORED_SUFFIXES = {".pyc", ".pyo", ".pyd", ".class", ".o", ".out", ".exe"}
 
 
@@ -108,10 +114,41 @@ def should_ignore_path(path: Path) -> bool:
     return False
 
 
+def read_top_lines(path: Path) -> list[str]:
+    with path.open("r", encoding="utf-8-sig", errors="replace") as fh:
+        return [fh.readline().rstrip("\r\n") for _ in range(30)]
+
+
+def validate_improvement(path: Path, rel_path: str) -> list[str]:
+    """An improvement inherits Problem, Source, and Difficulty, so it only needs a Note."""
+    parsed = parse_improvement_path(rel_path)
+    if parsed is None:
+        return [
+            "improvements must be saved as "
+            "solutions/<language>/improvements/practice<n>/<your-github-username>.<ext>"
+        ]
+
+    errors: list[str] = []
+    if parsed.author.lower() == PLACEHOLDER_AUTHOR:
+        errors.append("rename the file to your own GitHub username")
+    if not (REPO_ROOT / parsed.solution_path).is_file():
+        errors.append(f"there is no '{parsed.solution_path}' to improve; check the number and extension")
+
+    pattern = re.compile(HEADER_PATTERN.format(field="Note"), re.IGNORECASE)
+    notes = [m.group(1).strip() for line in read_top_lines(path) if (m := pattern.match(line))]
+    if not any(note and not note.startswith("<") for note in notes):
+        errors.append("add a 'Note:' header that says what is better about this version")
+    return errors
+
+
 def validate_file(path: Path) -> list[str]:
     """Return validation errors for a single solution file."""
     if should_ignore_path(path):
         return []
+
+    rel_path = relative_posix(path, REPO_ROOT)
+    if is_in_improvements_dir(rel_path):
+        return validate_improvement(path, rel_path)
 
     errors: list[str] = []
 
@@ -122,8 +159,7 @@ def validate_file(path: Path) -> list[str]:
         )
 
     try:
-        with path.open("r", encoding="utf-8-sig", errors="replace") as fh:
-            top_lines = [fh.readline().rstrip("\r\n") for _ in range(30)]
+        top_lines = read_top_lines(path)
     except (OSError, UnicodeError) as error:
         return [f"could not read file: {error}"]
 

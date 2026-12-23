@@ -16,7 +16,8 @@
     "lines": 52,
     "hasTest": true,
     "testPath": "tests/c/test_practice1.c",
-    "path": "solutions/c/practice1.c"
+    "path": "solutions/c/practice1.c",
+    "improvements": []
   },
   {
     "name": "practice2",
@@ -37,7 +38,8 @@
     "lines": 24,
     "hasTest": true,
     "testPath": "tests/c/test_practice2.c",
-    "path": "solutions/c/practice2.c"
+    "path": "solutions/c/practice2.c",
+    "improvements": []
   },
   {
     "name": "practice1",
@@ -58,7 +60,8 @@
     "lines": 37,
     "hasTest": true,
     "testPath": "tests/cpp/test_practice1.cpp",
-    "path": "solutions/cpp/practice1.cpp"
+    "path": "solutions/cpp/practice1.cpp",
+    "improvements": []
   },
   {
     "name": "practice10",
@@ -78,7 +81,8 @@
     "lines": 26,
     "hasTest": true,
     "testPath": "tests/cpp/test_practice10.cpp",
-    "path": "solutions/cpp/practice10.cpp"
+    "path": "solutions/cpp/practice10.cpp",
+    "improvements": []
   },
   {
     "name": "practice11",
@@ -97,7 +101,8 @@
     "lines": 29,
     "hasTest": true,
     "testPath": "tests/cpp/test_practice11.cpp",
-    "path": "solutions/cpp/practice11.cpp"
+    "path": "solutions/cpp/practice11.cpp",
+    "improvements": []
   },
   {
     "name": "practice12",
@@ -117,7 +122,8 @@
     "lines": 32,
     "hasTest": true,
     "testPath": "tests/cpp/test_practice12.cpp",
-    "path": "solutions/cpp/practice12.cpp"
+    "path": "solutions/cpp/practice12.cpp",
+    "improvements": []
   },
   {
     "name": "practice13",
@@ -136,7 +142,8 @@
     "lines": 44,
     "hasTest": true,
     "testPath": "tests/cpp/test_practice13.cpp",
-    "path": "solutions/cpp/practice13.cpp"
+    "path": "solutions/cpp/practice13.cpp",
+    "improvements": []
   },
   {
     "name": "practice2",
@@ -156,7 +163,8 @@
     "lines": 36,
     "hasTest": true,
     "testPath": "tests/cpp/test_practice2.cpp",
-    "path": "solutions/cpp/practice2.cpp"
+    "path": "solutions/cpp/practice2.cpp",
+    "improvements": []
   },
   {
     "name": "practice3",
@@ -176,7 +184,8 @@
     "lines": 27,
     "hasTest": true,
     "testPath": "tests/cpp/test_practice3.cpp",
-    "path": "solutions/cpp/practice3.cpp"
+    "path": "solutions/cpp/practice3.cpp",
+    "improvements": []
   },
   {
     "name": "practice4",
@@ -196,7 +205,8 @@
     "lines": 29,
     "hasTest": true,
     "testPath": "tests/cpp/test_practice4.cpp",
-    "path": "solutions/cpp/practice4.cpp"
+    "path": "solutions/cpp/practice4.cpp",
+    "improvements": []
   },
   {
     "name": "practice5",
@@ -216,7 +226,8 @@
     "lines": 38,
     "hasTest": true,
     "testPath": "tests/cpp/test_practice5.cpp",
-    "path": "solutions/cpp/practice5.cpp"
+    "path": "solutions/cpp/practice5.cpp",
+    "improvements": []
   },
   {
     "name": "practice6",
@@ -236,7 +247,8 @@
     "lines": 33,
     "hasTest": true,
     "testPath": "tests/cpp/test_practice6.cpp",
-    "path": "solutions/cpp/practice6.cpp"
+    "path": "solutions/cpp/practice6.cpp",
+    "improvements": []
   },
   {
     "name": "practice9",
@@ -255,7 +267,8 @@
     "lines": 25,
     "hasTest": true,
     "testPath": "tests/cpp/test_practice9.cpp",
-    "path": "solutions/cpp/practice9.cpp"
+    "path": "solutions/cpp/practice9.cpp",
+    "improvements": []
   },
   {
     "name": "practice1",
@@ -274,7 +287,8 @@
     "lines": 60,
     "hasTest": true,
     "testPath": "tests/go/test_practice1.go",
-    "path": "solutions/go/practice1.go"
+    "path": "solutions/go/practice1.go",
+    "improvements": []
   },
   {
     "name": "practice1",
@@ -294,7 +308,8 @@
     "lines": 25,
     "hasTest": true,
     "testPath": "tests/haskell/test_practice1.hs",
-    "path": "solutions/haskell/practice1.hs"
+    "path": "solutions/haskell/practice1.hs",
+    "improvements": []
   },
   {
     "name": "practice1",
@@ -313,7 +328,8 @@
     "lines": 34,
     "hasTest": true,
     "testPath": "tests/java/test_practice1.java",
-    "path": "solutions/java/practice1.java"
+    "path": "solutions/java/practice1.java",
+    "improvements": []
   },
   {
     "name": "practice10",
@@ -333,7 +349,8 @@
     "lines": 24,
     "hasTest": true,
     "testPath": "tests/java/test_practice10.java",
-    "path": "solutions/java/practice10.java"
+    "path": "solutions/java/practice10.java",
+    "improvements": []
   },
   {
     "name": "practice2",
@@ -354,7 +371,8 @@
     "lines": 23,
     "hasTest": true,
     "testPath": "tests/java/test_practice2.java",
-    "path": "solutions/java/practice2.java"
+    "path": "solutions/java/practice2.java",
+    "improvements": []
   },
   {
     "name": "practice3",
@@ -373,7 +391,8 @@
     "lines": 28,
     "hasTest": true,
     "testPath": "tests/java/test_practice3.java",
-    "path": "solutions/java/practice3.java"
+    "path": "solutions/java/practice3.java",
+    "improvements": []
   },
   {
     "name": "practice4",
@@ -393,7 +412,8 @@
     "lines": 19,
     "hasTest": true,
     "testPath": "tests/java/test_practice4.java",
-    "path": "solutions/java/practice4.java"
+    "path": "solutions/java/practice4.java",
+    "improvements": []
   },
   {
     "name": "practice5",
@@ -413,7 +433,8 @@
     "lines": 25,
     "hasTest": true,
     "testPath": "tests/java/test_practice5.java",
-    "path": "solutions/java/practice5.java"
+    "path": "solutions/java/practice5.java",
+    "improvements": []
   },
   {
     "name": "practice6",
@@ -433,7 +454,8 @@
     "lines": 26,
     "hasTest": true,
     "testPath": "tests/java/test_practice6.java",
-    "path": "solutions/java/practice6.java"
+    "path": "solutions/java/practice6.java",
+    "improvements": []
   },
   {
     "name": "practice7",
@@ -452,7 +474,8 @@
     "lines": 33,
     "hasTest": true,
     "testPath": "tests/java/test_practice7.java",
-    "path": "solutions/java/practice7.java"
+    "path": "solutions/java/practice7.java",
+    "improvements": []
   },
   {
     "name": "practice8",
@@ -472,7 +495,8 @@
     "lines": 31,
     "hasTest": true,
     "testPath": "tests/java/test_practice8.java",
-    "path": "solutions/java/practice8.java"
+    "path": "solutions/java/practice8.java",
+    "improvements": []
   },
   {
     "name": "practice9",
@@ -492,7 +516,8 @@
     "lines": 22,
     "hasTest": true,
     "testPath": "tests/java/test_practice9.java",
-    "path": "solutions/java/practice9.java"
+    "path": "solutions/java/practice9.java",
+    "improvements": []
   },
   {
     "name": "practice1",
@@ -511,7 +536,8 @@
     "lines": 50,
     "hasTest": true,
     "testPath": "tests/javascript/test_practice1.js",
-    "path": "solutions/javascript/practice1.js"
+    "path": "solutions/javascript/practice1.js",
+    "improvements": []
   },
   {
     "name": "practice10",
@@ -531,7 +557,8 @@
     "lines": 24,
     "hasTest": true,
     "testPath": "tests/javascript/test_practice10.js",
-    "path": "solutions/javascript/practice10.js"
+    "path": "solutions/javascript/practice10.js",
+    "improvements": []
   },
   {
     "name": "practice11",
@@ -551,7 +578,8 @@
     "lines": 20,
     "hasTest": true,
     "testPath": "tests/javascript/test_practice11.js",
-    "path": "solutions/javascript/practice11.js"
+    "path": "solutions/javascript/practice11.js",
+    "improvements": []
   },
   {
     "name": "practice12",
@@ -571,7 +599,8 @@
     "lines": 28,
     "hasTest": true,
     "testPath": "tests/javascript/test_practice12.js",
-    "path": "solutions/javascript/practice12.js"
+    "path": "solutions/javascript/practice12.js",
+    "improvements": []
   },
   {
     "name": "practice13",
@@ -591,7 +620,8 @@
     "lines": 26,
     "hasTest": true,
     "testPath": "tests/javascript/test_practice13.js",
-    "path": "solutions/javascript/practice13.js"
+    "path": "solutions/javascript/practice13.js",
+    "improvements": []
   },
   {
     "name": "practice14",
@@ -611,7 +641,8 @@
     "lines": 31,
     "hasTest": true,
     "testPath": "tests/javascript/test_practice14.js",
-    "path": "solutions/javascript/practice14.js"
+    "path": "solutions/javascript/practice14.js",
+    "improvements": []
   },
   {
     "name": "practice2",
@@ -626,11 +657,12 @@
     "topics": [
       "Math"
     ],
-    "note": "Add and subtract consecutive digits from left to right. Ported from: python/practice101.py (Time: O(d), where d is the number of digits.)",
+    "note": "Add and subtract consecutive digits from left to right. Ported from: python/practice101.py (since replaced by practice30.py) (Time: O(d), where d is the number of digits.)",
     "lines": 29,
     "hasTest": true,
     "testPath": "tests/javascript/test_practice2.js",
-    "path": "solutions/javascript/practice2.js"
+    "path": "solutions/javascript/practice2.js",
+    "improvements": []
   },
   {
     "name": "practice3",
@@ -650,7 +682,8 @@
     "lines": 18,
     "hasTest": true,
     "testPath": "tests/javascript/test_practice3.js",
-    "path": "solutions/javascript/practice3.js"
+    "path": "solutions/javascript/practice3.js",
+    "improvements": []
   },
   {
     "name": "practice4",
@@ -670,27 +703,8 @@
     "lines": 21,
     "hasTest": true,
     "testPath": "tests/javascript/test_practice4.js",
-    "path": "solutions/javascript/practice4.js"
-  },
-  {
-    "name": "practice5",
-    "language": "javascript",
-    "filename": "practice5.js",
-    "problem": "Maximum Subarray",
-    "problemKey": "src:leetcode.com/problems/maximum-subarray",
-    "source": "https://leetcode.com/problems/maximum-subarray/",
-    "platform": "LeetCode",
-    "difficulty": "Medium",
-    "difficultyLabel": "Medium",
-    "topics": [
-      "Dynamic Programming",
-      "Arrays"
-    ],
-    "note": "",
-    "lines": 16,
-    "hasTest": true,
-    "testPath": "tests/javascript/test_practice5.js",
-    "path": "solutions/javascript/practice5.js"
+    "path": "solutions/javascript/practice4.js",
+    "improvements": []
   },
   {
     "name": "practice6",
@@ -710,7 +724,8 @@
     "lines": 25,
     "hasTest": true,
     "testPath": "tests/javascript/test_practice6.js",
-    "path": "solutions/javascript/practice6.js"
+    "path": "solutions/javascript/practice6.js",
+    "improvements": []
   },
   {
     "name": "practice7",
@@ -730,7 +745,8 @@
     "lines": 27,
     "hasTest": true,
     "testPath": "tests/javascript/test_practice7.js",
-    "path": "solutions/javascript/practice7.js"
+    "path": "solutions/javascript/practice7.js",
+    "improvements": []
   },
   {
     "name": "practice8",
@@ -750,7 +766,8 @@
     "lines": 33,
     "hasTest": true,
     "testPath": "tests/javascript/test_practice8.js",
-    "path": "solutions/javascript/practice8.js"
+    "path": "solutions/javascript/practice8.js",
+    "improvements": []
   },
   {
     "name": "practice9",
@@ -764,13 +781,14 @@
     "difficultyLabel": "Medium",
     "topics": [
       "Arrays",
-      "Monotonic Stack"
+      "Stack & Queue"
     ],
     "note": "Time: O(n), Space: O(n)",
     "lines": 22,
     "hasTest": true,
     "testPath": "tests/javascript/test_practice9.js",
-    "path": "solutions/javascript/practice9.js"
+    "path": "solutions/javascript/practice9.js",
+    "improvements": []
   },
   {
     "name": "practice1",
@@ -789,7 +807,8 @@
     "lines": 49,
     "hasTest": true,
     "testPath": "tests/php/test_practice1.php",
-    "path": "solutions/php/practice1.php"
+    "path": "solutions/php/practice1.php",
+    "improvements": []
   },
   {
     "name": "practice1",
@@ -809,7 +828,8 @@
     "lines": 117,
     "hasTest": true,
     "testPath": "tests/python/test_practice1.py",
-    "path": "solutions/python/practice1.py"
+    "path": "solutions/python/practice1.py",
+    "improvements": []
   },
   {
     "name": "practice10",
@@ -825,11 +845,12 @@
       "Strings",
       "Hash Table"
     ],
-    "note": "Solves the First Letter to Appear Twice problem (Time: O(n), Space: O(n))",
+    "note": "Time: O(n), Space: O(n)",
     "lines": 34,
     "hasTest": true,
     "testPath": "tests/python/test_practice10.py",
-    "path": "solutions/python/practice10.py"
+    "path": "solutions/python/practice10.py",
+    "improvements": []
   },
   {
     "name": "practice100",
@@ -848,26 +869,8 @@
     "lines": 23,
     "hasTest": true,
     "testPath": "tests/python/test_practice100.py",
-    "path": "solutions/python/practice100.py"
-  },
-  {
-    "name": "practice101",
-    "language": "python",
-    "filename": "practice101.py",
-    "problem": "Calculate Alternating Digit Sum",
-    "problemKey": "src:leetcode.com/problems/alternating-digit-sum",
-    "source": "https://leetcode.com/problems/alternating-digit-sum/",
-    "platform": "LeetCode",
-    "difficulty": "Easy",
-    "difficultyLabel": "Easy",
-    "topics": [
-      "Math"
-    ],
-    "note": "Alternates addition and subtraction across digits from left to right, starting with addition. Read the digits from left to right, adding the first, subtracting the next, and continuing to alternate. For example, 521 becomes 5 - 2 + 1 = 4. (Time: O(d), where d is the number of digits.)",
-    "lines": 19,
-    "hasTest": true,
-    "testPath": "tests/python/test_practice101.py",
-    "path": "solutions/python/practice101.py"
+    "path": "solutions/python/practice100.py",
+    "improvements": []
   },
   {
     "name": "practice102",
@@ -886,7 +889,8 @@
     "lines": 32,
     "hasTest": true,
     "testPath": "tests/python/test_practice102.py",
-    "path": "solutions/python/practice102.py"
+    "path": "solutions/python/practice102.py",
+    "improvements": []
   },
   {
     "name": "practice103",
@@ -906,27 +910,8 @@
     "lines": 27,
     "hasTest": true,
     "testPath": "tests/python/test_practice103.py",
-    "path": "solutions/python/practice103.py"
-  },
-  {
-    "name": "practice104",
-    "language": "python",
-    "filename": "practice104.py",
-    "problem": "Multiply Two Strings",
-    "problemKey": "src:leetcode.com/problems/multiply-strings",
-    "source": "https://leetcode.com/problems/multiply-strings/",
-    "platform": "LeetCode",
-    "difficulty": "Medium",
-    "difficultyLabel": "Medium",
-    "topics": [
-      "Math",
-      "Strings"
-    ],
-    "note": "Strips optional quotes from the string inputs, converts them directly to integers, and prints their product. Time Complexity: O(n * m) where n and m are the number of digits in the two input numbers (Python integer multiplication).",
-    "lines": 25,
-    "hasTest": true,
-    "testPath": "tests/python/test_practice104.py",
-    "path": "solutions/python/practice104.py"
+    "path": "solutions/python/practice103.py",
+    "improvements": []
   },
   {
     "name": "practice105",
@@ -946,27 +931,8 @@
     "lines": 18,
     "hasTest": true,
     "testPath": "tests/python/test_practice105.py",
-    "path": "solutions/python/practice105.py"
-  },
-  {
-    "name": "practice106",
-    "language": "python",
-    "filename": "practice106.py",
-    "problem": "Backspace String Compare",
-    "problemKey": "src:leetcode.com/problems/backspace-string-compare",
-    "source": "https://leetcode.com/problems/backspace-string-compare/",
-    "platform": "LeetCode",
-    "difficulty": "Easy",
-    "difficultyLabel": "Easy",
-    "topics": [
-      "Stack & Queue",
-      "Strings"
-    ],
-    "note": "Builds the final text of s with a list as a stack ('#' pops the last character), then compares the result against t as entered",
-    "lines": 21,
-    "hasTest": true,
-    "testPath": "tests/python/test_practice106.py",
-    "path": "solutions/python/practice106.py"
+    "path": "solutions/python/practice105.py",
+    "improvements": []
   },
   {
     "name": "practice107",
@@ -985,27 +951,8 @@
     "lines": 28,
     "hasTest": true,
     "testPath": "tests/python/test_practice107.py",
-    "path": "solutions/python/practice107.py"
-  },
-  {
-    "name": "practice108",
-    "language": "python",
-    "filename": "practice108.py",
-    "problem": "Largest Number At Least Twice of Others",
-    "problemKey": "src:leetcode.com/problems/largest-number-at-least-twice-of-others",
-    "source": "https://leetcode.com/problems/largest-number-at-least-twice-of-others/",
-    "platform": "LeetCode",
-    "difficulty": "Easy",
-    "difficultyLabel": "Easy",
-    "topics": [
-      "Math",
-      "Greedy"
-    ],
-    "note": "Finds the maximum, then checks that every other element is at most half of it; prints the maximum's index if all pass, otherwise -1",
-    "lines": 22,
-    "hasTest": true,
-    "testPath": "tests/python/test_practice108.py",
-    "path": "solutions/python/practice108.py"
+    "path": "solutions/python/practice107.py",
+    "improvements": []
   },
   {
     "name": "practice109",
@@ -1026,7 +973,8 @@
     "lines": 21,
     "hasTest": true,
     "testPath": "tests/python/test_practice109.py",
-    "path": "solutions/python/practice109.py"
+    "path": "solutions/python/practice109.py",
+    "improvements": []
   },
   {
     "name": "practice11",
@@ -1042,11 +990,12 @@
       "Arrays",
       "Simulation"
     ],
-    "note": "Solves the Spiral Matrix II problem",
+    "note": "",
     "lines": 73,
     "hasTest": true,
     "testPath": "tests/python/test_practice11.py",
-    "path": "solutions/python/practice11.py"
+    "path": "solutions/python/practice11.py",
+    "improvements": []
   },
   {
     "name": "practice110",
@@ -1066,7 +1015,8 @@
     "lines": 16,
     "hasTest": true,
     "testPath": "tests/python/test_practice110.py",
-    "path": "solutions/python/practice110.py"
+    "path": "solutions/python/practice110.py",
+    "improvements": []
   },
   {
     "name": "practice111",
@@ -1085,46 +1035,8 @@
     "lines": 23,
     "hasTest": true,
     "testPath": "tests/python/test_practice111.py",
-    "path": "solutions/python/practice111.py"
-  },
-  {
-    "name": "practice112",
-    "language": "python",
-    "filename": "practice112.py",
-    "problem": "Count CamelCase Words",
-    "problemKey": "src:hackerrank.com/challenges/camelcase/problem",
-    "source": "https://www.hackerrank.com/challenges/camelcase/problem",
-    "platform": "HackerRank",
-    "difficulty": "Easy",
-    "difficultyLabel": "Easy",
-    "topics": [
-      "Strings"
-    ],
-    "note": "Walks the string once, starting a new word at each uppercase letter, and prints how many words were found",
-    "lines": 29,
-    "hasTest": true,
-    "testPath": "tests/python/test_practice112.py",
-    "path": "solutions/python/practice112.py"
-  },
-  {
-    "name": "practice113",
-    "language": "python",
-    "filename": "practice113.py",
-    "problem": "Rank Elements in an Array",
-    "problemKey": "src:leetcode.com/problems/rank-transform-of-an-array",
-    "source": "https://leetcode.com/problems/rank-transform-of-an-array/",
-    "platform": "LeetCode",
-    "difficulty": "Easy",
-    "difficultyLabel": "Easy",
-    "topics": [
-      "Arrays",
-      "Sorting"
-    ],
-    "note": "Replace every number with its rank (its position among the sorted unique values).",
-    "lines": 38,
-    "hasTest": true,
-    "testPath": "tests/python/test_practice113.py",
-    "path": "solutions/python/practice113.py"
+    "path": "solutions/python/practice111.py",
+    "improvements": []
   },
   {
     "name": "practice114",
@@ -1143,7 +1055,8 @@
     "lines": 25,
     "hasTest": true,
     "testPath": "tests/python/test_practice114.py",
-    "path": "solutions/python/practice114.py"
+    "path": "solutions/python/practice114.py",
+    "improvements": []
   },
   {
     "name": "practice115",
@@ -1162,53 +1075,15 @@
     "lines": 26,
     "hasTest": true,
     "testPath": "tests/python/test_practice115.py",
-    "path": "solutions/python/practice115.py"
-  },
-  {
-    "name": "practice116",
-    "language": "python",
-    "filename": "practice116.py",
-    "problem": "First Letter to Appear Twice",
-    "problemKey": "src:leetcode.com/problems/first-letter-to-appear-twice",
-    "source": "https://leetcode.com/problems/first-letter-to-appear-twice/",
-    "platform": "LeetCode",
-    "difficulty": "Easy",
-    "difficultyLabel": "Easy",
-    "topics": [
-      "Hash Table"
-    ],
-    "note": "Scan from left to right and stop at the first character whose count reaches two.",
-    "lines": 19,
-    "hasTest": true,
-    "testPath": "tests/python/test_practice116.py",
-    "path": "solutions/python/practice116.py"
-  },
-  {
-    "name": "practice117",
-    "language": "python",
-    "filename": "practice117.py",
-    "problem": "Smallest Even Multiple",
-    "problemKey": "src:leetcode.com/problems/smallest-even-multiple",
-    "source": "https://leetcode.com/problems/smallest-even-multiple/",
-    "platform": "LeetCode",
-    "difficulty": "Easy",
-    "difficultyLabel": "Easy",
-    "topics": [
-      "Math",
-      "Number Theory"
-    ],
-    "note": "Increments an integer counter starting from 1 until finding the first number divisible by both 2 and n. Time Complexity: O(n) where n is the input integer (checks up to 2n iterations).",
-    "lines": 17,
-    "hasTest": true,
-    "testPath": "tests/python/test_practice117.py",
-    "path": "solutions/python/practice117.py"
+    "path": "solutions/python/practice115.py",
+    "improvements": []
   },
   {
     "name": "practice118",
     "language": "python",
     "filename": "practice118.py",
     "problem": "Is Prime Number",
-    "problemKey": "src:geeksforgeeks.org/problems/prime-number2314/1",
+    "problemKey": "src:geeksforgeeks.org/problems/prime-number2314",
     "source": "https://www.geeksforgeeks.org/problems/prime-number2314/1",
     "platform": "GeeksforGeeks",
     "difficulty": "Easy",
@@ -1220,7 +1095,8 @@
     "lines": 50,
     "hasTest": true,
     "testPath": "tests/python/test_practice118.py",
-    "path": "solutions/python/practice118.py"
+    "path": "solutions/python/practice118.py",
+    "improvements": []
   },
   {
     "name": "practice119",
@@ -1240,7 +1116,8 @@
     "lines": 16,
     "hasTest": true,
     "testPath": "tests/python/test_practice119.py",
-    "path": "solutions/python/practice119.py"
+    "path": "solutions/python/practice119.py",
+    "improvements": []
   },
   {
     "name": "practice12",
@@ -1255,11 +1132,12 @@
     "topics": [
       "Strings"
     ],
-    "note": "Solves the Reverse String II problem (Time: O(n), Space: O(n))",
+    "note": "Time: O(n), Space: O(n)",
     "lines": 41,
     "hasTest": true,
     "testPath": "tests/python/test_practice12.py",
-    "path": "solutions/python/practice12.py"
+    "path": "solutions/python/practice12.py",
+    "improvements": []
   },
   {
     "name": "practice120",
@@ -1279,26 +1157,8 @@
     "lines": 20,
     "hasTest": true,
     "testPath": "tests/python/test_practice120.py",
-    "path": "solutions/python/practice120.py"
-  },
-  {
-    "name": "practice121",
-    "language": "python",
-    "filename": "practice121.py",
-    "problem": "Spiral Matrix Display",
-    "problemKey": "src:leetcode.com/problems/spiral-matrix",
-    "source": "https://leetcode.com/problems/spiral-matrix/description/",
-    "platform": "LeetCode",
-    "difficulty": "Medium",
-    "difficultyLabel": "Medium",
-    "topics": [
-      "Matrix"
-    ],
-    "note": "Traverses a matrix in spiral order Returns all elements of a matrix in spiral order.",
-    "lines": 41,
-    "hasTest": true,
-    "testPath": "tests/python/test_practice121.py",
-    "path": "solutions/python/practice121.py"
+    "path": "solutions/python/practice120.py",
+    "improvements": []
   },
   {
     "name": "practice122",
@@ -1318,7 +1178,8 @@
     "lines": 46,
     "hasTest": true,
     "testPath": "tests/python/test_practice122.py",
-    "path": "solutions/python/practice122.py"
+    "path": "solutions/python/practice122.py",
+    "improvements": []
   },
   {
     "name": "practice123",
@@ -1338,7 +1199,8 @@
     "lines": 17,
     "hasTest": true,
     "testPath": "tests/python/test_practice123.py",
-    "path": "solutions/python/practice123.py"
+    "path": "solutions/python/practice123.py",
+    "improvements": []
   },
   {
     "name": "practice124",
@@ -1358,86 +1220,8 @@
     "lines": 25,
     "hasTest": true,
     "testPath": "tests/python/test_practice124.py",
-    "path": "solutions/python/practice124.py"
-  },
-  {
-    "name": "practice125",
-    "language": "python",
-    "filename": "practice125.py",
-    "problem": "Add Two Numbers",
-    "problemKey": "src:leetcode.com/problems/add-two-numbers",
-    "source": "https://leetcode.com/problems/add-two-numbers/",
-    "platform": "LeetCode",
-    "difficulty": "Medium",
-    "difficultyLabel": "Medium",
-    "topics": [
-      "Linked Lists",
-      "Math"
-    ],
-    "note": "Adds two numbers represented by linked lists in reverse digit order.",
-    "lines": 82,
-    "hasTest": true,
-    "testPath": "tests/python/test_practice125.py",
-    "path": "solutions/python/practice125.py"
-  },
-  {
-    "name": "practice126",
-    "language": "python",
-    "filename": "practice126.py",
-    "problem": "Spiral Matrix 2",
-    "problemKey": "src:leetcode.com/problems/spiral-matrix-ii",
-    "source": "https://leetcode.com/problems/spiral-matrix-ii/",
-    "platform": "LeetCode",
-    "difficulty": "Medium",
-    "difficultyLabel": "Medium",
-    "topics": [
-      "Matrix",
-      "Simulation"
-    ],
-    "note": "Fill the matrix layer by layer, shrinking the top, bottom, left, and right boundaries after each side.",
-    "lines": 44,
-    "hasTest": true,
-    "testPath": "tests/python/test_practice126.py",
-    "path": "solutions/python/practice126.py"
-  },
-  {
-    "name": "practice127",
-    "language": "python",
-    "filename": "practice127.py",
-    "problem": "Permutation Sequence",
-    "problemKey": "src:leetcode.com/problems/permutation-sequence",
-    "source": "https://leetcode.com/problems/permutation-sequence/",
-    "platform": "LeetCode",
-    "difficulty": "Hard",
-    "difficultyLabel": "Hard",
-    "topics": [
-      "Permutation",
-      "Enumeration"
-    ],
-    "note": "Generate all permutations of 1..n in order with itertools.permutations and return the k-th one.",
-    "lines": 15,
-    "hasTest": true,
-    "testPath": "tests/python/test_practice127.py",
-    "path": "solutions/python/practice127.py"
-  },
-  {
-    "name": "practice128",
-    "language": "python",
-    "filename": "practice128.py",
-    "problem": "Length of Last Word",
-    "problemKey": "src:leetcode.com/problems/length-of-last-word",
-    "source": "https://leetcode.com/problems/length-of-last-word/",
-    "platform": "LeetCode",
-    "difficulty": "Easy",
-    "difficultyLabel": "Easy",
-    "topics": [
-      "Strings"
-    ],
-    "note": "Split the string on whitespace and return the length of the last word (O(n) time).",
-    "lines": 11,
-    "hasTest": true,
-    "testPath": "tests/python/test_practice128.py",
-    "path": "solutions/python/practice128.py"
+    "path": "solutions/python/practice124.py",
+    "improvements": []
   },
   {
     "name": "practice129",
@@ -1457,7 +1241,8 @@
     "lines": 28,
     "hasTest": true,
     "testPath": "tests/python/test_practice129.py",
-    "path": "solutions/python/practice129.py"
+    "path": "solutions/python/practice129.py",
+    "improvements": []
   },
   {
     "name": "practice13",
@@ -1476,7 +1261,8 @@
     "lines": 38,
     "hasTest": true,
     "testPath": "tests/python/test_practice13.py",
-    "path": "solutions/python/practice13.py"
+    "path": "solutions/python/practice13.py",
+    "improvements": []
   },
   {
     "name": "practice130",
@@ -1495,27 +1281,8 @@
     "lines": 42,
     "hasTest": true,
     "testPath": "tests/python/test_practice130.py",
-    "path": "solutions/python/practice130.py"
-  },
-  {
-    "name": "practice131",
-    "language": "python",
-    "filename": "practice131.py",
-    "problem": "Spiral Matrix",
-    "problemKey": "src:leetcode.com/problems/spiral-matrix",
-    "source": "https://leetcode.com/problems/spiral-matrix/",
-    "platform": "LeetCode",
-    "difficulty": "Medium",
-    "difficultyLabel": "Medium",
-    "topics": [
-      "Matrix",
-      "Simulation"
-    ],
-    "note": "Traverse each side between the top, down, left, and right boundaries, shrinking a boundary after each side.",
-    "lines": 39,
-    "hasTest": true,
-    "testPath": "tests/python/test_practice131.py",
-    "path": "solutions/python/practice131.py"
+    "path": "solutions/python/practice130.py",
+    "improvements": []
   },
   {
     "name": "practice132",
@@ -1535,7 +1302,8 @@
     "lines": 24,
     "hasTest": true,
     "testPath": "tests/python/test_practice132.py",
-    "path": "solutions/python/practice132.py"
+    "path": "solutions/python/practice132.py",
+    "improvements": []
   },
   {
     "name": "practice133",
@@ -1555,7 +1323,8 @@
     "lines": 24,
     "hasTest": true,
     "testPath": "tests/python/test_practice133.py",
-    "path": "solutions/python/practice133.py"
+    "path": "solutions/python/practice133.py",
+    "improvements": []
   },
   {
     "name": "practice134",
@@ -1568,13 +1337,15 @@
     "difficulty": "Medium",
     "difficultyLabel": "Medium",
     "topics": [
-      "Array / Sorting"
+      "Arrays",
+      "Sorting"
     ],
     "note": "Ranks distinct values by abs(value) - abs(target), sorts by that rank, and sums the first three.",
     "lines": 19,
     "hasTest": true,
     "testPath": "tests/python/test_practice134.py",
-    "path": "solutions/python/practice134.py"
+    "path": "solutions/python/practice134.py",
+    "improvements": []
   },
   {
     "name": "practice135",
@@ -1587,13 +1358,15 @@
     "difficulty": "Easy",
     "difficultyLabel": "Easy",
     "topics": [
-      "Array / Hash Set"
+      "Arrays",
+      "Hash Table"
     ],
     "note": "Converts the array to a set to drop duplicates, then returns how many distinct values remain.",
     "lines": 12,
     "hasTest": true,
     "testPath": "tests/python/test_practice135.py",
-    "path": "solutions/python/practice135.py"
+    "path": "solutions/python/practice135.py",
+    "improvements": []
   },
   {
     "name": "practice136",
@@ -1612,26 +1385,8 @@
     "lines": 20,
     "hasTest": true,
     "testPath": "tests/python/test_practice136.py",
-    "path": "solutions/python/practice136.py"
-  },
-  {
-    "name": "practice137",
-    "language": "python",
-    "filename": "practice137.py",
-    "problem": "Valid Parentheses",
-    "problemKey": "src:leetcode.com/problems/valid-parentheses",
-    "source": "https://leetcode.com/problems/valid-parentheses/",
-    "platform": "LeetCode",
-    "difficulty": "Easy",
-    "difficultyLabel": "Easy",
-    "topics": [
-      "Stack / String"
-    ],
-    "note": "Maps each closing bracket to its opening partner and uses a list to hold unmatched opening brackets.",
-    "lines": 26,
-    "hasTest": true,
-    "testPath": "tests/python/test_practice137.py",
-    "path": "solutions/python/practice137.py"
+    "path": "solutions/python/practice136.py",
+    "improvements": []
   },
   {
     "name": "practice138",
@@ -1650,7 +1405,8 @@
     "lines": 12,
     "hasTest": true,
     "testPath": "tests/python/test_practice138.py",
-    "path": "solutions/python/practice138.py"
+    "path": "solutions/python/practice138.py",
+    "improvements": []
   },
   {
     "name": "practice139",
@@ -1669,7 +1425,8 @@
     "lines": 20,
     "hasTest": true,
     "testPath": "tests/python/test_practice139.py",
-    "path": "solutions/python/practice139.py"
+    "path": "solutions/python/practice139.py",
+    "improvements": []
   },
   {
     "name": "practice14",
@@ -1684,11 +1441,12 @@
     "topics": [
       "Linked Lists"
     ],
-    "note": "Solves the Rotate List problem (Time: O(n), Space: O(1))",
+    "note": "Time: O(n), Space: O(1)",
     "lines": 89,
     "hasTest": true,
     "testPath": "tests/python/test_practice14.py",
-    "path": "solutions/python/practice14.py"
+    "path": "solutions/python/practice14.py",
+    "improvements": []
   },
   {
     "name": "practice140",
@@ -1709,7 +1467,8 @@
     "lines": 23,
     "hasTest": true,
     "testPath": "tests/python/test_practice140.py",
-    "path": "solutions/python/practice140.py"
+    "path": "solutions/python/practice140.py",
+    "improvements": []
   },
   {
     "name": "practice141",
@@ -1728,14 +1487,15 @@
     "lines": 6,
     "hasTest": true,
     "testPath": "tests/python/test_practice141.py",
-    "path": "solutions/python/practice141.py"
+    "path": "solutions/python/practice141.py",
+    "improvements": []
   },
   {
     "name": "practice142",
     "language": "python",
     "filename": "practice142.py",
     "problem": "Majority Element",
-    "problemKey": "src:geeksforgeeks.org/problems/majority-element-1587115620/1",
+    "problemKey": "src:geeksforgeeks.org/problems/majority-element-1587115620",
     "source": "https://www.geeksforgeeks.org/problems/majority-element-1587115620/1",
     "platform": "GeeksforGeeks",
     "difficulty": "Medium",
@@ -1747,7 +1507,8 @@
     "lines": 18,
     "hasTest": true,
     "testPath": "tests/python/test_practice142.py",
-    "path": "solutions/python/practice142.py"
+    "path": "solutions/python/practice142.py",
+    "improvements": []
   },
   {
     "name": "practice143",
@@ -1766,7 +1527,8 @@
     "lines": 19,
     "hasTest": true,
     "testPath": "tests/python/test_practice143.py",
-    "path": "solutions/python/practice143.py"
+    "path": "solutions/python/practice143.py",
+    "improvements": []
   },
   {
     "name": "practice144",
@@ -1785,7 +1547,8 @@
     "lines": 12,
     "hasTest": true,
     "testPath": "tests/python/test_practice144.py",
-    "path": "solutions/python/practice144.py"
+    "path": "solutions/python/practice144.py",
+    "improvements": []
   },
   {
     "name": "practice145",
@@ -1804,7 +1567,8 @@
     "lines": 31,
     "hasTest": true,
     "testPath": "tests/python/test_practice145.py",
-    "path": "solutions/python/practice145.py"
+    "path": "solutions/python/practice145.py",
+    "improvements": []
   },
   {
     "name": "practice146",
@@ -1823,7 +1587,8 @@
     "lines": 9,
     "hasTest": true,
     "testPath": "tests/python/test_practice146.py",
-    "path": "solutions/python/practice146.py"
+    "path": "solutions/python/practice146.py",
+    "improvements": []
   },
   {
     "name": "practice147",
@@ -1843,7 +1608,8 @@
     "lines": 11,
     "hasTest": true,
     "testPath": "tests/python/test_practice147.py",
-    "path": "solutions/python/practice147.py"
+    "path": "solutions/python/practice147.py",
+    "improvements": []
   },
   {
     "name": "practice148",
@@ -1863,7 +1629,8 @@
     "lines": 9,
     "hasTest": true,
     "testPath": "tests/python/test_practice148.py",
-    "path": "solutions/python/practice148.py"
+    "path": "solutions/python/practice148.py",
+    "improvements": []
   },
   {
     "name": "practice149",
@@ -1883,7 +1650,8 @@
     "lines": 14,
     "hasTest": true,
     "testPath": "tests/python/test_practice149.py",
-    "path": "solutions/python/practice149.py"
+    "path": "solutions/python/practice149.py",
+    "improvements": []
   },
   {
     "name": "practice15",
@@ -1902,7 +1670,8 @@
     "lines": 31,
     "hasTest": true,
     "testPath": "tests/python/test_practice15.py",
-    "path": "solutions/python/practice15.py"
+    "path": "solutions/python/practice15.py",
+    "improvements": []
   },
   {
     "name": "practice150",
@@ -1921,7 +1690,8 @@
     "lines": 21,
     "hasTest": true,
     "testPath": "tests/python/test_practice150.py",
-    "path": "solutions/python/practice150.py"
+    "path": "solutions/python/practice150.py",
+    "improvements": []
   },
   {
     "name": "practice151",
@@ -1940,7 +1710,8 @@
     "lines": 17,
     "hasTest": true,
     "testPath": "tests/python/test_practice151.py",
-    "path": "solutions/python/practice151.py"
+    "path": "solutions/python/practice151.py",
+    "improvements": []
   },
   {
     "name": "practice152",
@@ -1959,7 +1730,8 @@
     "lines": 28,
     "hasTest": true,
     "testPath": "tests/python/test_practice152.py",
-    "path": "solutions/python/practice152.py"
+    "path": "solutions/python/practice152.py",
+    "improvements": []
   },
   {
     "name": "practice153",
@@ -1978,7 +1750,8 @@
     "lines": 17,
     "hasTest": true,
     "testPath": "tests/python/test_practice153.py",
-    "path": "solutions/python/practice153.py"
+    "path": "solutions/python/practice153.py",
+    "improvements": []
   },
   {
     "name": "practice154",
@@ -1998,26 +1771,8 @@
     "lines": 16,
     "hasTest": true,
     "testPath": "tests/python/test_practice154.py",
-    "path": "solutions/python/practice154.py"
-  },
-  {
-    "name": "practice155",
-    "language": "python",
-    "filename": "practice155.py",
-    "problem": "Unique Morse Code Words",
-    "problemKey": "src:leetcode.com/problems/unique-morse-code-words",
-    "source": "https://leetcode.com/problems/unique-morse-code-words/",
-    "platform": "LeetCode",
-    "difficulty": "Easy",
-    "difficultyLabel": "Easy",
-    "topics": [
-      "Strings"
-    ],
-    "note": "Converts words into Morse code and counts the number of unique transformations.",
-    "lines": 20,
-    "hasTest": true,
-    "testPath": "tests/python/test_practice155.py",
-    "path": "solutions/python/practice155.py"
+    "path": "solutions/python/practice154.py",
+    "improvements": []
   },
   {
     "name": "practice156",
@@ -2036,7 +1791,8 @@
     "lines": 27,
     "hasTest": true,
     "testPath": "tests/python/test_practice156.py",
-    "path": "solutions/python/practice156.py"
+    "path": "solutions/python/practice156.py",
+    "improvements": []
   },
   {
     "name": "practice157",
@@ -2056,7 +1812,8 @@
     "lines": 30,
     "hasTest": true,
     "testPath": "tests/python/test_practice157.py",
-    "path": "solutions/python/practice157.py"
+    "path": "solutions/python/practice157.py",
+    "improvements": []
   },
   {
     "name": "practice158",
@@ -2075,7 +1832,8 @@
     "lines": 13,
     "hasTest": true,
     "testPath": "tests/python/test_practice158.py",
-    "path": "solutions/python/practice158.py"
+    "path": "solutions/python/practice158.py",
+    "improvements": []
   },
   {
     "name": "practice159",
@@ -2094,27 +1852,8 @@
     "lines": 14,
     "hasTest": true,
     "testPath": "tests/python/test_practice159.py",
-    "path": "solutions/python/practice159.py"
-  },
-  {
-    "name": "practice16",
-    "language": "python",
-    "filename": "practice16.py",
-    "problem": "Rank Transform of an Array",
-    "problemKey": "src:leetcode.com/problems/rank-transform-of-an-array",
-    "source": "https://leetcode.com/problems/rank-transform-of-an-array/",
-    "platform": "LeetCode",
-    "difficulty": "Easy",
-    "difficultyLabel": "Easy",
-    "topics": [
-      "Sorting",
-      "Arrays"
-    ],
-    "note": "Used sorted index mapping to rank elements starting from 1",
-    "lines": 42,
-    "hasTest": true,
-    "testPath": "tests/python/test_practice16.py",
-    "path": "solutions/python/practice16.py"
+    "path": "solutions/python/practice159.py",
+    "improvements": []
   },
   {
     "name": "practice160",
@@ -2133,7 +1872,8 @@
     "lines": 34,
     "hasTest": true,
     "testPath": "tests/python/test_practice160.py",
-    "path": "solutions/python/practice160.py"
+    "path": "solutions/python/practice160.py",
+    "improvements": []
   },
   {
     "name": "practice161",
@@ -2152,7 +1892,8 @@
     "lines": 17,
     "hasTest": true,
     "testPath": "tests/python/test_practice161.py",
-    "path": "solutions/python/practice161.py"
+    "path": "solutions/python/practice161.py",
+    "improvements": []
   },
   {
     "name": "practice162",
@@ -2171,14 +1912,15 @@
     "lines": 8,
     "hasTest": true,
     "testPath": "tests/python/test_practice162.py",
-    "path": "solutions/python/practice162.py"
+    "path": "solutions/python/practice162.py",
+    "improvements": []
   },
   {
     "name": "practice163",
     "language": "python",
     "filename": "practice163.py",
     "problem": "Matrix Script",
-    "problemKey": "src:hackerrank.com/challenges/matrix-script/problem",
+    "problemKey": "src:hackerrank.com/challenges/matrix-script",
     "source": "https://www.hackerrank.com/challenges/matrix-script/problem",
     "platform": "HackerRank",
     "difficulty": "Hard",
@@ -2190,7 +1932,8 @@
     "lines": 43,
     "hasTest": true,
     "testPath": "tests/python/test_practice163.py",
-    "path": "solutions/python/practice163.py"
+    "path": "solutions/python/practice163.py",
+    "improvements": []
   },
   {
     "name": "practice164",
@@ -2209,7 +1952,8 @@
     "lines": 26,
     "hasTest": true,
     "testPath": "tests/python/test_practice164.py",
-    "path": "solutions/python/practice164.py"
+    "path": "solutions/python/practice164.py",
+    "improvements": []
   },
   {
     "name": "practice165",
@@ -2230,7 +1974,8 @@
     "lines": 39,
     "hasTest": true,
     "testPath": "tests/python/test_practice165.py",
-    "path": "solutions/python/practice165.py"
+    "path": "solutions/python/practice165.py",
+    "improvements": []
   },
   {
     "name": "practice166",
@@ -2249,7 +1994,8 @@
     "lines": 9,
     "hasTest": true,
     "testPath": "tests/python/test_practice166.py",
-    "path": "solutions/python/practice166.py"
+    "path": "solutions/python/practice166.py",
+    "improvements": []
   },
   {
     "name": "practice167",
@@ -2270,7 +2016,8 @@
     "lines": 20,
     "hasTest": true,
     "testPath": "tests/python/test_practice167.py",
-    "path": "solutions/python/practice167.py"
+    "path": "solutions/python/practice167.py",
+    "improvements": []
   },
   {
     "name": "practice168",
@@ -2289,7 +2036,8 @@
     "lines": 17,
     "hasTest": true,
     "testPath": "tests/python/test_practice168.py",
-    "path": "solutions/python/practice168.py"
+    "path": "solutions/python/practice168.py",
+    "improvements": []
   },
   {
     "name": "practice169",
@@ -2308,34 +2056,15 @@
     "lines": 26,
     "hasTest": true,
     "testPath": "tests/python/test_practice169.py",
-    "path": "solutions/python/practice169.py"
-  },
-  {
-    "name": "practice17",
-    "language": "python",
-    "filename": "practice17.py",
-    "problem": "Palindrome Number",
-    "problemKey": "src:leetcode.com/problems/palindrome-number",
-    "source": "https://leetcode.com/problems/palindrome-number/",
-    "platform": "LeetCode",
-    "difficulty": "Easy",
-    "difficultyLabel": "Easy",
-    "topics": [
-      "Two Pointers",
-      "Math"
-    ],
-    "note": "Solves the Palindrome Number problem Description: Given an integer x, return true if x is a palindrome, and false otherwise. An integer is a palindrome when it reads the same backward as forward.",
-    "lines": 35,
-    "hasTest": true,
-    "testPath": "tests/python/test_practice17.py",
-    "path": "solutions/python/practice17.py"
+    "path": "solutions/python/practice169.py",
+    "improvements": []
   },
   {
     "name": "practice170",
     "language": "python",
     "filename": "practice170.py",
     "problem": "collections.Counter()",
-    "problemKey": "src:hackerrank.com/challenges/collections-counter/problem",
+    "problemKey": "src:hackerrank.com/challenges/collections-counter",
     "source": "https://www.hackerrank.com/challenges/collections-counter/problem",
     "platform": "HackerRank",
     "difficulty": "Easy",
@@ -2347,14 +2076,15 @@
     "lines": 18,
     "hasTest": true,
     "testPath": "tests/python/test_practice170.py",
-    "path": "solutions/python/practice170.py"
+    "path": "solutions/python/practice170.py",
+    "improvements": []
   },
   {
     "name": "practice171",
     "language": "python",
     "filename": "practice171.py",
     "problem": "Company Logo",
-    "problemKey": "src:hackerrank.com/challenges/most-commons/problem",
+    "problemKey": "src:hackerrank.com/challenges/most-commons",
     "source": "https://www.hackerrank.com/challenges/most-commons/problem",
     "platform": "HackerRank",
     "difficulty": "Medium",
@@ -2366,14 +2096,15 @@
     "lines": 14,
     "hasTest": true,
     "testPath": "tests/python/test_practice171.py",
-    "path": "solutions/python/practice171.py"
+    "path": "solutions/python/practice171.py",
+    "improvements": []
   },
   {
     "name": "practice172",
     "language": "python",
     "filename": "practice172.py",
     "problem": "Maximize It!",
-    "problemKey": "src:hackerrank.com/challenges/maximize-it/problem",
+    "problemKey": "src:hackerrank.com/challenges/maximize-it",
     "source": "https://www.hackerrank.com/challenges/maximize-it/problem",
     "platform": "HackerRank",
     "difficulty": "Hard",
@@ -2385,14 +2116,15 @@
     "lines": 29,
     "hasTest": true,
     "testPath": "tests/python/test_practice172.py",
-    "path": "solutions/python/practice172.py"
+    "path": "solutions/python/practice172.py",
+    "improvements": []
   },
   {
     "name": "practice173",
     "language": "python",
     "filename": "practice173.py",
     "problem": "Merge the Tools!",
-    "problemKey": "src:hackerrank.com/challenges/merge-the-tools/problem",
+    "problemKey": "src:hackerrank.com/challenges/merge-the-tools",
     "source": "https://www.hackerrank.com/challenges/merge-the-tools/problem",
     "platform": "HackerRank",
     "difficulty": "Medium",
@@ -2404,14 +2136,15 @@
     "lines": 29,
     "hasTest": true,
     "testPath": "tests/python/test_practice173.py",
-    "path": "solutions/python/practice173.py"
+    "path": "solutions/python/practice173.py",
+    "improvements": []
   },
   {
     "name": "practice174",
     "language": "python",
     "filename": "practice174.py",
     "problem": "Decorators 2 - Name Directory",
-    "problemKey": "src:hackerrank.com/challenges/decorators-2-name-directory/problem",
+    "problemKey": "src:hackerrank.com/challenges/decorators-2-name-directory",
     "source": "https://www.hackerrank.com/challenges/decorators-2-name-directory/problem",
     "platform": "HackerRank",
     "difficulty": "Easy",
@@ -2423,14 +2156,15 @@
     "lines": 17,
     "hasTest": true,
     "testPath": "tests/python/test_practice174.py",
-    "path": "solutions/python/practice174.py"
+    "path": "solutions/python/practice174.py",
+    "improvements": []
   },
   {
     "name": "practice175",
     "language": "python",
     "filename": "practice175.py",
     "problem": "Regex Substitution",
-    "problemKey": "src:hackerrank.com/challenges/re-sub-regex-substitution/problem",
+    "problemKey": "src:hackerrank.com/challenges/re-sub-regex-substitution",
     "source": "https://www.hackerrank.com/challenges/re-sub-regex-substitution/problem",
     "platform": "HackerRank",
     "difficulty": "Medium",
@@ -2442,14 +2176,15 @@
     "lines": 12,
     "hasTest": true,
     "testPath": "tests/python/test_practice175.py",
-    "path": "solutions/python/practice175.py"
+    "path": "solutions/python/practice175.py",
+    "improvements": []
   },
   {
     "name": "practice176",
     "language": "python",
     "filename": "practice176.py",
     "problem": "Validating Credit Card Numbers",
-    "problemKey": "src:hackerrank.com/challenges/validating-credit-card-number/problem",
+    "problemKey": "src:hackerrank.com/challenges/validating-credit-card-number",
     "source": "https://www.hackerrank.com/challenges/validating-credit-card-number/problem",
     "platform": "HackerRank",
     "difficulty": "Medium",
@@ -2462,7 +2197,8 @@
     "lines": 23,
     "hasTest": true,
     "testPath": "tests/python/test_practice176.py",
-    "path": "solutions/python/practice176.py"
+    "path": "solutions/python/practice176.py",
+    "improvements": []
   },
   {
     "name": "practice177",
@@ -2481,7 +2217,8 @@
     "lines": 21,
     "hasTest": true,
     "testPath": "tests/python/test_practice177.py",
-    "path": "solutions/python/practice177.py"
+    "path": "solutions/python/practice177.py",
+    "improvements": []
   },
   {
     "name": "practice178",
@@ -2500,7 +2237,8 @@
     "lines": 11,
     "hasTest": true,
     "testPath": "tests/python/test_practice178.py",
-    "path": "solutions/python/practice178.py"
+    "path": "solutions/python/practice178.py",
+    "improvements": []
   },
   {
     "name": "practice179",
@@ -2519,7 +2257,8 @@
     "lines": 8,
     "hasTest": true,
     "testPath": "tests/python/test_practice179.py",
-    "path": "solutions/python/practice179.py"
+    "path": "solutions/python/practice179.py",
+    "improvements": []
   },
   {
     "name": "practice18",
@@ -2538,7 +2277,8 @@
     "lines": 69,
     "hasTest": true,
     "testPath": "tests/python/test_practice18.py",
-    "path": "solutions/python/practice18.py"
+    "path": "solutions/python/practice18.py",
+    "improvements": []
   },
   {
     "name": "practice180",
@@ -2557,7 +2297,8 @@
     "lines": 31,
     "hasTest": true,
     "testPath": "tests/python/test_practice180.py",
-    "path": "solutions/python/practice180.py"
+    "path": "solutions/python/practice180.py",
+    "improvements": []
   },
   {
     "name": "practice181",
@@ -2570,13 +2311,15 @@
     "difficulty": "Easy",
     "difficultyLabel": "Easy",
     "topics": [
-      "Array / Stack"
+      "Arrays",
+      "Stack & Queue"
     ],
     "note": "For each value in nums1, finds it in nums2 and scans right for the first larger value, else -1.",
     "lines": 28,
     "hasTest": true,
     "testPath": "tests/python/test_practice181.py",
-    "path": "solutions/python/practice181.py"
+    "path": "solutions/python/practice181.py",
+    "improvements": []
   },
   {
     "name": "practice182",
@@ -2595,7 +2338,8 @@
     "lines": 17,
     "hasTest": true,
     "testPath": "tests/python/test_practice182.py",
-    "path": "solutions/python/practice182.py"
+    "path": "solutions/python/practice182.py",
+    "improvements": []
   },
   {
     "name": "practice183",
@@ -2615,7 +2359,8 @@
     "lines": 27,
     "hasTest": true,
     "testPath": "tests/python/test_practice183.py",
-    "path": "solutions/python/practice183.py"
+    "path": "solutions/python/practice183.py",
+    "improvements": []
   },
   {
     "name": "practice184",
@@ -2635,7 +2380,8 @@
     "lines": 19,
     "hasTest": true,
     "testPath": "tests/python/test_practice184.py",
-    "path": "solutions/python/practice184.py"
+    "path": "solutions/python/practice184.py",
+    "improvements": []
   },
   {
     "name": "practice185",
@@ -2654,7 +2400,8 @@
     "lines": 11,
     "hasTest": true,
     "testPath": "tests/python/test_practice185.py",
-    "path": "solutions/python/practice185.py"
+    "path": "solutions/python/practice185.py",
+    "improvements": []
   },
   {
     "name": "practice186",
@@ -2674,7 +2421,8 @@
     "lines": 20,
     "hasTest": true,
     "testPath": "tests/python/test_practice186.py",
-    "path": "solutions/python/practice186.py"
+    "path": "solutions/python/practice186.py",
+    "improvements": []
   },
   {
     "name": "practice187",
@@ -2695,7 +2443,8 @@
     "lines": 14,
     "hasTest": true,
     "testPath": "tests/python/test_practice187.py",
-    "path": "solutions/python/practice187.py"
+    "path": "solutions/python/practice187.py",
+    "improvements": []
   },
   {
     "name": "practice188",
@@ -2714,7 +2463,8 @@
     "lines": 20,
     "hasTest": true,
     "testPath": "tests/python/test_practice188.py",
-    "path": "solutions/python/practice188.py"
+    "path": "solutions/python/practice188.py",
+    "improvements": []
   },
   {
     "name": "practice189",
@@ -2733,7 +2483,8 @@
     "lines": 16,
     "hasTest": true,
     "testPath": "tests/python/test_practice189.py",
-    "path": "solutions/python/practice189.py"
+    "path": "solutions/python/practice189.py",
+    "improvements": []
   },
   {
     "name": "practice19",
@@ -2753,7 +2504,8 @@
     "lines": 56,
     "hasTest": true,
     "testPath": "tests/python/test_practice19.py",
-    "path": "solutions/python/practice19.py"
+    "path": "solutions/python/practice19.py",
+    "improvements": []
   },
   {
     "name": "practice190",
@@ -2772,7 +2524,8 @@
     "lines": 14,
     "hasTest": true,
     "testPath": "tests/python/test_practice190.py",
-    "path": "solutions/python/practice190.py"
+    "path": "solutions/python/practice190.py",
+    "improvements": []
   },
   {
     "name": "practice191",
@@ -2791,7 +2544,8 @@
     "lines": 38,
     "hasTest": true,
     "testPath": "tests/python/test_practice191.py",
-    "path": "solutions/python/practice191.py"
+    "path": "solutions/python/practice191.py",
+    "improvements": []
   },
   {
     "name": "practice192",
@@ -2810,7 +2564,8 @@
     "lines": 12,
     "hasTest": true,
     "testPath": "tests/python/test_practice192.py",
-    "path": "solutions/python/practice192.py"
+    "path": "solutions/python/practice192.py",
+    "improvements": []
   },
   {
     "name": "practice193",
@@ -2829,7 +2584,8 @@
     "lines": 39,
     "hasTest": true,
     "testPath": "tests/python/test_practice193.py",
-    "path": "solutions/python/practice193.py"
+    "path": "solutions/python/practice193.py",
+    "improvements": []
   },
   {
     "name": "practice194",
@@ -2849,7 +2605,8 @@
     "lines": 9,
     "hasTest": true,
     "testPath": "tests/python/test_practice194.py",
-    "path": "solutions/python/practice194.py"
+    "path": "solutions/python/practice194.py",
+    "improvements": []
   },
   {
     "name": "practice195",
@@ -2868,7 +2625,8 @@
     "lines": 21,
     "hasTest": true,
     "testPath": "tests/python/test_practice195.py",
-    "path": "solutions/python/practice195.py"
+    "path": "solutions/python/practice195.py",
+    "improvements": []
   },
   {
     "name": "practice196",
@@ -2887,7 +2645,8 @@
     "lines": 20,
     "hasTest": true,
     "testPath": "tests/python/test_practice196.py",
-    "path": "solutions/python/practice196.py"
+    "path": "solutions/python/practice196.py",
+    "improvements": []
   },
   {
     "name": "practice197",
@@ -2906,7 +2665,8 @@
     "lines": 33,
     "hasTest": true,
     "testPath": "tests/python/test_practice197.py",
-    "path": "solutions/python/practice197.py"
+    "path": "solutions/python/practice197.py",
+    "improvements": []
   },
   {
     "name": "practice198",
@@ -2927,7 +2687,8 @@
     "lines": 17,
     "hasTest": true,
     "testPath": "tests/python/test_practice198.py",
-    "path": "solutions/python/practice198.py"
+    "path": "solutions/python/practice198.py",
+    "improvements": []
   },
   {
     "name": "practice199",
@@ -2946,7 +2707,8 @@
     "lines": 15,
     "hasTest": true,
     "testPath": "tests/python/test_practice199.py",
-    "path": "solutions/python/practice199.py"
+    "path": "solutions/python/practice199.py",
+    "improvements": []
   },
   {
     "name": "practice2",
@@ -2966,7 +2728,8 @@
     "lines": 45,
     "hasTest": true,
     "testPath": "tests/python/test_practice2.py",
-    "path": "solutions/python/practice2.py"
+    "path": "solutions/python/practice2.py",
+    "improvements": []
   },
   {
     "name": "practice20",
@@ -2985,7 +2748,8 @@
     "lines": 97,
     "hasTest": true,
     "testPath": "tests/python/test_practice20.py",
-    "path": "solutions/python/practice20.py"
+    "path": "solutions/python/practice20.py",
+    "improvements": []
   },
   {
     "name": "practice200",
@@ -3005,7 +2769,8 @@
     "lines": 30,
     "hasTest": true,
     "testPath": "tests/python/test_practice200.py",
-    "path": "solutions/python/practice200.py"
+    "path": "solutions/python/practice200.py",
+    "improvements": []
   },
   {
     "name": "practice201",
@@ -3024,33 +2789,15 @@
     "lines": 20,
     "hasTest": true,
     "testPath": "tests/python/test_practice201.py",
-    "path": "solutions/python/practice201.py"
-  },
-  {
-    "name": "practice202",
-    "language": "python",
-    "filename": "practice202.py",
-    "problem": "Counting Valleys",
-    "problemKey": "src:hackerrank.com/challenges/counting-valleys/problem",
-    "source": "https://www.hackerrank.com/challenges/counting-valleys/problem",
-    "platform": "HackerRank",
-    "difficulty": "Easy",
-    "difficultyLabel": "Easy",
-    "topics": [
-      "Implementation"
-    ],
-    "note": "Counts returns to sea level from below on an up step.",
-    "lines": 21,
-    "hasTest": true,
-    "testPath": "tests/python/test_practice202.py",
-    "path": "solutions/python/practice202.py"
+    "path": "solutions/python/practice201.py",
+    "improvements": []
   },
   {
     "name": "practice203",
     "language": "python",
     "filename": "practice203.py",
     "problem": "Time Delta",
-    "problemKey": "src:hackerrank.com/challenges/python-time-delta/problem",
+    "problemKey": "src:hackerrank.com/challenges/python-time-delta",
     "source": "https://www.hackerrank.com/challenges/python-time-delta/problem",
     "platform": "HackerRank",
     "difficulty": "Medium",
@@ -3062,14 +2809,15 @@
     "lines": 35,
     "hasTest": true,
     "testPath": "tests/python/test_practice203.py",
-    "path": "solutions/python/practice203.py"
+    "path": "solutions/python/practice203.py",
+    "improvements": []
   },
   {
     "name": "practice204",
     "language": "python",
     "filename": "practice204.py",
     "problem": "Word Order",
-    "problemKey": "src:hackerrank.com/challenges/word-order/problem",
+    "problemKey": "src:hackerrank.com/challenges/word-order",
     "source": "https://www.hackerrank.com/challenges/word-order/problem",
     "platform": "HackerRank",
     "difficulty": "Medium",
@@ -3082,14 +2830,15 @@
     "lines": 13,
     "hasTest": true,
     "testPath": "tests/python/test_practice204.py",
-    "path": "solutions/python/practice204.py"
+    "path": "solutions/python/practice204.py",
+    "improvements": []
   },
   {
     "name": "practice205",
     "language": "python",
     "filename": "practice205.py",
     "problem": "Words Score",
-    "problemKey": "src:hackerrank.com/challenges/words-score/problem",
+    "problemKey": "src:hackerrank.com/challenges/words-score",
     "source": "https://www.hackerrank.com/challenges/words-score/problem",
     "platform": "HackerRank",
     "difficulty": "Medium",
@@ -3101,14 +2850,15 @@
     "lines": 24,
     "hasTest": true,
     "testPath": "tests/python/test_practice205.py",
-    "path": "solutions/python/practice205.py"
+    "path": "solutions/python/practice205.py",
+    "improvements": []
   },
   {
     "name": "practice206",
     "language": "python",
     "filename": "practice206.py",
     "problem": "Compress the String!",
-    "problemKey": "src:hackerrank.com/challenges/compress-the-string/problem",
+    "problemKey": "src:hackerrank.com/challenges/compress-the-string",
     "source": "https://www.hackerrank.com/challenges/compress-the-string/problem",
     "platform": "HackerRank",
     "difficulty": "Medium",
@@ -3120,7 +2870,8 @@
     "lines": 16,
     "hasTest": true,
     "testPath": "tests/python/test_practice206.py",
-    "path": "solutions/python/practice206.py"
+    "path": "solutions/python/practice206.py",
+    "improvements": []
   },
   {
     "name": "practice207",
@@ -3139,7 +2890,8 @@
     "lines": 17,
     "hasTest": true,
     "testPath": "tests/python/test_practice207.py",
-    "path": "solutions/python/practice207.py"
+    "path": "solutions/python/practice207.py",
+    "improvements": []
   },
   {
     "name": "practice208",
@@ -3158,7 +2910,8 @@
     "lines": 17,
     "hasTest": true,
     "testPath": "tests/python/test_practice208.py",
-    "path": "solutions/python/practice208.py"
+    "path": "solutions/python/practice208.py",
+    "improvements": []
   },
   {
     "name": "practice209",
@@ -3177,7 +2930,8 @@
     "lines": 20,
     "hasTest": true,
     "testPath": "tests/python/test_practice209.py",
-    "path": "solutions/python/practice209.py"
+    "path": "solutions/python/practice209.py",
+    "improvements": []
   },
   {
     "name": "practice21",
@@ -3196,7 +2950,8 @@
     "lines": 23,
     "hasTest": true,
     "testPath": "tests/python/test_practice21.py",
-    "path": "solutions/python/practice21.py"
+    "path": "solutions/python/practice21.py",
+    "improvements": []
   },
   {
     "name": "practice210",
@@ -3215,7 +2970,8 @@
     "lines": 15,
     "hasTest": true,
     "testPath": "tests/python/test_practice210.py",
-    "path": "solutions/python/practice210.py"
+    "path": "solutions/python/practice210.py",
+    "improvements": []
   },
   {
     "name": "practice211",
@@ -3234,7 +2990,8 @@
     "lines": 30,
     "hasTest": true,
     "testPath": "tests/python/test_practice211.py",
-    "path": "solutions/python/practice211.py"
+    "path": "solutions/python/practice211.py",
+    "improvements": []
   },
   {
     "name": "practice212",
@@ -3255,7 +3012,8 @@
     "lines": 15,
     "hasTest": true,
     "testPath": "tests/python/test_practice212.py",
-    "path": "solutions/python/practice212.py"
+    "path": "solutions/python/practice212.py",
+    "improvements": []
   },
   {
     "name": "practice213",
@@ -3274,7 +3032,8 @@
     "lines": 49,
     "hasTest": true,
     "testPath": "tests/python/test_practice213.py",
-    "path": "solutions/python/practice213.py"
+    "path": "solutions/python/practice213.py",
+    "improvements": []
   },
   {
     "name": "practice214",
@@ -3293,7 +3052,8 @@
     "lines": 33,
     "hasTest": true,
     "testPath": "tests/python/test_practice214.py",
-    "path": "solutions/python/practice214.py"
+    "path": "solutions/python/practice214.py",
+    "improvements": []
   },
   {
     "name": "practice215",
@@ -3312,7 +3072,8 @@
     "lines": 18,
     "hasTest": true,
     "testPath": "tests/python/test_practice215.py",
-    "path": "solutions/python/practice215.py"
+    "path": "solutions/python/practice215.py",
+    "improvements": []
   },
   {
     "name": "practice216",
@@ -3331,7 +3092,8 @@
     "lines": 39,
     "hasTest": true,
     "testPath": "tests/python/test_practice216.py",
-    "path": "solutions/python/practice216.py"
+    "path": "solutions/python/practice216.py",
+    "improvements": []
   },
   {
     "name": "practice217",
@@ -3350,7 +3112,8 @@
     "lines": 20,
     "hasTest": true,
     "testPath": "tests/python/test_practice217.py",
-    "path": "solutions/python/practice217.py"
+    "path": "solutions/python/practice217.py",
+    "improvements": []
   },
   {
     "name": "practice218",
@@ -3369,7 +3132,8 @@
     "lines": 31,
     "hasTest": true,
     "testPath": "tests/python/test_practice218.py",
-    "path": "solutions/python/practice218.py"
+    "path": "solutions/python/practice218.py",
+    "improvements": []
   },
   {
     "name": "practice219",
@@ -3390,26 +3154,8 @@
     "lines": 11,
     "hasTest": true,
     "testPath": "tests/python/test_practice219.py",
-    "path": "solutions/python/practice219.py"
-  },
-  {
-    "name": "practice22",
-    "language": "python",
-    "filename": "practice22.py",
-    "problem": "Pascal Triangle",
-    "problemKey": "src:leetcode.com/problems/pascals-triangle",
-    "source": "https://leetcode.com/problems/pascals-triangle/",
-    "platform": "LeetCode",
-    "difficulty": "Easy",
-    "difficultyLabel": "Easy",
-    "topics": [
-      "Array / Math"
-    ],
-    "note": "Updates each coefficient from the previous one, so no earlier row is stored.",
-    "lines": 19,
-    "hasTest": true,
-    "testPath": "tests/python/test_practice22.py",
-    "path": "solutions/python/practice22.py"
+    "path": "solutions/python/practice219.py",
+    "improvements": []
   },
   {
     "name": "practice220",
@@ -3428,7 +3174,8 @@
     "lines": 16,
     "hasTest": true,
     "testPath": "tests/python/test_practice220.py",
-    "path": "solutions/python/practice220.py"
+    "path": "solutions/python/practice220.py",
+    "improvements": []
   },
   {
     "name": "practice221",
@@ -3447,7 +3194,8 @@
     "lines": 28,
     "hasTest": true,
     "testPath": "tests/python/test_practice221.py",
-    "path": "solutions/python/practice221.py"
+    "path": "solutions/python/practice221.py",
+    "improvements": []
   },
   {
     "name": "practice222",
@@ -3466,7 +3214,8 @@
     "lines": 19,
     "hasTest": true,
     "testPath": "tests/python/test_practice222.py",
-    "path": "solutions/python/practice222.py"
+    "path": "solutions/python/practice222.py",
+    "improvements": []
   },
   {
     "name": "practice223",
@@ -3485,7 +3234,8 @@
     "lines": 9,
     "hasTest": true,
     "testPath": "tests/python/test_practice223.py",
-    "path": "solutions/python/practice223.py"
+    "path": "solutions/python/practice223.py",
+    "improvements": []
   },
   {
     "name": "practice224",
@@ -3504,7 +3254,8 @@
     "lines": 38,
     "hasTest": true,
     "testPath": "tests/python/test_practice224.py",
-    "path": "solutions/python/practice224.py"
+    "path": "solutions/python/practice224.py",
+    "improvements": []
   },
   {
     "name": "practice225",
@@ -3523,7 +3274,8 @@
     "lines": 23,
     "hasTest": true,
     "testPath": "tests/python/test_practice225.py",
-    "path": "solutions/python/practice225.py"
+    "path": "solutions/python/practice225.py",
+    "improvements": []
   },
   {
     "name": "practice226",
@@ -3542,7 +3294,8 @@
     "lines": 28,
     "hasTest": true,
     "testPath": "tests/python/test_practice226.py",
-    "path": "solutions/python/practice226.py"
+    "path": "solutions/python/practice226.py",
+    "improvements": []
   },
   {
     "name": "practice227",
@@ -3561,7 +3314,8 @@
     "lines": 31,
     "hasTest": true,
     "testPath": "tests/python/test_practice227.py",
-    "path": "solutions/python/practice227.py"
+    "path": "solutions/python/practice227.py",
+    "improvements": []
   },
   {
     "name": "practice228",
@@ -3580,7 +3334,8 @@
     "lines": 33,
     "hasTest": true,
     "testPath": "tests/python/test_practice228.py",
-    "path": "solutions/python/practice228.py"
+    "path": "solutions/python/practice228.py",
+    "improvements": []
   },
   {
     "name": "practice229",
@@ -3600,7 +3355,8 @@
     "lines": 17,
     "hasTest": true,
     "testPath": "tests/python/test_practice229.py",
-    "path": "solutions/python/practice229.py"
+    "path": "solutions/python/practice229.py",
+    "improvements": []
   },
   {
     "name": "practice23",
@@ -3619,7 +3375,8 @@
     "lines": 23,
     "hasTest": true,
     "testPath": "tests/python/test_practice23.py",
-    "path": "solutions/python/practice23.py"
+    "path": "solutions/python/practice23.py",
+    "improvements": []
   },
   {
     "name": "practice230",
@@ -3638,7 +3395,8 @@
     "lines": 28,
     "hasTest": true,
     "testPath": "tests/python/test_practice230.py",
-    "path": "solutions/python/practice230.py"
+    "path": "solutions/python/practice230.py",
+    "improvements": []
   },
   {
     "name": "practice231",
@@ -3658,7 +3416,8 @@
     "lines": 28,
     "hasTest": true,
     "testPath": "tests/python/test_practice231.py",
-    "path": "solutions/python/practice231.py"
+    "path": "solutions/python/practice231.py",
+    "improvements": []
   },
   {
     "name": "practice232",
@@ -3677,7 +3436,8 @@
     "lines": 12,
     "hasTest": true,
     "testPath": "tests/python/test_practice232.py",
-    "path": "solutions/python/practice232.py"
+    "path": "solutions/python/practice232.py",
+    "improvements": []
   },
   {
     "name": "practice233",
@@ -3696,7 +3456,8 @@
     "lines": 15,
     "hasTest": true,
     "testPath": "tests/python/test_practice233.py",
-    "path": "solutions/python/practice233.py"
+    "path": "solutions/python/practice233.py",
+    "improvements": []
   },
   {
     "name": "practice234",
@@ -3715,7 +3476,8 @@
     "lines": 48,
     "hasTest": true,
     "testPath": "tests/python/test_practice234.py",
-    "path": "solutions/python/practice234.py"
+    "path": "solutions/python/practice234.py",
+    "improvements": []
   },
   {
     "name": "practice235",
@@ -3734,7 +3496,8 @@
     "lines": 17,
     "hasTest": true,
     "testPath": "tests/python/test_practice235.py",
-    "path": "solutions/python/practice235.py"
+    "path": "solutions/python/practice235.py",
+    "improvements": []
   },
   {
     "name": "practice236",
@@ -3754,7 +3517,8 @@
     "lines": 23,
     "hasTest": true,
     "testPath": "tests/python/test_practice236.py",
-    "path": "solutions/python/practice236.py"
+    "path": "solutions/python/practice236.py",
+    "improvements": []
   },
   {
     "name": "practice237",
@@ -3773,7 +3537,8 @@
     "lines": 19,
     "hasTest": true,
     "testPath": "tests/python/test_practice237.py",
-    "path": "solutions/python/practice237.py"
+    "path": "solutions/python/practice237.py",
+    "improvements": []
   },
   {
     "name": "practice238",
@@ -3792,7 +3557,8 @@
     "lines": 18,
     "hasTest": true,
     "testPath": "tests/python/test_practice238.py",
-    "path": "solutions/python/practice238.py"
+    "path": "solutions/python/practice238.py",
+    "improvements": []
   },
   {
     "name": "practice239",
@@ -3812,7 +3578,8 @@
     "lines": 14,
     "hasTest": true,
     "testPath": "tests/python/test_practice239.py",
-    "path": "solutions/python/practice239.py"
+    "path": "solutions/python/practice239.py",
+    "improvements": []
   },
   {
     "name": "practice24",
@@ -3831,7 +3598,8 @@
     "lines": 21,
     "hasTest": true,
     "testPath": "tests/python/test_practice24.py",
-    "path": "solutions/python/practice24.py"
+    "path": "solutions/python/practice24.py",
+    "improvements": []
   },
   {
     "name": "practice240",
@@ -3851,7 +3619,8 @@
     "lines": 27,
     "hasTest": true,
     "testPath": "tests/python/test_practice240.py",
-    "path": "solutions/python/practice240.py"
+    "path": "solutions/python/practice240.py",
+    "improvements": []
   },
   {
     "name": "practice241",
@@ -3870,7 +3639,8 @@
     "lines": 14,
     "hasTest": true,
     "testPath": "tests/python/test_practice241.py",
-    "path": "solutions/python/practice241.py"
+    "path": "solutions/python/practice241.py",
+    "improvements": []
   },
   {
     "name": "practice242",
@@ -3889,7 +3659,8 @@
     "lines": 17,
     "hasTest": true,
     "testPath": "tests/python/test_practice242.py",
-    "path": "solutions/python/practice242.py"
+    "path": "solutions/python/practice242.py",
+    "improvements": []
   },
   {
     "name": "practice243",
@@ -3908,7 +3679,8 @@
     "lines": 31,
     "hasTest": true,
     "testPath": "tests/python/test_practice243.py",
-    "path": "solutions/python/practice243.py"
+    "path": "solutions/python/practice243.py",
+    "improvements": []
   },
   {
     "name": "practice244",
@@ -3928,7 +3700,8 @@
     "lines": 12,
     "hasTest": true,
     "testPath": "tests/python/test_practice244.py",
-    "path": "solutions/python/practice244.py"
+    "path": "solutions/python/practice244.py",
+    "improvements": []
   },
   {
     "name": "practice245",
@@ -3947,7 +3720,8 @@
     "lines": 33,
     "hasTest": true,
     "testPath": "tests/python/test_practice245.py",
-    "path": "solutions/python/practice245.py"
+    "path": "solutions/python/practice245.py",
+    "improvements": []
   },
   {
     "name": "practice246",
@@ -3966,7 +3740,8 @@
     "lines": 14,
     "hasTest": true,
     "testPath": "tests/python/test_practice246.py",
-    "path": "solutions/python/practice246.py"
+    "path": "solutions/python/practice246.py",
+    "improvements": []
   },
   {
     "name": "practice247",
@@ -3986,28 +3761,8 @@
     "lines": 18,
     "hasTest": true,
     "testPath": "tests/python/test_practice247.py",
-    "path": "solutions/python/practice247.py"
-  },
-  {
-    "name": "practice248",
-    "language": "python",
-    "filename": "practice248.py",
-    "problem": "Two Sum",
-    "problemKey": "src:leetcode.com/problems/two-sum",
-    "source": "https://leetcode.com/problems/two-sum/",
-    "platform": "LeetCode",
-    "difficulty": "Easy",
-    "difficultyLabel": "Easy",
-    "topics": [
-      "Two Pointers",
-      "Hash Table",
-      "Math"
-    ],
-    "note": "Finds two indices whose corresponding elements add up to the target using a hash map for efficient lookup. Simple Solution 0(n2)",
-    "lines": 27,
-    "hasTest": true,
-    "testPath": "tests/python/test_practice248.py",
-    "path": "solutions/python/practice248.py"
+    "path": "solutions/python/practice247.py",
+    "improvements": []
   },
   {
     "name": "practice249",
@@ -4026,7 +3781,8 @@
     "lines": 9,
     "hasTest": true,
     "testPath": "tests/python/test_practice249.py",
-    "path": "solutions/python/practice249.py"
+    "path": "solutions/python/practice249.py",
+    "improvements": []
   },
   {
     "name": "practice25",
@@ -4046,7 +3802,8 @@
     "lines": 6,
     "hasTest": true,
     "testPath": "tests/python/test_practice25.py",
-    "path": "solutions/python/practice25.py"
+    "path": "solutions/python/practice25.py",
+    "improvements": []
   },
   {
     "name": "practice250",
@@ -4068,7 +3825,8 @@
     "lines": 19,
     "hasTest": true,
     "testPath": "tests/python/test_practice250.py",
-    "path": "solutions/python/practice250.py"
+    "path": "solutions/python/practice250.py",
+    "improvements": []
   },
   {
     "name": "practice251",
@@ -4087,46 +3845,8 @@
     "lines": 20,
     "hasTest": true,
     "testPath": "tests/python/test_practice251.py",
-    "path": "solutions/python/practice251.py"
-  },
-  {
-    "name": "practice252",
-    "language": "python",
-    "filename": "practice252.py",
-    "problem": "Longest Substring Without Repeating Characters",
-    "problemKey": "src:leetcode.com/problems/longest-substring-without-repeating-characters",
-    "source": "https://leetcode.com/problems/longest-substring-without-repeating-characters/",
-    "platform": "LeetCode",
-    "difficulty": "Medium",
-    "difficultyLabel": "Medium",
-    "topics": [
-      "Sliding Window"
-    ],
-    "note": "Attempts to find the longest substring without repeating characters by splitting the string whenever a duplicate character is encountered.",
-    "lines": 20,
-    "hasTest": true,
-    "testPath": "tests/python/test_practice252.py",
-    "path": "solutions/python/practice252.py"
-  },
-  {
-    "name": "practice253",
-    "language": "python",
-    "filename": "practice253.py",
-    "problem": "Number of Islands",
-    "problemKey": "src:leetcode.com/problems/number-of-islands",
-    "source": "https://leetcode.com/problems/number-of-islands/",
-    "platform": "LeetCode",
-    "difficulty": "Medium",
-    "difficultyLabel": "Medium",
-    "topics": [
-      "Graphs",
-      "Math"
-    ],
-    "note": "Counts individual land cells ('1') in a 2D grid; the original problem requires counting connected groups of land using DFS or BFS.",
-    "lines": 16,
-    "hasTest": true,
-    "testPath": "tests/python/test_practice253.py",
-    "path": "solutions/python/practice253.py"
+    "path": "solutions/python/practice251.py",
+    "improvements": []
   },
   {
     "name": "practice254",
@@ -4145,26 +3865,8 @@
     "lines": 21,
     "hasTest": true,
     "testPath": "tests/python/test_practice254.py",
-    "path": "solutions/python/practice254.py"
-  },
-  {
-    "name": "practice255",
-    "language": "python",
-    "filename": "practice255.py",
-    "problem": "Merge Intervals",
-    "problemKey": "src:leetcode.com/problems/merge-intervals",
-    "source": "https://leetcode.com/problems/merge-intervals/",
-    "platform": "LeetCode",
-    "difficulty": "Medium",
-    "difficultyLabel": "Medium",
-    "topics": [
-      "Two Pointers"
-    ],
-    "note": "Sorts intervals by starting value and merges overlapping intervals by updating the ending value of the last merged interval.",
-    "lines": 20,
-    "hasTest": true,
-    "testPath": "tests/python/test_practice255.py",
-    "path": "solutions/python/practice255.py"
+    "path": "solutions/python/practice254.py",
+    "improvements": []
   },
   {
     "name": "practice256",
@@ -4184,7 +3886,8 @@
     "lines": 33,
     "hasTest": true,
     "testPath": "tests/python/test_practice256.py",
-    "path": "solutions/python/practice256.py"
+    "path": "solutions/python/practice256.py",
+    "improvements": []
   },
   {
     "name": "practice257",
@@ -4203,7 +3906,8 @@
     "lines": 18,
     "hasTest": true,
     "testPath": "tests/python/test_practice257.py",
-    "path": "solutions/python/practice257.py"
+    "path": "solutions/python/practice257.py",
+    "improvements": []
   },
   {
     "name": "practice258",
@@ -4222,7 +3926,8 @@
     "lines": 16,
     "hasTest": true,
     "testPath": "tests/python/test_practice258.py",
-    "path": "solutions/python/practice258.py"
+    "path": "solutions/python/practice258.py",
+    "improvements": []
   },
   {
     "name": "practice259",
@@ -4241,7 +3946,8 @@
     "lines": 20,
     "hasTest": true,
     "testPath": "tests/python/test_practice259.py",
-    "path": "solutions/python/practice259.py"
+    "path": "solutions/python/practice259.py",
+    "improvements": []
   },
   {
     "name": "practice26",
@@ -4260,7 +3966,8 @@
     "lines": 57,
     "hasTest": true,
     "testPath": "tests/python/test_practice26.py",
-    "path": "solutions/python/practice26.py"
+    "path": "solutions/python/practice26.py",
+    "improvements": []
   },
   {
     "name": "practice260",
@@ -4280,7 +3987,8 @@
     "lines": 17,
     "hasTest": true,
     "testPath": "tests/python/test_practice260.py",
-    "path": "solutions/python/practice260.py"
+    "path": "solutions/python/practice260.py",
+    "improvements": []
   },
   {
     "name": "practice261",
@@ -4300,7 +4008,8 @@
     "lines": 21,
     "hasTest": true,
     "testPath": "tests/python/test_practice261.py",
-    "path": "solutions/python/practice261.py"
+    "path": "solutions/python/practice261.py",
+    "improvements": []
   },
   {
     "name": "practice262",
@@ -4320,14 +4029,15 @@
     "lines": 21,
     "hasTest": true,
     "testPath": "tests/python/test_practice262.py",
-    "path": "solutions/python/practice262.py"
+    "path": "solutions/python/practice262.py",
+    "improvements": []
   },
   {
     "name": "practice263",
     "language": "python",
     "filename": "practice263.py",
     "problem": "Indexes of Subarray Sum",
-    "problemKey": "src:geeksforgeeks.org/problems/subarray-with-given-sum-1587115621/1",
+    "problemKey": "src:geeksforgeeks.org/problems/subarray-with-given-sum-1587115621",
     "source": "https://www.geeksforgeeks.org/problems/subarray-with-given-sum-1587115621/1",
     "platform": "GeeksforGeeks",
     "difficulty": "Medium",
@@ -4341,14 +4051,15 @@
     "lines": 16,
     "hasTest": true,
     "testPath": "tests/python/test_practice263.py",
-    "path": "solutions/python/practice263.py"
+    "path": "solutions/python/practice263.py",
+    "improvements": []
   },
   {
     "name": "practice264",
     "language": "python",
     "filename": "practice264.py",
     "problem": "Kadane's Algorithm",
-    "problemKey": "src:geeksforgeeks.org/problems/kadanes-algorithm-1587115620/1",
+    "problemKey": "src:geeksforgeeks.org/problems/kadanes-algorithm-1587115620",
     "source": "https://www.geeksforgeeks.org/problems/kadanes-algorithm-1587115620/1",
     "platform": "GeeksforGeeks",
     "difficulty": "Medium",
@@ -4360,14 +4071,15 @@
     "lines": 17,
     "hasTest": true,
     "testPath": "tests/python/test_practice264.py",
-    "path": "solutions/python/practice264.py"
+    "path": "solutions/python/practice264.py",
+    "improvements": []
   },
   {
     "name": "practice265",
     "language": "python",
     "filename": "practice265.py",
     "problem": "Array Search",
-    "problemKey": "src:geeksforgeeks.org/problems/search-an-element-in-an-array-1587115621/1",
+    "problemKey": "src:geeksforgeeks.org/problems/search-an-element-in-an-array-1587115621",
     "source": "https://www.geeksforgeeks.org/problems/search-an-element-in-an-array-1587115621/1",
     "platform": "GeeksforGeeks",
     "difficulty": "Easy",
@@ -4380,46 +4092,8 @@
     "lines": 10,
     "hasTest": true,
     "testPath": "tests/python/test_practice265.py",
-    "path": "solutions/python/practice265.py"
-  },
-  {
-    "name": "practice266",
-    "language": "python",
-    "filename": "practice266.py",
-    "problem": "Next Greater Element I",
-    "problemKey": "src:leetcode.com/problems/next-greater-element-i",
-    "source": "https://leetcode.com/problems/next-greater-element-i/",
-    "platform": "LeetCode",
-    "difficulty": "Easy",
-    "difficultyLabel": "Easy",
-    "topics": [
-      "Stack & Queue"
-    ],
-    "note": "Uses nested loops to find each nums1 element in nums2 and searches to its right for the first greater element, returning -1 if none exists.",
-    "lines": 26,
-    "hasTest": true,
-    "testPath": "tests/python/test_practice266.py",
-    "path": "solutions/python/practice266.py"
-  },
-  {
-    "name": "practice267",
-    "language": "python",
-    "filename": "practice267.py",
-    "problem": "Number Complement",
-    "problemKey": "src:leetcode.com/problems/number-complement",
-    "source": "https://leetcode.com/problems/number-complement/",
-    "platform": "LeetCode",
-    "difficulty": "Easy",
-    "difficultyLabel": "Easy",
-    "topics": [
-      "Math",
-      "Bit Manipulation"
-    ],
-    "note": "Converts the number to binary, flips each bit (0 to 1 and 1 to 0), and converts the resulting binary string back to an integer.",
-    "lines": 15,
-    "hasTest": true,
-    "testPath": "tests/python/test_practice267.py",
-    "path": "solutions/python/practice267.py"
+    "path": "solutions/python/practice265.py",
+    "improvements": []
   },
   {
     "name": "practice268",
@@ -4438,7 +4112,8 @@
     "lines": 22,
     "hasTest": true,
     "testPath": "tests/python/test_practice268.py",
-    "path": "solutions/python/practice268.py"
+    "path": "solutions/python/practice268.py",
+    "improvements": []
   },
   {
     "name": "practice269",
@@ -4457,7 +4132,8 @@
     "lines": 14,
     "hasTest": true,
     "testPath": "tests/python/test_practice269.py",
-    "path": "solutions/python/practice269.py"
+    "path": "solutions/python/practice269.py",
+    "improvements": []
   },
   {
     "name": "practice27",
@@ -4477,7 +4153,8 @@
     "lines": 41,
     "hasTest": true,
     "testPath": "tests/python/test_practice27.py",
-    "path": "solutions/python/practice27.py"
+    "path": "solutions/python/practice27.py",
+    "improvements": []
   },
   {
     "name": "practice270",
@@ -4496,7 +4173,8 @@
     "lines": 11,
     "hasTest": true,
     "testPath": "tests/python/test_practice270.py",
-    "path": "solutions/python/practice270.py"
+    "path": "solutions/python/practice270.py",
+    "improvements": []
   },
   {
     "name": "practice271",
@@ -4516,7 +4194,8 @@
     "lines": 14,
     "hasTest": true,
     "testPath": "tests/python/test_practice271.py",
-    "path": "solutions/python/practice271.py"
+    "path": "solutions/python/practice271.py",
+    "improvements": []
   },
   {
     "name": "practice272",
@@ -4536,7 +4215,8 @@
     "lines": 14,
     "hasTest": true,
     "testPath": "tests/python/test_practice272.py",
-    "path": "solutions/python/practice272.py"
+    "path": "solutions/python/practice272.py",
+    "improvements": []
   },
   {
     "name": "practice273",
@@ -4555,7 +4235,8 @@
     "lines": 37,
     "hasTest": true,
     "testPath": "tests/python/test_practice273.py",
-    "path": "solutions/python/practice273.py"
+    "path": "solutions/python/practice273.py",
+    "improvements": []
   },
   {
     "name": "practice274",
@@ -4574,7 +4255,8 @@
     "lines": 17,
     "hasTest": true,
     "testPath": "tests/python/test_practice274.py",
-    "path": "solutions/python/practice274.py"
+    "path": "solutions/python/practice274.py",
+    "improvements": []
   },
   {
     "name": "practice275",
@@ -4593,7 +4275,8 @@
     "lines": 46,
     "hasTest": true,
     "testPath": "tests/python/test_practice275.py",
-    "path": "solutions/python/practice275.py"
+    "path": "solutions/python/practice275.py",
+    "improvements": []
   },
   {
     "name": "practice276",
@@ -4613,7 +4296,8 @@
     "lines": 37,
     "hasTest": true,
     "testPath": "tests/python/test_practice276.py",
-    "path": "solutions/python/practice276.py"
+    "path": "solutions/python/practice276.py",
+    "improvements": []
   },
   {
     "name": "practice277",
@@ -4632,14 +4316,15 @@
     "lines": 15,
     "hasTest": true,
     "testPath": "tests/python/test_practice277.py",
-    "path": "solutions/python/practice277.py"
+    "path": "solutions/python/practice277.py",
+    "improvements": []
   },
   {
     "name": "practice278",
     "language": "python",
     "filename": "practice278.py",
     "problem": "Calendar Module",
-    "problemKey": "src:hackerrank.com/challenges/calendar-module/problem",
+    "problemKey": "src:hackerrank.com/challenges/calendar-module",
     "source": "https://www.hackerrank.com/challenges/calendar-module/problem",
     "platform": "HackerRank",
     "difficulty": "Easy",
@@ -4651,14 +4336,15 @@
     "lines": 8,
     "hasTest": true,
     "testPath": "tests/python/test_practice278.py",
-    "path": "solutions/python/practice278.py"
+    "path": "solutions/python/practice278.py",
+    "improvements": []
   },
   {
     "name": "practice279",
     "language": "python",
     "filename": "practice279.py",
     "problem": "Write a function (Leap Year)",
-    "problemKey": "src:hackerrank.com/challenges/write-a-function/problem",
+    "problemKey": "src:hackerrank.com/challenges/write-a-function",
     "source": "https://www.hackerrank.com/challenges/write-a-function/problem",
     "platform": "HackerRank",
     "difficulty": "Medium",
@@ -4670,7 +4356,8 @@
     "lines": 12,
     "hasTest": true,
     "testPath": "tests/python/test_practice279.py",
-    "path": "solutions/python/practice279.py"
+    "path": "solutions/python/practice279.py",
+    "improvements": []
   },
   {
     "name": "practice28",
@@ -4689,14 +4376,15 @@
     "lines": 52,
     "hasTest": true,
     "testPath": "tests/python/test_practice28.py",
-    "path": "solutions/python/practice28.py"
+    "path": "solutions/python/practice28.py",
+    "improvements": []
   },
   {
     "name": "practice280",
     "language": "python",
     "filename": "practice280.py",
     "problem": "The Minion Game",
-    "problemKey": "src:hackerrank.com/challenges/the-minion-game/problem",
+    "problemKey": "src:hackerrank.com/challenges/the-minion-game",
     "source": "https://www.hackerrank.com/challenges/the-minion-game/problem",
     "platform": "HackerRank",
     "difficulty": "Medium",
@@ -4708,14 +4396,15 @@
     "lines": 22,
     "hasTest": true,
     "testPath": "tests/python/test_practice280.py",
-    "path": "solutions/python/practice280.py"
+    "path": "solutions/python/practice280.py",
+    "improvements": []
   },
   {
     "name": "practice281",
     "language": "python",
     "filename": "practice281.py",
     "problem": "Number Line Jumps",
-    "problemKey": "src:hackerrank.com/challenges/kangaroo/problem",
+    "problemKey": "src:hackerrank.com/challenges/kangaroo",
     "source": "https://www.hackerrank.com/challenges/kangaroo/problem",
     "platform": "HackerRank",
     "difficulty": "Easy",
@@ -4727,14 +4416,15 @@
     "lines": 18,
     "hasTest": true,
     "testPath": "tests/python/test_practice281.py",
-    "path": "solutions/python/practice281.py"
+    "path": "solutions/python/practice281.py",
+    "improvements": []
   },
   {
     "name": "practice282",
     "language": "python",
     "filename": "practice282.py",
     "problem": "Find Digits",
-    "problemKey": "src:hackerrank.com/challenges/find-digits/problem",
+    "problemKey": "src:hackerrank.com/challenges/find-digits",
     "source": "https://www.hackerrank.com/challenges/find-digits/problem",
     "platform": "HackerRank",
     "difficulty": "Easy",
@@ -4747,14 +4437,15 @@
     "lines": 16,
     "hasTest": true,
     "testPath": "tests/python/test_practice282.py",
-    "path": "solutions/python/practice282.py"
+    "path": "solutions/python/practice282.py",
+    "improvements": []
   },
   {
     "name": "practice283",
     "language": "python",
     "filename": "practice283.py",
     "problem": "Repeated String",
-    "problemKey": "src:hackerrank.com/challenges/repeated-string/problem",
+    "problemKey": "src:hackerrank.com/challenges/repeated-string",
     "source": "https://www.hackerrank.com/challenges/repeated-string/problem",
     "platform": "HackerRank",
     "difficulty": "Easy",
@@ -4766,7 +4457,8 @@
     "lines": 15,
     "hasTest": true,
     "testPath": "tests/python/test_practice283.py",
-    "path": "solutions/python/practice283.py"
+    "path": "solutions/python/practice283.py",
+    "improvements": []
   },
   {
     "name": "practice284",
@@ -4785,14 +4477,15 @@
     "lines": 32,
     "hasTest": true,
     "testPath": "tests/python/test_practice284.py",
-    "path": "solutions/python/practice284.py"
+    "path": "solutions/python/practice284.py",
+    "improvements": []
   },
   {
     "name": "practice285",
     "language": "python",
     "filename": "practice285.py",
     "problem": "Subarray Division (Birthday Chocolate)",
-    "problemKey": "src:hackerrank.com/challenges/the-birthday-bar/problem",
+    "problemKey": "src:hackerrank.com/challenges/the-birthday-bar",
     "source": "https://www.hackerrank.com/challenges/the-birthday-bar/problem",
     "platform": "HackerRank",
     "difficulty": "Easy",
@@ -4805,14 +4498,15 @@
     "lines": 21,
     "hasTest": true,
     "testPath": "tests/python/test_practice285.py",
-    "path": "solutions/python/practice285.py"
+    "path": "solutions/python/practice285.py",
+    "improvements": []
   },
   {
     "name": "practice286",
     "language": "python",
     "filename": "practice286.py",
     "problem": "Migratory Birds",
-    "problemKey": "src:hackerrank.com/challenges/migratory-birds/problem",
+    "problemKey": "src:hackerrank.com/challenges/migratory-birds",
     "source": "https://www.hackerrank.com/challenges/migratory-birds/problem",
     "platform": "HackerRank",
     "difficulty": "Easy",
@@ -4824,14 +4518,15 @@
     "lines": 12,
     "hasTest": true,
     "testPath": "tests/python/test_practice286.py",
-    "path": "solutions/python/practice286.py"
+    "path": "solutions/python/practice286.py",
+    "improvements": []
   },
   {
     "name": "practice287",
     "language": "python",
     "filename": "practice287.py",
     "problem": "Counting Valleys",
-    "problemKey": "src:hackerrank.com/challenges/counting-valleys/problem",
+    "problemKey": "src:hackerrank.com/challenges/counting-valleys",
     "source": "https://www.hackerrank.com/challenges/counting-valleys/problem",
     "platform": "HackerRank",
     "difficulty": "Easy",
@@ -4843,14 +4538,15 @@
     "lines": 19,
     "hasTest": true,
     "testPath": "tests/python/test_practice287.py",
-    "path": "solutions/python/practice287.py"
+    "path": "solutions/python/practice287.py",
+    "improvements": []
   },
   {
     "name": "practice288",
     "language": "python",
     "filename": "practice288.py",
     "problem": "Electronics Shop",
-    "problemKey": "src:hackerrank.com/challenges/electronics-shop/problem",
+    "problemKey": "src:hackerrank.com/challenges/electronics-shop",
     "source": "https://www.hackerrank.com/challenges/electronics-shop/problem",
     "platform": "HackerRank",
     "difficulty": "Easy",
@@ -4862,14 +4558,15 @@
     "lines": 14,
     "hasTest": true,
     "testPath": "tests/python/test_practice288.py",
-    "path": "solutions/python/practice288.py"
+    "path": "solutions/python/practice288.py",
+    "improvements": []
   },
   {
     "name": "practice289",
     "language": "python",
     "filename": "practice289.py",
     "problem": "Angry Professor",
-    "problemKey": "src:hackerrank.com/challenges/angry-professor/problem",
+    "problemKey": "src:hackerrank.com/challenges/angry-professor",
     "source": "https://www.hackerrank.com/challenges/angry-professor/problem",
     "platform": "HackerRank",
     "difficulty": "Easy",
@@ -4881,7 +4578,8 @@
     "lines": 9,
     "hasTest": true,
     "testPath": "tests/python/test_practice289.py",
-    "path": "solutions/python/practice289.py"
+    "path": "solutions/python/practice289.py",
+    "improvements": []
   },
   {
     "name": "practice29",
@@ -4900,14 +4598,15 @@
     "lines": 17,
     "hasTest": true,
     "testPath": "tests/python/test_practice29.py",
-    "path": "solutions/python/practice29.py"
+    "path": "solutions/python/practice29.py",
+    "improvements": []
   },
   {
     "name": "practice290",
     "language": "python",
     "filename": "practice290.py",
     "problem": "Find the Median",
-    "problemKey": "src:hackerrank.com/challenges/find-the-median/problem",
+    "problemKey": "src:hackerrank.com/challenges/find-the-median",
     "source": "https://www.hackerrank.com/challenges/find-the-median/problem",
     "platform": "HackerRank",
     "difficulty": "Easy",
@@ -4919,14 +4618,15 @@
     "lines": 8,
     "hasTest": true,
     "testPath": "tests/python/test_practice290.py",
-    "path": "solutions/python/practice290.py"
+    "path": "solutions/python/practice290.py",
+    "improvements": []
   },
   {
     "name": "practice291",
     "language": "python",
     "filename": "practice291.py",
     "problem": "Append and Delete",
-    "problemKey": "src:hackerrank.com/challenges/append-and-delete/problem",
+    "problemKey": "src:hackerrank.com/challenges/append-and-delete",
     "source": "https://www.hackerrank.com/challenges/append-and-delete/problem",
     "platform": "HackerRank",
     "difficulty": "Easy",
@@ -4938,14 +4638,15 @@
     "lines": 22,
     "hasTest": true,
     "testPath": "tests/python/test_practice291.py",
-    "path": "solutions/python/practice291.py"
+    "path": "solutions/python/practice291.py",
+    "improvements": []
   },
   {
     "name": "practice292",
     "language": "python",
     "filename": "practice292.py",
     "problem": "The Hurdle Race",
-    "problemKey": "src:hackerrank.com/challenges/the-hurdle-race/problem",
+    "problemKey": "src:hackerrank.com/challenges/the-hurdle-race",
     "source": "https://www.hackerrank.com/challenges/the-hurdle-race/problem",
     "platform": "HackerRank",
     "difficulty": "Easy",
@@ -4957,7 +4658,8 @@
     "lines": 10,
     "hasTest": true,
     "testPath": "tests/python/test_practice292.py",
-    "path": "solutions/python/practice292.py"
+    "path": "solutions/python/practice292.py",
+    "improvements": []
   },
   {
     "name": "practice293",
@@ -4976,14 +4678,15 @@
     "lines": 18,
     "hasTest": true,
     "testPath": "tests/python/test_practice293.py",
-    "path": "solutions/python/practice293.py"
+    "path": "solutions/python/practice293.py",
+    "improvements": []
   },
   {
     "name": "practice294",
     "language": "python",
     "filename": "practice294.py",
     "problem": "Day of the Programmer",
-    "problemKey": "src:hackerrank.com/challenges/day-of-the-programmer/problem",
+    "problemKey": "src:hackerrank.com/challenges/day-of-the-programmer",
     "source": "https://www.hackerrank.com/challenges/day-of-the-programmer/problem",
     "platform": "HackerRank",
     "difficulty": "Easy",
@@ -4995,14 +4698,15 @@
     "lines": 17,
     "hasTest": true,
     "testPath": "tests/python/test_practice294.py",
-    "path": "solutions/python/practice294.py"
+    "path": "solutions/python/practice294.py",
+    "improvements": []
   },
   {
     "name": "practice295",
     "language": "python",
     "filename": "practice295.py",
     "problem": "Utopian Tree",
-    "problemKey": "src:hackerrank.com/challenges/utopian-tree/problem",
+    "problemKey": "src:hackerrank.com/challenges/utopian-tree",
     "source": "https://www.hackerrank.com/challenges/utopian-tree/problem",
     "platform": "HackerRank",
     "difficulty": "Easy",
@@ -5014,14 +4718,15 @@
     "lines": 12,
     "hasTest": true,
     "testPath": "tests/python/test_practice295.py",
-    "path": "solutions/python/practice295.py"
+    "path": "solutions/python/practice295.py",
+    "improvements": []
   },
   {
     "name": "practice296",
     "language": "python",
     "filename": "practice296.py",
     "problem": "Designer PDF Viewer",
-    "problemKey": "src:hackerrank.com/challenges/designer-pdf-viewer/problem",
+    "problemKey": "src:hackerrank.com/challenges/designer-pdf-viewer",
     "source": "https://www.hackerrank.com/challenges/designer-pdf-viewer/problem",
     "platform": "HackerRank",
     "difficulty": "Easy",
@@ -5033,14 +4738,15 @@
     "lines": 8,
     "hasTest": true,
     "testPath": "tests/python/test_practice296.py",
-    "path": "solutions/python/practice296.py"
+    "path": "solutions/python/practice296.py",
+    "improvements": []
   },
   {
     "name": "practice297",
     "language": "python",
     "filename": "practice297.py",
     "problem": "Picking Numbers",
-    "problemKey": "src:hackerrank.com/challenges/picking-numbers/problem",
+    "problemKey": "src:hackerrank.com/challenges/picking-numbers",
     "source": "https://www.hackerrank.com/challenges/picking-numbers/problem",
     "platform": "HackerRank",
     "difficulty": "Easy",
@@ -5052,14 +4758,15 @@
     "lines": 30,
     "hasTest": true,
     "testPath": "tests/python/test_practice297.py",
-    "path": "solutions/python/practice297.py"
+    "path": "solutions/python/practice297.py",
+    "improvements": []
   },
   {
     "name": "practice298",
     "language": "python",
     "filename": "practice298.py",
     "problem": "Between Two Sets",
-    "problemKey": "src:hackerrank.com/challenges/between-two-sets/problem",
+    "problemKey": "src:hackerrank.com/challenges/between-two-sets",
     "source": "https://www.hackerrank.com/challenges/between-two-sets/problem",
     "platform": "HackerRank",
     "difficulty": "Easy",
@@ -5071,14 +4778,15 @@
     "lines": 29,
     "hasTest": true,
     "testPath": "tests/python/test_practice298.py",
-    "path": "solutions/python/practice298.py"
+    "path": "solutions/python/practice298.py",
+    "improvements": []
   },
   {
     "name": "practice299",
     "language": "python",
     "filename": "practice299.py",
     "problem": "Sequence Equation",
-    "problemKey": "src:hackerrank.com/challenges/permutation-equation/problem",
+    "problemKey": "src:hackerrank.com/challenges/permutation-equation",
     "source": "https://www.hackerrank.com/challenges/permutation-equation/problem",
     "platform": "HackerRank",
     "difficulty": "Easy",
@@ -5090,7 +4798,8 @@
     "lines": 15,
     "hasTest": true,
     "testPath": "tests/python/test_practice299.py",
-    "path": "solutions/python/practice299.py"
+    "path": "solutions/python/practice299.py",
+    "improvements": []
   },
   {
     "name": "practice3",
@@ -5109,7 +4818,8 @@
     "lines": 40,
     "hasTest": true,
     "testPath": "tests/python/test_practice3.py",
-    "path": "solutions/python/practice3.py"
+    "path": "solutions/python/practice3.py",
+    "improvements": []
   },
   {
     "name": "practice30",
@@ -5128,14 +4838,15 @@
     "lines": 52,
     "hasTest": true,
     "testPath": "tests/python/test_practice30.py",
-    "path": "solutions/python/practice30.py"
+    "path": "solutions/python/practice30.py",
+    "improvements": []
   },
   {
     "name": "practice300",
     "language": "python",
     "filename": "practice300.py",
     "problem": "Equalize the Array",
-    "problemKey": "src:hackerrank.com/challenges/equality-in-a-array/problem",
+    "problemKey": "src:hackerrank.com/challenges/equality-in-a-array",
     "source": "https://www.hackerrank.com/challenges/equality-in-a-array/problem",
     "platform": "HackerRank",
     "difficulty": "Easy",
@@ -5147,14 +4858,15 @@
     "lines": 9,
     "hasTest": true,
     "testPath": "tests/python/test_practice300.py",
-    "path": "solutions/python/practice300.py"
+    "path": "solutions/python/practice300.py",
+    "improvements": []
   },
   {
     "name": "practice301",
     "language": "python",
     "filename": "practice301.py",
     "problem": "Viral Advertising",
-    "problemKey": "src:hackerrank.com/challenges/strange-advertising/problem",
+    "problemKey": "src:hackerrank.com/challenges/strange-advertising",
     "source": "https://www.hackerrank.com/challenges/strange-advertising/problem",
     "platform": "HackerRank",
     "difficulty": "Easy",
@@ -5166,14 +4878,15 @@
     "lines": 19,
     "hasTest": true,
     "testPath": "tests/python/test_practice301.py",
-    "path": "solutions/python/practice301.py"
+    "path": "solutions/python/practice301.py",
+    "improvements": []
   },
   {
     "name": "practice302",
     "language": "python",
     "filename": "practice302.py",
     "problem": "The Longest Increasing Subsequence",
-    "problemKey": "src:hackerrank.com/challenges/longest-increasing-subsequent/problem",
+    "problemKey": "src:hackerrank.com/challenges/longest-increasing-subsequent",
     "source": "https://www.hackerrank.com/challenges/longest-increasing-subsequent/problem",
     "platform": "HackerRank",
     "difficulty": "Hard",
@@ -5185,7 +4898,8 @@
     "lines": 20,
     "hasTest": true,
     "testPath": "tests/python/test_practice302.py",
-    "path": "solutions/python/practice302.py"
+    "path": "solutions/python/practice302.py",
+    "improvements": []
   },
   {
     "name": "practice303",
@@ -5204,7 +4918,8 @@
     "lines": 18,
     "hasTest": true,
     "testPath": "tests/python/test_practice303.py",
-    "path": "solutions/python/practice303.py"
+    "path": "solutions/python/practice303.py",
+    "improvements": []
   },
   {
     "name": "practice304",
@@ -5224,7 +4939,8 @@
     "lines": 11,
     "hasTest": true,
     "testPath": "tests/python/test_practice304.py",
-    "path": "solutions/python/practice304.py"
+    "path": "solutions/python/practice304.py",
+    "improvements": []
   },
   {
     "name": "practice305",
@@ -5243,7 +4959,8 @@
     "lines": 22,
     "hasTest": true,
     "testPath": "tests/python/test_practice305.py",
-    "path": "solutions/python/practice305.py"
+    "path": "solutions/python/practice305.py",
+    "improvements": []
   },
   {
     "name": "practice306",
@@ -5262,14 +4979,15 @@
     "lines": 16,
     "hasTest": true,
     "testPath": "tests/python/test_practice306.py",
-    "path": "solutions/python/practice306.py"
+    "path": "solutions/python/practice306.py",
+    "improvements": []
   },
   {
     "name": "practice307",
     "language": "python",
     "filename": "practice307.py",
     "problem": "Drawing Book",
-    "problemKey": "src:hackerrank.com/challenges/drawing-book/problem",
+    "problemKey": "src:hackerrank.com/challenges/drawing-book",
     "source": "https://www.hackerrank.com/challenges/drawing-book/problem",
     "platform": "HackerRank",
     "difficulty": "Easy",
@@ -5281,7 +4999,8 @@
     "lines": 21,
     "hasTest": true,
     "testPath": "tests/python/test_practice307.py",
-    "path": "solutions/python/practice307.py"
+    "path": "solutions/python/practice307.py",
+    "improvements": []
   },
   {
     "name": "practice308",
@@ -5300,14 +5019,15 @@
     "lines": 15,
     "hasTest": true,
     "testPath": "tests/python/test_practice308.py",
-    "path": "solutions/python/practice308.py"
+    "path": "solutions/python/practice308.py",
+    "improvements": []
   },
   {
     "name": "practice309",
     "language": "python",
     "filename": "practice309.py",
     "problem": "Cut the Sticks",
-    "problemKey": "src:hackerrank.com/challenges/cut-the-sticks/problem",
+    "problemKey": "src:hackerrank.com/challenges/cut-the-sticks",
     "source": "https://www.hackerrank.com/challenges/cut-the-sticks/problem",
     "platform": "HackerRank",
     "difficulty": "Easy",
@@ -5319,7 +5039,8 @@
     "lines": 21,
     "hasTest": true,
     "testPath": "tests/python/test_practice309.py",
-    "path": "solutions/python/practice309.py"
+    "path": "solutions/python/practice309.py",
+    "improvements": []
   },
   {
     "name": "practice31",
@@ -5338,14 +5059,15 @@
     "lines": 53,
     "hasTest": true,
     "testPath": "tests/python/test_practice31.py",
-    "path": "solutions/python/practice31.py"
+    "path": "solutions/python/practice31.py",
+    "improvements": []
   },
   {
     "name": "practice310",
     "language": "python",
     "filename": "practice310.py",
     "problem": "Non-Divisible Subset",
-    "problemKey": "src:hackerrank.com/challenges/non-divisible-subset/problem",
+    "problemKey": "src:hackerrank.com/challenges/non-divisible-subset",
     "source": "https://www.hackerrank.com/challenges/non-divisible-subset/problem",
     "platform": "HackerRank",
     "difficulty": "Medium",
@@ -5357,7 +5079,8 @@
     "lines": 26,
     "hasTest": true,
     "testPath": "tests/python/test_practice310.py",
-    "path": "solutions/python/practice310.py"
+    "path": "solutions/python/practice310.py",
+    "improvements": []
   },
   {
     "name": "practice311",
@@ -5377,26 +5100,8 @@
     "lines": 7,
     "hasTest": true,
     "testPath": "tests/python/test_practice311.py",
-    "path": "solutions/python/practice311.py"
-  },
-  {
-    "name": "practice312",
-    "language": "python",
-    "filename": "practice312.py",
-    "problem": "Sort Colors",
-    "problemKey": "src:leetcode.com/problems/sort-colors",
-    "source": "https://leetcode.com/problems/sort-colors/",
-    "platform": "LeetCode",
-    "difficulty": "Medium",
-    "difficultyLabel": "Medium",
-    "topics": [
-      "Sorting"
-    ],
-    "note": "Sorts an array containing only 0s, 1s, and 2s in-place without using the built-in sorting function.",
-    "lines": 8,
-    "hasTest": true,
-    "testPath": "tests/python/test_practice312.py",
-    "path": "solutions/python/practice312.py"
+    "path": "solutions/python/practice311.py",
+    "improvements": []
   },
   {
     "name": "practice313",
@@ -5415,7 +5120,8 @@
     "lines": 18,
     "hasTest": true,
     "testPath": "tests/python/test_practice313.py",
-    "path": "solutions/python/practice313.py"
+    "path": "solutions/python/practice313.py",
+    "improvements": []
   },
   {
     "name": "practice314",
@@ -5434,7 +5140,8 @@
     "lines": 28,
     "hasTest": true,
     "testPath": "tests/python/test_practice314.py",
-    "path": "solutions/python/practice314.py"
+    "path": "solutions/python/practice314.py",
+    "improvements": []
   },
   {
     "name": "practice315",
@@ -5453,7 +5160,8 @@
     "lines": 25,
     "hasTest": true,
     "testPath": "tests/python/test_practice315.py",
-    "path": "solutions/python/practice315.py"
+    "path": "solutions/python/practice315.py",
+    "improvements": []
   },
   {
     "name": "practice316",
@@ -5472,7 +5180,8 @@
     "lines": 25,
     "hasTest": true,
     "testPath": "tests/python/test_practice316.py",
-    "path": "solutions/python/practice316.py"
+    "path": "solutions/python/practice316.py",
+    "improvements": []
   },
   {
     "name": "practice317",
@@ -5491,7 +5200,8 @@
     "lines": 12,
     "hasTest": true,
     "testPath": "tests/python/test_practice317.py",
-    "path": "solutions/python/practice317.py"
+    "path": "solutions/python/practice317.py",
+    "improvements": []
   },
   {
     "name": "practice318",
@@ -5511,7 +5221,8 @@
     "lines": 12,
     "hasTest": true,
     "testPath": "tests/python/test_practice318.py",
-    "path": "solutions/python/practice318.py"
+    "path": "solutions/python/practice318.py",
+    "improvements": []
   },
   {
     "name": "practice319",
@@ -5530,7 +5241,8 @@
     "lines": 11,
     "hasTest": true,
     "testPath": "tests/python/test_practice319.py",
-    "path": "solutions/python/practice319.py"
+    "path": "solutions/python/practice319.py",
+    "improvements": []
   },
   {
     "name": "practice32",
@@ -5549,7 +5261,8 @@
     "lines": 38,
     "hasTest": true,
     "testPath": "tests/python/test_practice32.py",
-    "path": "solutions/python/practice32.py"
+    "path": "solutions/python/practice32.py",
+    "improvements": []
   },
   {
     "name": "practice320",
@@ -5568,7 +5281,8 @@
     "lines": 12,
     "hasTest": true,
     "testPath": "tests/python/test_practice320.py",
-    "path": "solutions/python/practice320.py"
+    "path": "solutions/python/practice320.py",
+    "improvements": []
   },
   {
     "name": "practice321",
@@ -5587,7 +5301,8 @@
     "lines": 16,
     "hasTest": true,
     "testPath": "tests/python/test_practice321.py",
-    "path": "solutions/python/practice321.py"
+    "path": "solutions/python/practice321.py",
+    "improvements": []
   },
   {
     "name": "practice322",
@@ -5607,7 +5322,8 @@
     "lines": 11,
     "hasTest": true,
     "testPath": "tests/python/test_practice322.py",
-    "path": "solutions/python/practice322.py"
+    "path": "solutions/python/practice322.py",
+    "improvements": []
   },
   {
     "name": "practice323",
@@ -5626,7 +5342,8 @@
     "lines": 21,
     "hasTest": true,
     "testPath": "tests/python/test_practice323.py",
-    "path": "solutions/python/practice323.py"
+    "path": "solutions/python/practice323.py",
+    "improvements": []
   },
   {
     "name": "practice324",
@@ -5645,7 +5362,8 @@
     "lines": 13,
     "hasTest": true,
     "testPath": "tests/python/test_practice324.py",
-    "path": "solutions/python/practice324.py"
+    "path": "solutions/python/practice324.py",
+    "improvements": []
   },
   {
     "name": "practice325",
@@ -5664,7 +5382,8 @@
     "lines": 18,
     "hasTest": true,
     "testPath": "tests/python/test_practice325.py",
-    "path": "solutions/python/practice325.py"
+    "path": "solutions/python/practice325.py",
+    "improvements": []
   },
   {
     "name": "practice326",
@@ -5683,7 +5402,8 @@
     "lines": 16,
     "hasTest": true,
     "testPath": "tests/python/test_practice326.py",
-    "path": "solutions/python/practice326.py"
+    "path": "solutions/python/practice326.py",
+    "improvements": []
   },
   {
     "name": "practice327",
@@ -5702,7 +5422,8 @@
     "lines": 25,
     "hasTest": true,
     "testPath": "tests/python/test_practice327.py",
-    "path": "solutions/python/practice327.py"
+    "path": "solutions/python/practice327.py",
+    "improvements": []
   },
   {
     "name": "practice328",
@@ -5721,7 +5442,8 @@
     "lines": 29,
     "hasTest": true,
     "testPath": "tests/python/test_practice328.py",
-    "path": "solutions/python/practice328.py"
+    "path": "solutions/python/practice328.py",
+    "improvements": []
   },
   {
     "name": "practice329",
@@ -5740,7 +5462,8 @@
     "lines": 27,
     "hasTest": true,
     "testPath": "tests/python/test_practice329.py",
-    "path": "solutions/python/practice329.py"
+    "path": "solutions/python/practice329.py",
+    "improvements": []
   },
   {
     "name": "practice33",
@@ -5759,7 +5482,8 @@
     "lines": 48,
     "hasTest": true,
     "testPath": "tests/python/test_practice33.py",
-    "path": "solutions/python/practice33.py"
+    "path": "solutions/python/practice33.py",
+    "improvements": []
   },
   {
     "name": "practice330",
@@ -5778,14 +5502,15 @@
     "lines": 14,
     "hasTest": true,
     "testPath": "tests/python/test_practice330.py",
-    "path": "solutions/python/practice330.py"
+    "path": "solutions/python/practice330.py",
+    "improvements": []
   },
   {
     "name": "practice331",
     "language": "python",
     "filename": "practice331.py",
     "problem": "Circular Array Rotation",
-    "problemKey": "src:hackerrank.com/challenges/circular-array-rotation/problem",
+    "problemKey": "src:hackerrank.com/challenges/circular-array-rotation",
     "source": "https://www.hackerrank.com/challenges/circular-array-rotation/problem",
     "platform": "HackerRank",
     "difficulty": "Easy",
@@ -5797,14 +5522,15 @@
     "lines": 13,
     "hasTest": true,
     "testPath": "tests/python/test_practice331.py",
-    "path": "solutions/python/practice331.py"
+    "path": "solutions/python/practice331.py",
+    "improvements": []
   },
   {
     "name": "practice332",
     "language": "python",
     "filename": "practice332.py",
     "problem": "Jumping on the Clouds",
-    "problemKey": "src:hackerrank.com/challenges/jumping-on-the-clouds/problem",
+    "problemKey": "src:hackerrank.com/challenges/jumping-on-the-clouds",
     "source": "https://www.hackerrank.com/challenges/jumping-on-the-clouds/problem",
     "platform": "HackerRank",
     "difficulty": "Easy",
@@ -5816,14 +5542,15 @@
     "lines": 27,
     "hasTest": true,
     "testPath": "tests/python/test_practice332.py",
-    "path": "solutions/python/practice332.py"
+    "path": "solutions/python/practice332.py",
+    "improvements": []
   },
   {
     "name": "practice333",
     "language": "python",
     "filename": "practice333.py",
     "problem": "Bigger is Greater",
-    "problemKey": "src:hackerrank.com/challenges/bigger-is-greater/problem",
+    "problemKey": "src:hackerrank.com/challenges/bigger-is-greater",
     "source": "https://www.hackerrank.com/challenges/bigger-is-greater/problem",
     "platform": "HackerRank",
     "difficulty": "Medium",
@@ -5835,7 +5562,8 @@
     "lines": 31,
     "hasTest": true,
     "testPath": "tests/python/test_practice333.py",
-    "path": "solutions/python/practice333.py"
+    "path": "solutions/python/practice333.py",
+    "improvements": []
   },
   {
     "name": "practice334",
@@ -5854,27 +5582,28 @@
     "lines": 29,
     "hasTest": true,
     "testPath": "tests/python/test_practice334.py",
-    "path": "solutions/python/practice334.py"
+    "path": "solutions/python/practice334.py",
+    "improvements": []
   },
   {
     "name": "practice335",
     "language": "python",
     "filename": "practice335.py",
-    "problem": "Sort an array of 0s, 1s and 2s without using any sorting algorithm.",
+    "problem": "Sort Colors",
     "problemKey": "src:leetcode.com/problems/sort-colors",
     "source": "https://leetcode.com/problems/sort-colors/",
     "platform": "LeetCode",
     "difficulty": "Medium",
     "difficultyLabel": "Medium",
     "topics": [
-      "Sorting",
-      "Arrays"
+      "Sorting"
     ],
-    "note": "",
-    "lines": 15,
+    "note": "Counts each value, then rebuilds the array in order without calling a sort.",
+    "lines": 16,
     "hasTest": true,
     "testPath": "tests/python/test_practice335.py",
-    "path": "solutions/python/practice335.py"
+    "path": "solutions/python/practice335.py",
+    "improvements": []
   },
   {
     "name": "practice336",
@@ -5893,45 +5622,8 @@
     "lines": 27,
     "hasTest": true,
     "testPath": "tests/python/test_practice336.py",
-    "path": "solutions/python/practice336.py"
-  },
-  {
-    "name": "practice337",
-    "language": "python",
-    "filename": "practice337.py",
-    "problem": "Merge Intervals",
-    "problemKey": "src:leetcode.com/problems/merge-intervals",
-    "source": "https://leetcode.com/problems/merge-intervals/",
-    "platform": "LeetCode",
-    "difficulty": "Medium",
-    "difficultyLabel": "Medium",
-    "topics": [
-      "Two Pointers"
-    ],
-    "note": "",
-    "lines": 29,
-    "hasTest": true,
-    "testPath": "tests/python/test_practice337.py",
-    "path": "solutions/python/practice337.py"
-  },
-  {
-    "name": "practice338",
-    "language": "python",
-    "filename": "practice338.py",
-    "problem": "Maximum Subarray",
-    "problemKey": "src:leetcode.com/problems/maximum-subarray",
-    "source": "https://leetcode.com/problems/maximum-subarray/",
-    "platform": "LeetCode",
-    "difficulty": "Medium",
-    "difficultyLabel": "Medium",
-    "topics": [
-      "Arrays"
-    ],
-    "note": "Kadane's algorithm: resets the running sum to zero when it turns negative, adds each value, and keeps the largest sum seen.",
-    "lines": 22,
-    "hasTest": true,
-    "testPath": "tests/python/test_practice338.py",
-    "path": "solutions/python/practice338.py"
+    "path": "solutions/python/practice336.py",
+    "improvements": []
   },
   {
     "name": "practice339",
@@ -5950,46 +5642,8 @@
     "lines": 12,
     "hasTest": true,
     "testPath": "tests/python/test_practice339.py",
-    "path": "solutions/python/practice339.py"
-  },
-  {
-    "name": "practice34",
-    "language": "python",
-    "filename": "practice34.py",
-    "problem": "Sort an array containing 0s, 1s and 2s",
-    "problemKey": "src:geeksforgeeks.org/dsa/sort-an-array-of-0s-1s-and-2s",
-    "source": "https://www.geeksforgeeks.org/dsa/sort-an-array-of-0s-1s-and-2s/",
-    "platform": "GeeksforGeeks",
-    "difficulty": "Medium",
-    "difficultyLabel": "Medium",
-    "topics": [
-      "Sorting",
-      "Arrays"
-    ],
-    "note": "Sort the values in ascending order and cover edge cases with assertions.",
-    "lines": 11,
-    "hasTest": true,
-    "testPath": "tests/python/test_practice34.py",
-    "path": "solutions/python/practice34.py"
-  },
-  {
-    "name": "practice340",
-    "language": "python",
-    "filename": "practice340.py",
-    "problem": "Spiral Matrix II",
-    "problemKey": "src:leetcode.com/problems/spiral-matrix-ii",
-    "source": "https://leetcode.com/problems/spiral-matrix-ii/",
-    "platform": "LeetCode",
-    "difficulty": "Medium",
-    "difficultyLabel": "Medium",
-    "topics": [
-      "Arrays"
-    ],
-    "note": "Spiral matrix fill: walks right, down, left, and up, shrinking the top, bottom, left, and right boundaries after each side until all n*n cells are filled.",
-    "lines": 43,
-    "hasTest": true,
-    "testPath": "tests/python/test_practice340.py",
-    "path": "solutions/python/practice340.py"
+    "path": "solutions/python/practice339.py",
+    "improvements": []
   },
   {
     "name": "practice341",
@@ -6009,7 +5663,8 @@
     "lines": 31,
     "hasTest": true,
     "testPath": "tests/python/test_practice341.py",
-    "path": "solutions/python/practice341.py"
+    "path": "solutions/python/practice341.py",
+    "improvements": []
   },
   {
     "name": "practice342",
@@ -6029,14 +5684,15 @@
     "lines": 37,
     "hasTest": true,
     "testPath": "tests/python/test_practice342.py",
-    "path": "solutions/python/practice342.py"
+    "path": "solutions/python/practice342.py",
+    "improvements": []
   },
   {
     "name": "practice343",
     "language": "python",
     "filename": "practice343.py",
     "problem": "Sort 0s, 1s and 2s",
-    "problemKey": "src:geeksforgeeks.org/problems/sort-an-array-of-0s-1s-and-2s4231/1",
+    "problemKey": "src:geeksforgeeks.org/problems/sort-an-array-of-0s-1s-and-2s4231",
     "source": "https://www.geeksforgeeks.org/problems/sort-an-array-of-0s-1s-and-2s4231/1",
     "platform": "GeeksforGeeks",
     "difficulty": "Medium",
@@ -6048,7 +5704,8 @@
     "lines": 13,
     "hasTest": true,
     "testPath": "tests/python/test_practice343.py",
-    "path": "solutions/python/practice343.py"
+    "path": "solutions/python/practice343.py",
+    "improvements": []
   },
   {
     "name": "practice344",
@@ -6067,7 +5724,8 @@
     "lines": 27,
     "hasTest": true,
     "testPath": "tests/python/test_practice344.py",
-    "path": "solutions/python/practice344.py"
+    "path": "solutions/python/practice344.py",
+    "improvements": []
   },
   {
     "name": "practice345",
@@ -6086,14 +5744,15 @@
     "lines": 13,
     "hasTest": true,
     "testPath": "tests/python/test_practice345.py",
-    "path": "solutions/python/practice345.py"
+    "path": "solutions/python/practice345.py",
+    "improvements": []
   },
   {
     "name": "practice346",
     "language": "python",
     "filename": "practice346.py",
     "problem": "Binary to Decimal",
-    "problemKey": "src:geeksforgeeks.org/problems/binary-number-to-decimal-number3525/1",
+    "problemKey": "src:geeksforgeeks.org/problems/binary-number-to-decimal-number3525",
     "source": "https://www.geeksforgeeks.org/problems/binary-number-to-decimal-number3525/1",
     "platform": "GeeksforGeeks",
     "difficulty": "Easy",
@@ -6106,7 +5765,8 @@
     "lines": 12,
     "hasTest": true,
     "testPath": "tests/python/test_practice346.py",
-    "path": "solutions/python/practice346.py"
+    "path": "solutions/python/practice346.py",
+    "improvements": []
   },
   {
     "name": "practice347",
@@ -6125,14 +5785,15 @@
     "lines": 19,
     "hasTest": true,
     "testPath": "tests/python/test_practice347.py",
-    "path": "solutions/python/practice347.py"
+    "path": "solutions/python/practice347.py",
+    "improvements": []
   },
   {
     "name": "practice348",
     "language": "python",
     "filename": "practice348.py",
     "problem": "Print n to 1 without loop",
-    "problemKey": "src:geeksforgeeks.org/problems/print-n-to-1-without-loop/1",
+    "problemKey": "src:geeksforgeeks.org/problems/print-n-to-1-without-loop",
     "source": "https://www.geeksforgeeks.org/problems/print-n-to-1-without-loop/1",
     "platform": "GeeksforGeeks",
     "difficulty": "Easy",
@@ -6144,14 +5805,15 @@
     "lines": 20,
     "hasTest": true,
     "testPath": "tests/python/test_practice348.py",
-    "path": "solutions/python/practice348.py"
+    "path": "solutions/python/practice348.py",
+    "improvements": []
   },
   {
     "name": "practice349",
     "language": "python",
     "filename": "practice349.py",
     "problem": "Longest Subarray with Sum K",
-    "problemKey": "src:geeksforgeeks.org/problems/longest-sub-array-with-sum-k0809/1",
+    "problemKey": "src:geeksforgeeks.org/problems/longest-sub-array-with-sum-k0809",
     "source": "https://www.geeksforgeeks.org/problems/longest-sub-array-with-sum-k0809/1",
     "platform": "GeeksforGeeks",
     "difficulty": "Medium",
@@ -6165,14 +5827,15 @@
     "lines": 51,
     "hasTest": true,
     "testPath": "tests/python/test_practice349.py",
-    "path": "solutions/python/practice349.py"
+    "path": "solutions/python/practice349.py",
+    "improvements": []
   },
   {
     "name": "practice35",
     "language": "python",
     "filename": "practice35.py",
     "problem": "Grading Students",
-    "problemKey": "src:hackerrank.com/challenges/grading/problem",
+    "problemKey": "src:hackerrank.com/challenges/grading",
     "source": "https://www.hackerrank.com/challenges/grading/problem",
     "platform": "HackerRank",
     "difficulty": "Easy",
@@ -6184,14 +5847,15 @@
     "lines": 26,
     "hasTest": true,
     "testPath": "tests/python/test_practice35.py",
-    "path": "solutions/python/practice35.py"
+    "path": "solutions/python/practice35.py",
+    "improvements": []
   },
   {
     "name": "practice350",
     "language": "python",
     "filename": "practice350.py",
     "problem": "Rotate Array",
-    "problemKey": "src:geeksforgeeks.org/problems/rotate-array-by-n-elements-1587115621/1",
+    "problemKey": "src:geeksforgeeks.org/problems/rotate-array-by-n-elements-1587115621",
     "source": "https://www.geeksforgeeks.org/problems/rotate-array-by-n-elements-1587115621/1",
     "platform": "GeeksforGeeks",
     "difficulty": "Medium",
@@ -6203,14 +5867,15 @@
     "lines": 14,
     "hasTest": true,
     "testPath": "tests/python/test_practice350.py",
-    "path": "solutions/python/practice350.py"
+    "path": "solutions/python/practice350.py",
+    "improvements": []
   },
   {
     "name": "practice351",
     "language": "python",
     "filename": "practice351.py",
     "problem": "Smallest Positive Missing",
-    "problemKey": "src:geeksforgeeks.org/problems/missing-number-in-array1416/1",
+    "problemKey": "src:geeksforgeeks.org/problems/missing-number-in-array1416",
     "source": "https://www.geeksforgeeks.org/problems/missing-number-in-array1416/1",
     "platform": "GeeksforGeeks",
     "difficulty": "Easy",
@@ -6222,14 +5887,15 @@
     "lines": 18,
     "hasTest": true,
     "testPath": "tests/python/test_practice351.py",
-    "path": "solutions/python/practice351.py"
+    "path": "solutions/python/practice351.py",
+    "improvements": []
   },
   {
     "name": "practice352",
     "language": "python",
     "filename": "practice352.py",
     "problem": "Row with Max 1s",
-    "problemKey": "src:geeksforgeeks.org/problems/row-with-max-1s0023/1",
+    "problemKey": "src:geeksforgeeks.org/problems/row-with-max-1s0023",
     "source": "https://www.geeksforgeeks.org/problems/row-with-max-1s0023/1",
     "platform": "GeeksforGeeks",
     "difficulty": "Medium",
@@ -6241,14 +5907,15 @@
     "lines": 21,
     "hasTest": true,
     "testPath": "tests/python/test_practice352.py",
-    "path": "solutions/python/practice352.py"
+    "path": "solutions/python/practice352.py",
+    "improvements": []
   },
   {
     "name": "practice353",
     "language": "python",
     "filename": "practice353.py",
     "problem": "Longest Palindrome in a String",
-    "problemKey": "src:geeksforgeeks.org/problems/longest-palindrome-in-a-string3411/1",
+    "problemKey": "src:geeksforgeeks.org/problems/longest-palindrome-in-a-string3411",
     "source": "https://www.geeksforgeeks.org/problems/longest-palindrome-in-a-string3411/1",
     "platform": "GeeksforGeeks",
     "difficulty": "Medium",
@@ -6261,14 +5928,15 @@
     "lines": 48,
     "hasTest": true,
     "testPath": "tests/python/test_practice353.py",
-    "path": "solutions/python/practice353.py"
+    "path": "solutions/python/practice353.py",
+    "improvements": []
   },
   {
     "name": "practice354",
     "language": "python",
     "filename": "practice354.py",
     "problem": "Implement Atoi",
-    "problemKey": "src:geeksforgeeks.org/problems/implement-atoi/1",
+    "problemKey": "src:geeksforgeeks.org/problems/implement-atoi",
     "source": "https://www.geeksforgeeks.org/problems/implement-atoi/1",
     "platform": "GeeksforGeeks",
     "difficulty": "Medium",
@@ -6280,7 +5948,8 @@
     "lines": 28,
     "hasTest": true,
     "testPath": "tests/python/test_practice354.py",
-    "path": "solutions/python/practice354.py"
+    "path": "solutions/python/practice354.py",
+    "improvements": []
   },
   {
     "name": "practice355",
@@ -6300,14 +5969,15 @@
     "lines": 12,
     "hasTest": true,
     "testPath": "tests/python/test_practice355.py",
-    "path": "solutions/python/practice355.py"
+    "path": "solutions/python/practice355.py",
+    "improvements": []
   },
   {
     "name": "practice356",
     "language": "python",
     "filename": "practice356.py",
     "problem": "Minimum Distances",
-    "problemKey": "src:hackerrank.com/challenges/minimum-distances/problem",
+    "problemKey": "src:hackerrank.com/challenges/minimum-distances",
     "source": "https://www.hackerrank.com/challenges/minimum-distances/problem",
     "platform": "HackerRank",
     "difficulty": "Easy",
@@ -6319,14 +5989,15 @@
     "lines": 25,
     "hasTest": true,
     "testPath": "tests/python/test_practice356.py",
-    "path": "solutions/python/practice356.py"
+    "path": "solutions/python/practice356.py",
+    "improvements": []
   },
   {
     "name": "practice357",
     "language": "python",
     "filename": "practice357.py",
     "problem": "Fair Rations",
-    "problemKey": "src:hackerrank.com/challenges/fair-rations/problem",
+    "problemKey": "src:hackerrank.com/challenges/fair-rations",
     "source": "https://www.hackerrank.com/challenges/fair-rations/problem",
     "platform": "HackerRank",
     "difficulty": "Easy",
@@ -6338,14 +6009,15 @@
     "lines": 24,
     "hasTest": true,
     "testPath": "tests/python/test_practice357.py",
-    "path": "solutions/python/practice357.py"
+    "path": "solutions/python/practice357.py",
+    "improvements": []
   },
   {
     "name": "practice358",
     "language": "python",
     "filename": "practice358.py",
     "problem": "ACM ICPC Team",
-    "problemKey": "src:hackerrank.com/challenges/acm-icpc-team/problem",
+    "problemKey": "src:hackerrank.com/challenges/acm-icpc-team",
     "source": "https://www.hackerrank.com/challenges/acm-icpc-team/problem",
     "platform": "HackerRank",
     "difficulty": "Easy",
@@ -6357,14 +6029,15 @@
     "lines": 25,
     "hasTest": true,
     "testPath": "tests/python/test_practice358.py",
-    "path": "solutions/python/practice358.py"
+    "path": "solutions/python/practice358.py",
+    "improvements": []
   },
   {
     "name": "practice359",
     "language": "python",
     "filename": "practice359.py",
     "problem": "Two Characters",
-    "problemKey": "src:hackerrank.com/challenges/two-characters/problem",
+    "problemKey": "src:hackerrank.com/challenges/two-characters",
     "source": "https://www.hackerrank.com/challenges/two-characters/problem",
     "platform": "HackerRank",
     "difficulty": "Easy",
@@ -6376,7 +6049,8 @@
     "lines": 26,
     "hasTest": true,
     "testPath": "tests/python/test_practice359.py",
-    "path": "solutions/python/practice359.py"
+    "path": "solutions/python/practice359.py",
+    "improvements": []
   },
   {
     "name": "practice36",
@@ -6396,14 +6070,15 @@
     "lines": 39,
     "hasTest": true,
     "testPath": "tests/python/test_practice36.py",
-    "path": "solutions/python/practice36.py"
+    "path": "solutions/python/practice36.py",
+    "improvements": []
   },
   {
     "name": "practice360",
     "language": "python",
     "filename": "practice360.py",
     "problem": "Alternating Characters",
-    "problemKey": "src:hackerrank.com/challenges/alternating-characters/problem",
+    "problemKey": "src:hackerrank.com/challenges/alternating-characters",
     "source": "https://www.hackerrank.com/challenges/alternating-characters/problem",
     "platform": "HackerRank",
     "difficulty": "Easy",
@@ -6415,7 +6090,8 @@
     "lines": 18,
     "hasTest": true,
     "testPath": "tests/python/test_practice360.py",
-    "path": "solutions/python/practice360.py"
+    "path": "solutions/python/practice360.py",
+    "improvements": []
   },
   {
     "name": "practice361",
@@ -6435,7 +6111,8 @@
     "lines": 40,
     "hasTest": true,
     "testPath": "tests/python/test_practice361.py",
-    "path": "solutions/python/practice361.py"
+    "path": "solutions/python/practice361.py",
+    "improvements": []
   },
   {
     "name": "practice362",
@@ -6454,7 +6131,8 @@
     "lines": 80,
     "hasTest": true,
     "testPath": "tests/python/test_practice362.py",
-    "path": "solutions/python/practice362.py"
+    "path": "solutions/python/practice362.py",
+    "improvements": []
   },
   {
     "name": "practice363",
@@ -6473,26 +6151,8 @@
     "lines": 14,
     "hasTest": true,
     "testPath": "tests/python/test_practice363.py",
-    "path": "solutions/python/practice363.py"
-  },
-  {
-    "name": "practice364",
-    "language": "python",
-    "filename": "practice364.py",
-    "problem": "Valid Number",
-    "problemKey": "src:leetcode.com/problems/valid-number",
-    "source": "https://leetcode.com/problems/valid-number/",
-    "platform": "LeetCode",
-    "difficulty": "Hard",
-    "difficultyLabel": "Hard",
-    "topics": [
-      "Math"
-    ],
-    "note": "",
-    "lines": 18,
-    "hasTest": true,
-    "testPath": "tests/python/test_practice364.py",
-    "path": "solutions/python/practice364.py"
+    "path": "solutions/python/practice363.py",
+    "improvements": []
   },
   {
     "name": "practice365",
@@ -6511,7 +6171,8 @@
     "lines": 49,
     "hasTest": true,
     "testPath": "tests/python/test_practice365.py",
-    "path": "solutions/python/practice365.py"
+    "path": "solutions/python/practice365.py",
+    "improvements": []
   },
   {
     "name": "practice366",
@@ -6530,7 +6191,8 @@
     "lines": 14,
     "hasTest": true,
     "testPath": "tests/python/test_practice366.py",
-    "path": "solutions/python/practice366.py"
+    "path": "solutions/python/practice366.py",
+    "improvements": []
   },
   {
     "name": "practice367",
@@ -6549,14 +6211,15 @@
     "lines": 25,
     "hasTest": true,
     "testPath": "tests/python/test_practice367.py",
-    "path": "solutions/python/practice367.py"
+    "path": "solutions/python/practice367.py",
+    "improvements": []
   },
   {
     "name": "practice368",
     "language": "python",
     "filename": "practice368.py",
     "problem": "Peak Element",
-    "problemKey": "src:geeksforgeeks.org/problems/peak-element/1",
+    "problemKey": "src:geeksforgeeks.org/problems/peak-element",
     "source": "https://www.geeksforgeeks.org/problems/peak-element/1",
     "platform": "GeeksforGeeks",
     "difficulty": "Medium",
@@ -6568,14 +6231,15 @@
     "lines": 26,
     "hasTest": true,
     "testPath": "tests/python/test_practice368.py",
-    "path": "solutions/python/practice368.py"
+    "path": "solutions/python/practice368.py",
+    "improvements": []
   },
   {
     "name": "practice369",
     "language": "python",
     "filename": "practice369.py",
     "problem": "Two Sum - Pair with Given Sum",
-    "problemKey": "src:geeksforgeeks.org/problems/key-pair5616/1",
+    "problemKey": "src:geeksforgeeks.org/problems/key-pair5616",
     "source": "https://www.geeksforgeeks.org/problems/key-pair5616/1",
     "platform": "GeeksforGeeks",
     "difficulty": "Easy",
@@ -6589,7 +6253,8 @@
     "lines": 27,
     "hasTest": true,
     "testPath": "tests/python/test_practice369.py",
-    "path": "solutions/python/practice369.py"
+    "path": "solutions/python/practice369.py",
+    "improvements": []
   },
   {
     "name": "practice37",
@@ -6609,7 +6274,8 @@
     "lines": 124,
     "hasTest": true,
     "testPath": "tests/python/test_practice37.py",
-    "path": "solutions/python/practice37.py"
+    "path": "solutions/python/practice37.py",
+    "improvements": []
   },
   {
     "name": "practice370",
@@ -6629,14 +6295,15 @@
     "lines": 36,
     "hasTest": true,
     "testPath": "tests/python/test_practice370.py",
-    "path": "solutions/python/practice370.py"
+    "path": "solutions/python/practice370.py",
+    "improvements": []
   },
   {
     "name": "practice371",
     "language": "python",
     "filename": "practice371.py",
     "problem": "Power of 2",
-    "problemKey": "src:geeksforgeeks.org/problems/power-of-2-1587115620/1",
+    "problemKey": "src:geeksforgeeks.org/problems/power-of-2-1587115620",
     "source": "https://www.geeksforgeeks.org/problems/power-of-2-1587115620/1",
     "platform": "GeeksforGeeks",
     "difficulty": "Easy",
@@ -6648,14 +6315,15 @@
     "lines": 12,
     "hasTest": true,
     "testPath": "tests/python/test_practice371.py",
-    "path": "solutions/python/practice371.py"
+    "path": "solutions/python/practice371.py",
+    "improvements": []
   },
   {
     "name": "practice372",
     "language": "python",
     "filename": "practice372.py",
     "problem": "Square Root",
-    "problemKey": "src:geeksforgeeks.org/problems/square-root/1",
+    "problemKey": "src:geeksforgeeks.org/problems/square-root",
     "source": "https://www.geeksforgeeks.org/problems/square-root/1",
     "platform": "GeeksforGeeks",
     "difficulty": "Easy",
@@ -6667,14 +6335,15 @@
     "lines": 16,
     "hasTest": true,
     "testPath": "tests/python/test_practice372.py",
-    "path": "solutions/python/practice372.py"
+    "path": "solutions/python/practice372.py",
+    "improvements": []
   },
   {
     "name": "practice373",
     "language": "python",
     "filename": "practice373.py",
     "problem": "Rotate Array by One",
-    "problemKey": "src:geeksforgeeks.org/problems/cyclically-rotate-an-array-by-one2614/1",
+    "problemKey": "src:geeksforgeeks.org/problems/cyclically-rotate-an-array-by-one2614",
     "source": "https://www.geeksforgeeks.org/problems/cyclically-rotate-an-array-by-one2614/1",
     "platform": "GeeksforGeeks",
     "difficulty": "Easy",
@@ -6686,7 +6355,8 @@
     "lines": 17,
     "hasTest": true,
     "testPath": "tests/python/test_practice373.py",
-    "path": "solutions/python/practice373.py"
+    "path": "solutions/python/practice373.py",
+    "improvements": []
   },
   {
     "name": "practice374",
@@ -6705,7 +6375,8 @@
     "lines": 11,
     "hasTest": true,
     "testPath": "tests/python/test_practice374.py",
-    "path": "solutions/python/practice374.py"
+    "path": "solutions/python/practice374.py",
+    "improvements": []
   },
   {
     "name": "practice375",
@@ -6724,7 +6395,8 @@
     "lines": 22,
     "hasTest": true,
     "testPath": "tests/python/test_practice375.py",
-    "path": "solutions/python/practice375.py"
+    "path": "solutions/python/practice375.py",
+    "improvements": []
   },
   {
     "name": "practice376",
@@ -6744,26 +6416,8 @@
     "lines": 8,
     "hasTest": true,
     "testPath": "tests/python/test_practice376.py",
-    "path": "solutions/python/practice376.py"
-  },
-  {
-    "name": "practice377",
-    "language": "python",
-    "filename": "practice377.py",
-    "problem": "Rotate List",
-    "problemKey": "src:leetcode.com/problems/rotate-list",
-    "source": "https://leetcode.com/problems/rotate-list/",
-    "platform": "LeetCode",
-    "difficulty": "Medium",
-    "difficultyLabel": "Medium",
-    "topics": [
-      "Linked Lists"
-    ],
-    "note": "",
-    "lines": 48,
-    "hasTest": true,
-    "testPath": "tests/python/test_practice377.py",
-    "path": "solutions/python/practice377.py"
+    "path": "solutions/python/practice376.py",
+    "improvements": []
   },
   {
     "name": "practice378",
@@ -6782,7 +6436,8 @@
     "lines": 18,
     "hasTest": true,
     "testPath": "tests/python/test_practice378.py",
-    "path": "solutions/python/practice378.py"
+    "path": "solutions/python/practice378.py",
+    "improvements": []
   },
   {
     "name": "practice379",
@@ -6802,7 +6457,8 @@
     "lines": 41,
     "hasTest": true,
     "testPath": "tests/python/test_practice379.py",
-    "path": "solutions/python/practice379.py"
+    "path": "solutions/python/practice379.py",
+    "improvements": []
   },
   {
     "name": "practice38",
@@ -6821,7 +6477,8 @@
     "lines": 83,
     "hasTest": true,
     "testPath": "tests/python/test_practice38.py",
-    "path": "solutions/python/practice38.py"
+    "path": "solutions/python/practice38.py",
+    "improvements": []
   },
   {
     "name": "practice380",
@@ -6841,7 +6498,8 @@
     "lines": 8,
     "hasTest": true,
     "testPath": "tests/python/test_practice380.py",
-    "path": "solutions/python/practice380.py"
+    "path": "solutions/python/practice380.py",
+    "improvements": []
   },
   {
     "name": "practice381",
@@ -6860,14 +6518,15 @@
     "lines": 32,
     "hasTest": true,
     "testPath": "tests/python/test_practice381.py",
-    "path": "solutions/python/practice381.py"
+    "path": "solutions/python/practice381.py",
+    "improvements": []
   },
   {
     "name": "practice382",
     "language": "python",
     "filename": "practice382.py",
     "problem": "CamelCase",
-    "problemKey": "src:hackerrank.com/challenges/camelcase/problem",
+    "problemKey": "src:hackerrank.com/challenges/camelcase",
     "source": "https://www.hackerrank.com/challenges/camelcase/problem",
     "platform": "HackerRank",
     "difficulty": "Easy",
@@ -6880,14 +6539,15 @@
     "lines": 12,
     "hasTest": true,
     "testPath": "tests/python/test_practice382.py",
-    "path": "solutions/python/practice382.py"
+    "path": "solutions/python/practice382.py",
+    "improvements": []
   },
   {
     "name": "practice383",
     "language": "python",
     "filename": "practice383.py",
     "problem": "Running Time of Algorithms",
-    "problemKey": "src:hackerrank.com/challenges/runningtime/problem",
+    "problemKey": "src:hackerrank.com/challenges/runningtime",
     "source": "https://www.hackerrank.com/challenges/runningtime/problem",
     "platform": "HackerRank",
     "difficulty": "Easy",
@@ -6899,14 +6559,15 @@
     "lines": 22,
     "hasTest": true,
     "testPath": "tests/python/test_practice383.py",
-    "path": "solutions/python/practice383.py"
+    "path": "solutions/python/practice383.py",
+    "improvements": []
   },
   {
     "name": "practice384",
     "language": "python",
     "filename": "practice384.py",
     "problem": "Counting Sort 1",
-    "problemKey": "src:hackerrank.com/challenges/countingsort1/problem",
+    "problemKey": "src:hackerrank.com/challenges/countingsort1",
     "source": "https://www.hackerrank.com/challenges/countingsort1/problem",
     "platform": "HackerRank",
     "difficulty": "Easy",
@@ -6920,7 +6581,8 @@
     "lines": 36,
     "hasTest": true,
     "testPath": "tests/python/test_practice384.py",
-    "path": "solutions/python/practice384.py"
+    "path": "solutions/python/practice384.py",
+    "improvements": []
   },
   {
     "name": "practice385",
@@ -6939,7 +6601,8 @@
     "lines": 20,
     "hasTest": true,
     "testPath": "tests/python/test_practice385.py",
-    "path": "solutions/python/practice385.py"
+    "path": "solutions/python/practice385.py",
+    "improvements": []
   },
   {
     "name": "practice386",
@@ -6959,7 +6622,8 @@
     "lines": 10,
     "hasTest": true,
     "testPath": "tests/python/test_practice386.py",
-    "path": "solutions/python/practice386.py"
+    "path": "solutions/python/practice386.py",
+    "improvements": []
   },
   {
     "name": "practice387",
@@ -6978,7 +6642,8 @@
     "lines": 24,
     "hasTest": true,
     "testPath": "tests/python/test_practice387.py",
-    "path": "solutions/python/practice387.py"
+    "path": "solutions/python/practice387.py",
+    "improvements": []
   },
   {
     "name": "practice388",
@@ -6998,7 +6663,8 @@
     "lines": 23,
     "hasTest": true,
     "testPath": "tests/python/test_practice388.py",
-    "path": "solutions/python/practice388.py"
+    "path": "solutions/python/practice388.py",
+    "improvements": []
   },
   {
     "name": "practice389",
@@ -7019,26 +6685,8 @@
     "lines": 29,
     "hasTest": true,
     "testPath": "tests/python/test_practice389.py",
-    "path": "solutions/python/practice389.py"
-  },
-  {
-    "name": "practice39",
-    "language": "python",
-    "filename": "practice39.py",
-    "problem": "Better Days",
-    "problemKey": "src:leetcode.com/problems/daily-temperatures",
-    "source": "https://leetcode.com/problems/daily-temperatures/",
-    "platform": "LeetCode",
-    "difficulty": "Medium",
-    "difficultyLabel": "Medium",
-    "topics": [
-      "General"
-    ],
-    "note": "Solves the Better Days problem Description: Given an array representing temperatures for n days, for each day find how many days you have to wait until a warmer temperature. If there is no future day for which this is possible, put 0 instead. This is similar to the \"Daily Temperatures\" problem.",
-    "lines": 66,
-    "hasTest": true,
-    "testPath": "tests/python/test_practice39.py",
-    "path": "solutions/python/practice39.py"
+    "path": "solutions/python/practice389.py",
+    "improvements": []
   },
   {
     "name": "practice390",
@@ -7057,7 +6705,8 @@
     "lines": 10,
     "hasTest": true,
     "testPath": "tests/python/test_practice390.py",
-    "path": "solutions/python/practice390.py"
+    "path": "solutions/python/practice390.py",
+    "improvements": []
   },
   {
     "name": "practice391",
@@ -7076,7 +6725,8 @@
     "lines": 18,
     "hasTest": true,
     "testPath": "tests/python/test_practice391.py",
-    "path": "solutions/python/practice391.py"
+    "path": "solutions/python/practice391.py",
+    "improvements": []
   },
   {
     "name": "practice392",
@@ -7095,7 +6745,8 @@
     "lines": 21,
     "hasTest": true,
     "testPath": "tests/python/test_practice392.py",
-    "path": "solutions/python/practice392.py"
+    "path": "solutions/python/practice392.py",
+    "improvements": []
   },
   {
     "name": "practice393",
@@ -7114,7 +6765,8 @@
     "lines": 33,
     "hasTest": true,
     "testPath": "tests/python/test_practice393.py",
-    "path": "solutions/python/practice393.py"
+    "path": "solutions/python/practice393.py",
+    "improvements": []
   },
   {
     "name": "practice394",
@@ -7133,7 +6785,8 @@
     "lines": 27,
     "hasTest": true,
     "testPath": "tests/python/test_practice394.py",
-    "path": "solutions/python/practice394.py"
+    "path": "solutions/python/practice394.py",
+    "improvements": []
   },
   {
     "name": "practice395",
@@ -7152,7 +6805,8 @@
     "lines": 14,
     "hasTest": true,
     "testPath": "tests/python/test_practice395.py",
-    "path": "solutions/python/practice395.py"
+    "path": "solutions/python/practice395.py",
+    "improvements": []
   },
   {
     "name": "practice396",
@@ -7171,7 +6825,8 @@
     "lines": 12,
     "hasTest": true,
     "testPath": "tests/python/test_practice396.py",
-    "path": "solutions/python/practice396.py"
+    "path": "solutions/python/practice396.py",
+    "improvements": []
   },
   {
     "name": "practice397",
@@ -7191,26 +6846,8 @@
     "lines": 33,
     "hasTest": true,
     "testPath": "tests/python/test_practice397.py",
-    "path": "solutions/python/practice397.py"
-  },
-  {
-    "name": "practice398",
-    "language": "python",
-    "filename": "practice398.py",
-    "problem": "Integer to Roman",
-    "problemKey": "src:leetcode.com/problems/integer-to-roman",
-    "source": "https://leetcode.com/problems/integer-to-roman/",
-    "platform": "LeetCode",
-    "difficulty": "Medium",
-    "difficultyLabel": "Medium",
-    "topics": [
-      "Strings"
-    ],
-    "note": "",
-    "lines": 27,
-    "hasTest": true,
-    "testPath": "tests/python/test_practice398.py",
-    "path": "solutions/python/practice398.py"
+    "path": "solutions/python/practice397.py",
+    "improvements": []
   },
   {
     "name": "practice399",
@@ -7231,7 +6868,8 @@
     "lines": 16,
     "hasTest": true,
     "testPath": "tests/python/test_practice399.py",
-    "path": "solutions/python/practice399.py"
+    "path": "solutions/python/practice399.py",
+    "improvements": []
   },
   {
     "name": "practice4",
@@ -7246,11 +6884,12 @@
     "topics": [
       "Strings"
     ],
-    "note": "Solves the Count Capital Letters in String problem",
+    "note": "",
     "lines": 29,
     "hasTest": true,
     "testPath": "tests/python/test_practice4.py",
-    "path": "solutions/python/practice4.py"
+    "path": "solutions/python/practice4.py",
+    "improvements": []
   },
   {
     "name": "practice40",
@@ -7270,7 +6909,8 @@
     "lines": 27,
     "hasTest": true,
     "testPath": "tests/python/test_practice40.py",
-    "path": "solutions/python/practice40.py"
+    "path": "solutions/python/practice40.py",
+    "improvements": []
   },
   {
     "name": "practice400",
@@ -7289,7 +6929,8 @@
     "lines": 25,
     "hasTest": true,
     "testPath": "tests/python/test_practice400.py",
-    "path": "solutions/python/practice400.py"
+    "path": "solutions/python/practice400.py",
+    "improvements": []
   },
   {
     "name": "practice401",
@@ -7308,7 +6949,8 @@
     "lines": 11,
     "hasTest": true,
     "testPath": "tests/python/test_practice401.py",
-    "path": "solutions/python/practice401.py"
+    "path": "solutions/python/practice401.py",
+    "improvements": []
   },
   {
     "name": "practice402",
@@ -7327,7 +6969,8 @@
     "lines": 12,
     "hasTest": true,
     "testPath": "tests/python/test_practice402.py",
-    "path": "solutions/python/practice402.py"
+    "path": "solutions/python/practice402.py",
+    "improvements": []
   },
   {
     "name": "practice403",
@@ -7347,7 +6990,8 @@
     "lines": 21,
     "hasTest": true,
     "testPath": "tests/python/test_practice403.py",
-    "path": "solutions/python/practice403.py"
+    "path": "solutions/python/practice403.py",
+    "improvements": []
   },
   {
     "name": "practice404",
@@ -7366,7 +7010,8 @@
     "lines": 37,
     "hasTest": true,
     "testPath": "tests/python/test_practice404.py",
-    "path": "solutions/python/practice404.py"
+    "path": "solutions/python/practice404.py",
+    "improvements": []
   },
   {
     "name": "practice405",
@@ -7379,62 +7024,22 @@
     "difficulty": "Easy",
     "difficultyLabel": "Easy",
     "topics": [
-      "Graph Traversal",
-      "Breadth-First Search (BFS)"
+      "Graphs",
+      "BFS"
     ],
     "note": "",
     "lines": 37,
     "hasTest": true,
     "testPath": "tests/python/test_practice405.py",
-    "path": "solutions/python/practice405.py"
-  },
-  {
-    "name": "practice406",
-    "language": "python",
-    "filename": "practice406.py",
-    "problem": "Longest Subarray with Sum K",
-    "problemKey": "title:longest subarray with sum k",
-    "source": "",
-    "platform": "Unspecified",
-    "difficulty": "Unspecified",
-    "difficultyLabel": "",
-    "topics": [
-      "Sliding Window",
-      "Arrays",
-      "Math"
-    ],
-    "note": "Finds longest subarray with sum equal to target k",
-    "lines": 13,
-    "hasTest": true,
-    "testPath": "tests/python/test_practice406.py",
-    "path": "solutions/python/practice406.py"
-  },
-  {
-    "name": "practice407",
-    "language": "python",
-    "filename": "practice407.py",
-    "problem": "Word Ladder",
-    "problemKey": "src:leetcode.com/problems/word-ladder",
-    "source": "https://leetcode.com/problems/word-ladder/",
-    "platform": "LeetCode",
-    "difficulty": "Hard",
-    "difficultyLabel": "Hard",
-    "topics": [
-      "Graphs",
-      "Strings"
-    ],
-    "note": "",
-    "lines": 42,
-    "hasTest": true,
-    "testPath": "tests/python/test_practice407.py",
-    "path": "solutions/python/practice407.py"
+    "path": "solutions/python/practice405.py",
+    "improvements": []
   },
   {
     "name": "practice408",
     "language": "python",
     "filename": "practice408.py",
     "problem": "Count Triplets",
-    "problemKey": "src:hackerrank.com/challenges/count-triplets-1/problem",
+    "problemKey": "src:hackerrank.com/challenges/count-triplets-1",
     "source": "https://www.hackerrank.com/challenges/count-triplets-1/problem",
     "platform": "HackerRank",
     "difficulty": "Medium",
@@ -7446,7 +7051,8 @@
     "lines": 27,
     "hasTest": true,
     "testPath": "tests/python/test_practice408.py",
-    "path": "solutions/python/practice408.py"
+    "path": "solutions/python/practice408.py",
+    "improvements": []
   },
   {
     "name": "practice409",
@@ -7465,7 +7071,8 @@
     "lines": 19,
     "hasTest": true,
     "testPath": "tests/python/test_practice409.py",
-    "path": "solutions/python/practice409.py"
+    "path": "solutions/python/practice409.py",
+    "improvements": []
   },
   {
     "name": "practice41",
@@ -7484,7 +7091,8 @@
     "lines": 56,
     "hasTest": true,
     "testPath": "tests/python/test_practice41.py",
-    "path": "solutions/python/practice41.py"
+    "path": "solutions/python/practice41.py",
+    "improvements": []
   },
   {
     "name": "practice410",
@@ -7503,7 +7111,8 @@
     "lines": 13,
     "hasTest": true,
     "testPath": "tests/python/test_practice410.py",
-    "path": "solutions/python/practice410.py"
+    "path": "solutions/python/practice410.py",
+    "improvements": []
   },
   {
     "name": "practice411",
@@ -7523,7 +7132,8 @@
     "lines": 15,
     "hasTest": true,
     "testPath": "tests/python/test_practice411.py",
-    "path": "solutions/python/practice411.py"
+    "path": "solutions/python/practice411.py",
+    "improvements": []
   },
   {
     "name": "practice412",
@@ -7542,7 +7152,8 @@
     "lines": 32,
     "hasTest": true,
     "testPath": "tests/python/test_practice412.py",
-    "path": "solutions/python/practice412.py"
+    "path": "solutions/python/practice412.py",
+    "improvements": []
   },
   {
     "name": "practice413",
@@ -7561,7 +7172,8 @@
     "lines": 27,
     "hasTest": true,
     "testPath": "tests/python/test_practice413.py",
-    "path": "solutions/python/practice413.py"
+    "path": "solutions/python/practice413.py",
+    "improvements": []
   },
   {
     "name": "practice414",
@@ -7580,7 +7192,8 @@
     "lines": 31,
     "hasTest": true,
     "testPath": "tests/python/test_practice414.py",
-    "path": "solutions/python/practice414.py"
+    "path": "solutions/python/practice414.py",
+    "improvements": []
   },
   {
     "name": "practice415",
@@ -7600,14 +7213,15 @@
     "lines": 18,
     "hasTest": true,
     "testPath": "tests/python/test_practice415.py",
-    "path": "solutions/python/practice415.py"
+    "path": "solutions/python/practice415.py",
+    "improvements": []
   },
   {
     "name": "practice416",
     "language": "python",
     "filename": "practice416.py",
     "problem": "Second Largest Distinct Number",
-    "problemKey": "src:hackerrank.com/challenges/find-second-maximum-number-in-a-list/problem",
+    "problemKey": "src:hackerrank.com/challenges/find-second-maximum-number-in-a-list",
     "source": "https://www.hackerrank.com/challenges/find-second-maximum-number-in-a-list/problem",
     "platform": "HackerRank",
     "difficulty": "Easy",
@@ -7619,7 +7233,8 @@
     "lines": 13,
     "hasTest": true,
     "testPath": "tests/python/test_practice416.py",
-    "path": "solutions/python/practice416.py"
+    "path": "solutions/python/practice416.py",
+    "improvements": []
   },
   {
     "name": "practice417",
@@ -7639,7 +7254,8 @@
     "lines": 24,
     "hasTest": true,
     "testPath": "tests/python/test_practice417.py",
-    "path": "solutions/python/practice417.py"
+    "path": "solutions/python/practice417.py",
+    "improvements": []
   },
   {
     "name": "practice418",
@@ -7658,7 +7274,8 @@
     "lines": 20,
     "hasTest": true,
     "testPath": "tests/python/test_practice418.py",
-    "path": "solutions/python/practice418.py"
+    "path": "solutions/python/practice418.py",
+    "improvements": []
   },
   {
     "name": "practice419",
@@ -7677,7 +7294,8 @@
     "lines": 17,
     "hasTest": true,
     "testPath": "tests/python/test_practice419.py",
-    "path": "solutions/python/practice419.py"
+    "path": "solutions/python/practice419.py",
+    "improvements": []
   },
   {
     "name": "practice42",
@@ -7696,7 +7314,8 @@
     "lines": 24,
     "hasTest": true,
     "testPath": "tests/python/test_practice42.py",
-    "path": "solutions/python/practice42.py"
+    "path": "solutions/python/practice42.py",
+    "improvements": []
   },
   {
     "name": "practice420",
@@ -7715,7 +7334,8 @@
     "lines": 21,
     "hasTest": true,
     "testPath": "tests/python/test_practice420.py",
-    "path": "solutions/python/practice420.py"
+    "path": "solutions/python/practice420.py",
+    "improvements": []
   },
   {
     "name": "practice421",
@@ -7735,7 +7355,8 @@
     "lines": 45,
     "hasTest": true,
     "testPath": "tests/python/test_practice421.py",
-    "path": "solutions/python/practice421.py"
+    "path": "solutions/python/practice421.py",
+    "improvements": []
   },
   {
     "name": "practice422",
@@ -7754,7 +7375,8 @@
     "lines": 24,
     "hasTest": true,
     "testPath": "tests/python/test_practice422.py",
-    "path": "solutions/python/practice422.py"
+    "path": "solutions/python/practice422.py",
+    "improvements": []
   },
   {
     "name": "practice423",
@@ -7774,7 +7396,8 @@
     "lines": 21,
     "hasTest": true,
     "testPath": "tests/python/test_practice423.py",
-    "path": "solutions/python/practice423.py"
+    "path": "solutions/python/practice423.py",
+    "improvements": []
   },
   {
     "name": "practice424",
@@ -7794,7 +7417,8 @@
     "lines": 25,
     "hasTest": true,
     "testPath": "tests/python/test_practice424.py",
-    "path": "solutions/python/practice424.py"
+    "path": "solutions/python/practice424.py",
+    "improvements": []
   },
   {
     "name": "practice425",
@@ -7814,7 +7438,8 @@
     "lines": 38,
     "hasTest": true,
     "testPath": "tests/python/test_practice425.py",
-    "path": "solutions/python/practice425.py"
+    "path": "solutions/python/practice425.py",
+    "improvements": []
   },
   {
     "name": "practice426",
@@ -7834,7 +7459,8 @@
     "lines": 30,
     "hasTest": true,
     "testPath": "tests/python/test_practice426.py",
-    "path": "solutions/python/practice426.py"
+    "path": "solutions/python/practice426.py",
+    "improvements": []
   },
   {
     "name": "practice427",
@@ -7855,7 +7481,8 @@
     "lines": 50,
     "hasTest": true,
     "testPath": "tests/python/test_practice427.py",
-    "path": "solutions/python/practice427.py"
+    "path": "solutions/python/practice427.py",
+    "improvements": []
   },
   {
     "name": "practice428",
@@ -7875,7 +7502,8 @@
     "lines": 31,
     "hasTest": true,
     "testPath": "tests/python/test_practice428.py",
-    "path": "solutions/python/practice428.py"
+    "path": "solutions/python/practice428.py",
+    "improvements": []
   },
   {
     "name": "practice429",
@@ -7895,33 +7523,15 @@
     "lines": 41,
     "hasTest": true,
     "testPath": "tests/python/test_practice429.py",
-    "path": "solutions/python/practice429.py"
-  },
-  {
-    "name": "practice43",
-    "language": "python",
-    "filename": "practice43.py",
-    "problem": "Character Percentage in String",
-    "problemKey": "src:leetcode.com/problems/percentage-of-letter-in-string",
-    "source": "https://leetcode.com/problems/percentage-of-letter-in-string/",
-    "platform": "LeetCode",
-    "difficulty": "Easy",
-    "difficultyLabel": "Easy",
-    "topics": [
-      "Strings"
-    ],
-    "note": "Solves the Character Percentage in String problem Description: Given a string s and a character c, return the percentage of characters in s that equal c. The percentage is rounded down to the nearest integer.",
-    "lines": 28,
-    "hasTest": true,
-    "testPath": "tests/python/test_practice43.py",
-    "path": "solutions/python/practice43.py"
+    "path": "solutions/python/practice429.py",
+    "improvements": []
   },
   {
     "name": "practice430",
     "language": "python",
     "filename": "practice430.py",
     "problem": "Ice Cream Parlor",
-    "problemKey": "src:hackerrank.com/challenges/icecream-parlor/problem",
+    "problemKey": "src:hackerrank.com/challenges/icecream-parlor",
     "source": "https://www.hackerrank.com/challenges/icecream-parlor/problem",
     "platform": "HackerRank",
     "difficulty": "Easy",
@@ -7934,7 +7544,8 @@
     "lines": 14,
     "hasTest": true,
     "testPath": "tests/python/test_practice430.py",
-    "path": "solutions/python/practice430.py"
+    "path": "solutions/python/practice430.py",
+    "improvements": []
   },
   {
     "name": "practice431",
@@ -7954,7 +7565,8 @@
     "lines": 16,
     "hasTest": true,
     "testPath": "tests/python/test_practice431.py",
-    "path": "solutions/python/practice431.py"
+    "path": "solutions/python/practice431.py",
+    "improvements": []
   },
   {
     "name": "practice432",
@@ -7974,14 +7586,15 @@
     "lines": 14,
     "hasTest": true,
     "testPath": "tests/python/test_practice432.py",
-    "path": "solutions/python/practice432.py"
+    "path": "solutions/python/practice432.py",
+    "improvements": []
   },
   {
     "name": "practice433",
     "language": "python",
     "filename": "practice433.py",
     "problem": "Minimum Number of Jumps",
-    "problemKey": "src:geeksforgeeks.org/problems/minimum-number-of-jumps-1587115620/1",
+    "problemKey": "src:geeksforgeeks.org/problems/minimum-number-of-jumps-1587115620",
     "source": "https://www.geeksforgeeks.org/problems/minimum-number-of-jumps-1587115620/1",
     "platform": "GeeksforGeeks",
     "difficulty": "Medium",
@@ -7994,7 +7607,8 @@
     "lines": 28,
     "hasTest": true,
     "testPath": "tests/python/test_practice433.py",
-    "path": "solutions/python/practice433.py"
+    "path": "solutions/python/practice433.py",
+    "improvements": []
   },
   {
     "name": "practice434",
@@ -8014,7 +7628,8 @@
     "lines": 19,
     "hasTest": true,
     "testPath": "tests/python/test_practice434.py",
-    "path": "solutions/python/practice434.py"
+    "path": "solutions/python/practice434.py",
+    "improvements": []
   },
   {
     "name": "practice435",
@@ -8034,7 +7649,8 @@
     "lines": 38,
     "hasTest": true,
     "testPath": "tests/python/test_practice435.py",
-    "path": "solutions/python/practice435.py"
+    "path": "solutions/python/practice435.py",
+    "improvements": []
   },
   {
     "name": "practice436",
@@ -8054,14 +7670,15 @@
     "lines": 22,
     "hasTest": true,
     "testPath": "tests/python/test_practice436.py",
-    "path": "solutions/python/practice436.py"
+    "path": "solutions/python/practice436.py",
+    "improvements": []
   },
   {
     "name": "practice437",
     "language": "python",
     "filename": "practice437.py",
     "problem": "Common Child",
-    "problemKey": "src:hackerrank.com/challenges/common-child/problem",
+    "problemKey": "src:hackerrank.com/challenges/common-child",
     "source": "https://www.hackerrank.com/challenges/common-child/problem",
     "platform": "HackerRank",
     "difficulty": "Medium",
@@ -8074,7 +7691,8 @@
     "lines": 22,
     "hasTest": true,
     "testPath": "tests/python/test_practice437.py",
-    "path": "solutions/python/practice437.py"
+    "path": "solutions/python/practice437.py",
+    "improvements": []
   },
   {
     "name": "practice438",
@@ -8093,7 +7711,8 @@
     "lines": 12,
     "hasTest": true,
     "testPath": "tests/python/test_practice438.py",
-    "path": "solutions/python/practice438.py"
+    "path": "solutions/python/practice438.py",
+    "improvements": []
   },
   {
     "name": "practice439",
@@ -8113,7 +7732,8 @@
     "lines": 63,
     "hasTest": true,
     "testPath": "tests/python/test_practice439.py",
-    "path": "solutions/python/practice439.py"
+    "path": "solutions/python/practice439.py",
+    "improvements": []
   },
   {
     "name": "practice44",
@@ -8132,14 +7752,15 @@
     "lines": 29,
     "hasTest": true,
     "testPath": "tests/python/test_practice44.py",
-    "path": "solutions/python/practice44.py"
+    "path": "solutions/python/practice44.py",
+    "improvements": []
   },
   {
     "name": "practice440",
     "language": "python",
     "filename": "practice440.py",
     "problem": "Stock Span Problem",
-    "problemKey": "src:geeksforgeeks.org/problems/stock-span-problem-1587115621/1",
+    "problemKey": "src:geeksforgeeks.org/problems/stock-span-problem-1587115621",
     "source": "https://www.geeksforgeeks.org/problems/stock-span-problem-1587115621/1",
     "platform": "GeeksforGeeks",
     "difficulty": "Medium",
@@ -8152,26 +7773,8 @@
     "lines": 27,
     "hasTest": true,
     "testPath": "tests/python/test_practice440.py",
-    "path": "solutions/python/practice440.py"
-  },
-  {
-    "name": "practice45",
-    "language": "python",
-    "filename": "practice45.py",
-    "problem": "Valid Parentheses",
-    "problemKey": "src:leetcode.com/problems/valid-parentheses",
-    "source": "https://leetcode.com/problems/valid-parentheses/",
-    "platform": "LeetCode",
-    "difficulty": "Easy",
-    "difficultyLabel": "Easy",
-    "topics": [
-      "Stack & Queue"
-    ],
-    "note": "Stack; push brackets, pop when a closer matches the top, string is valid if the stack ends empty Complexity: O(n) time, O(n) space",
-    "lines": 32,
-    "hasTest": true,
-    "testPath": "tests/python/test_practice45.py",
-    "path": "solutions/python/practice45.py"
+    "path": "solutions/python/practice440.py",
+    "improvements": []
   },
   {
     "name": "practice46",
@@ -8190,7 +7793,8 @@
     "lines": 17,
     "hasTest": true,
     "testPath": "tests/python/test_practice46.py",
-    "path": "solutions/python/practice46.py"
+    "path": "solutions/python/practice46.py",
+    "improvements": []
   },
   {
     "name": "practice47",
@@ -8209,7 +7813,8 @@
     "lines": 55,
     "hasTest": true,
     "testPath": "tests/python/test_practice47.py",
-    "path": "solutions/python/practice47.py"
+    "path": "solutions/python/practice47.py",
+    "improvements": []
   },
   {
     "name": "practice48",
@@ -8224,11 +7829,12 @@
     "topics": [
       "Strings"
     ],
-    "note": "Solves the String Unscrambling problem Description: Given a scrambled string, unscramble it by taking characters at even indices first (0, 2, 4, ...) and then characters at odd indices in reverse order. This appears to be a custom string manipulation problem.",
+    "note": "",
     "lines": 44,
     "hasTest": true,
     "testPath": "tests/python/test_practice48.py",
-    "path": "solutions/python/practice48.py"
+    "path": "solutions/python/practice48.py",
+    "improvements": []
   },
   {
     "name": "practice49",
@@ -8247,27 +7853,8 @@
     "lines": 37,
     "hasTest": true,
     "testPath": "tests/python/test_practice49.py",
-    "path": "solutions/python/practice49.py"
-  },
-  {
-    "name": "practice5",
-    "language": "python",
-    "filename": "practice5.py",
-    "problem": "Spiral Matrix",
-    "problemKey": "src:leetcode.com/problems/spiral-matrix",
-    "source": "https://leetcode.com/problems/spiral-matrix/",
-    "platform": "LeetCode",
-    "difficulty": "Medium",
-    "difficultyLabel": "Medium",
-    "topics": [
-      "Arrays",
-      "Simulation"
-    ],
-    "note": "Solves the Spiral Matrix problem",
-    "lines": 52,
-    "hasTest": true,
-    "testPath": "tests/python/test_practice5.py",
-    "path": "solutions/python/practice5.py"
+    "path": "solutions/python/practice49.py",
+    "improvements": []
   },
   {
     "name": "practice50",
@@ -8286,7 +7873,8 @@
     "lines": 45,
     "hasTest": true,
     "testPath": "tests/python/test_practice50.py",
-    "path": "solutions/python/practice50.py"
+    "path": "solutions/python/practice50.py",
+    "improvements": []
   },
   {
     "name": "practice51",
@@ -8305,7 +7893,8 @@
     "lines": 55,
     "hasTest": true,
     "testPath": "tests/python/test_practice51.py",
-    "path": "solutions/python/practice51.py"
+    "path": "solutions/python/practice51.py",
+    "improvements": []
   },
   {
     "name": "practice52",
@@ -8325,28 +7914,8 @@
     "lines": 52,
     "hasTest": true,
     "testPath": "tests/python/test_practice52.py",
-    "path": "solutions/python/practice52.py"
-  },
-  {
-    "name": "practice53",
-    "language": "python",
-    "filename": "practice53.py",
-    "problem": "Two Sum",
-    "problemKey": "src:leetcode.com/problems/two-sum",
-    "source": "https://leetcode.com/problems/two-sum/",
-    "platform": "LeetCode",
-    "difficulty": "Easy",
-    "difficultyLabel": "Easy",
-    "topics": [
-      "Two Pointers",
-      "Hash Table",
-      "Math"
-    ],
-    "note": "Solves the Two Sum problem Description: Given an array of integers and a target sum, find two numbers in the array that add up to the target. Return the indices of these two numbers. You may assume that each input has exactly one solution.",
-    "lines": 25,
-    "hasTest": true,
-    "testPath": "tests/python/test_practice53.py",
-    "path": "solutions/python/practice53.py"
+    "path": "solutions/python/practice52.py",
+    "improvements": []
   },
   {
     "name": "practice54",
@@ -8365,7 +7934,8 @@
     "lines": 48,
     "hasTest": true,
     "testPath": "tests/python/test_practice54.py",
-    "path": "solutions/python/practice54.py"
+    "path": "solutions/python/practice54.py",
+    "improvements": []
   },
   {
     "name": "practice55",
@@ -8384,7 +7954,8 @@
     "lines": 31,
     "hasTest": true,
     "testPath": "tests/python/test_practice55.py",
-    "path": "solutions/python/practice55.py"
+    "path": "solutions/python/practice55.py",
+    "improvements": []
   },
   {
     "name": "practice56",
@@ -8403,7 +7974,8 @@
     "lines": 38,
     "hasTest": true,
     "testPath": "tests/python/test_practice56.py",
-    "path": "solutions/python/practice56.py"
+    "path": "solutions/python/practice56.py",
+    "improvements": []
   },
   {
     "name": "practice57",
@@ -8422,7 +7994,8 @@
     "lines": 38,
     "hasTest": true,
     "testPath": "tests/python/test_practice57.py",
-    "path": "solutions/python/practice57.py"
+    "path": "solutions/python/practice57.py",
+    "improvements": []
   },
   {
     "name": "practice58",
@@ -8442,46 +8015,8 @@
     "lines": 52,
     "hasTest": true,
     "testPath": "tests/python/test_practice58.py",
-    "path": "solutions/python/practice58.py"
-  },
-  {
-    "name": "practice59",
-    "language": "python",
-    "filename": "practice59.py",
-    "problem": "Buddy Strings",
-    "problemKey": "src:leetcode.com/problems/buddy-strings",
-    "source": "https://leetcode.com/problems/buddy-strings/",
-    "platform": "LeetCode",
-    "difficulty": "Easy",
-    "difficultyLabel": "Easy",
-    "topics": [
-      "Strings"
-    ],
-    "note": "Solves the Buddy Strings problem Description: Given two strings a and b, return true if you can swap two letters in a so the result is equal to b, and false otherwise. Swapping letters is defined as taking two indices i and j (0-indexed) such that i != j and swapping the characters at a[i] and a[j].",
-    "lines": 26,
-    "hasTest": true,
-    "testPath": "tests/python/test_practice59.py",
-    "path": "solutions/python/practice59.py"
-  },
-  {
-    "name": "practice6",
-    "language": "python",
-    "filename": "practice6.py",
-    "problem": "Jump Game",
-    "problemKey": "src:leetcode.com/problems/jump-game",
-    "source": "https://leetcode.com/problems/jump-game/",
-    "platform": "LeetCode",
-    "difficulty": "Medium",
-    "difficultyLabel": "Medium",
-    "topics": [
-      "Arrays",
-      "Greedy"
-    ],
-    "note": "Solves the Jump Game problem (Time: O(n), Space: O(1))",
-    "lines": 37,
-    "hasTest": true,
-    "testPath": "tests/python/test_practice6.py",
-    "path": "solutions/python/practice6.py"
+    "path": "solutions/python/practice58.py",
+    "improvements": []
   },
   {
     "name": "practice60",
@@ -8500,7 +8035,8 @@
     "lines": 52,
     "hasTest": true,
     "testPath": "tests/python/test_practice60.py",
-    "path": "solutions/python/practice60.py"
+    "path": "solutions/python/practice60.py",
+    "improvements": []
   },
   {
     "name": "practice61",
@@ -8520,7 +8056,8 @@
     "lines": 33,
     "hasTest": true,
     "testPath": "tests/python/test_practice61.py",
-    "path": "solutions/python/practice61.py"
+    "path": "solutions/python/practice61.py",
+    "improvements": []
   },
   {
     "name": "practice62",
@@ -8539,7 +8076,8 @@
     "lines": 33,
     "hasTest": true,
     "testPath": "tests/python/test_practice62.py",
-    "path": "solutions/python/practice62.py"
+    "path": "solutions/python/practice62.py",
+    "improvements": []
   },
   {
     "name": "practice63",
@@ -8558,26 +8096,8 @@
     "lines": 19,
     "hasTest": true,
     "testPath": "tests/python/test_practice63.py",
-    "path": "solutions/python/practice63.py"
-  },
-  {
-    "name": "practice64",
-    "language": "python",
-    "filename": "practice64.py",
-    "problem": "Longest Substring Without Repeating Characters",
-    "problemKey": "src:leetcode.com/problems/longest-substring-without-repeating-characters",
-    "source": "https://leetcode.com/problems/longest-substring-without-repeating-characters/",
-    "platform": "LeetCode",
-    "difficulty": "Medium",
-    "difficultyLabel": "Medium",
-    "topics": [
-      "Sliding Window"
-    ],
-    "note": "Finds length of longest substring without repeating characters using sets",
-    "lines": 31,
-    "hasTest": true,
-    "testPath": "tests/python/test_practice64.py",
-    "path": "solutions/python/practice64.py"
+    "path": "solutions/python/practice63.py",
+    "improvements": []
   },
   {
     "name": "practice65",
@@ -8596,26 +8116,8 @@
     "lines": 32,
     "hasTest": true,
     "testPath": "tests/python/test_practice65.py",
-    "path": "solutions/python/practice65.py"
-  },
-  {
-    "name": "practice66",
-    "language": "python",
-    "filename": "practice66.py",
-    "problem": "Sum of Multiples",
-    "problemKey": "src:leetcode.com/problems/sum-multiples",
-    "source": "https://leetcode.com/problems/sum-multiples/",
-    "platform": "LeetCode",
-    "difficulty": "Easy",
-    "difficultyLabel": "Easy",
-    "topics": [
-      "Math"
-    ],
-    "note": "Solves the Sum of Multiples problem Description: Given a positive integer n, find the sum of all numbers from 1 to n that are multiples of 3, 5, or 7.",
-    "lines": 22,
-    "hasTest": true,
-    "testPath": "tests/python/test_practice66.py",
-    "path": "solutions/python/practice66.py"
+    "path": "solutions/python/practice65.py",
+    "improvements": []
   },
   {
     "name": "practice67",
@@ -8634,7 +8136,8 @@
     "lines": 19,
     "hasTest": true,
     "testPath": "tests/python/test_practice67.py",
-    "path": "solutions/python/practice67.py"
+    "path": "solutions/python/practice67.py",
+    "improvements": []
   },
   {
     "name": "practice68",
@@ -8654,7 +8157,8 @@
     "lines": 30,
     "hasTest": true,
     "testPath": "tests/python/test_practice68.py",
-    "path": "solutions/python/practice68.py"
+    "path": "solutions/python/practice68.py",
+    "improvements": []
   },
   {
     "name": "practice69",
@@ -8673,27 +8177,8 @@
     "lines": 15,
     "hasTest": true,
     "testPath": "tests/python/test_practice69.py",
-    "path": "solutions/python/practice69.py"
-  },
-  {
-    "name": "practice7",
-    "language": "python",
-    "filename": "practice7.py",
-    "problem": "Merge Intervals",
-    "problemKey": "src:leetcode.com/problems/merge-intervals",
-    "source": "https://leetcode.com/problems/merge-intervals/",
-    "platform": "LeetCode",
-    "difficulty": "Medium",
-    "difficultyLabel": "Medium",
-    "topics": [
-      "Arrays",
-      "Sorting"
-    ],
-    "note": "Solves the Merge Intervals problem",
-    "lines": 40,
-    "hasTest": true,
-    "testPath": "tests/python/test_practice7.py",
-    "path": "solutions/python/practice7.py"
+    "path": "solutions/python/practice69.py",
+    "improvements": []
   },
   {
     "name": "practice70",
@@ -8713,46 +8198,8 @@
     "lines": 31,
     "hasTest": true,
     "testPath": "tests/python/test_practice70.py",
-    "path": "solutions/python/practice70.py"
-  },
-  {
-    "name": "practice71",
-    "language": "python",
-    "filename": "practice71.py",
-    "problem": "Valid Parentheses",
-    "problemKey": "src:leetcode.com/problems/valid-parentheses",
-    "source": "https://leetcode.com/problems/valid-parentheses/",
-    "platform": "LeetCode",
-    "difficulty": "Easy",
-    "difficultyLabel": "Easy",
-    "topics": [
-      "Stack & Queue"
-    ],
-    "note": "Validates bracket matching using stack-based mapping",
-    "lines": 41,
-    "hasTest": true,
-    "testPath": "tests/python/test_practice71.py",
-    "path": "solutions/python/practice71.py"
-  },
-  {
-    "name": "practice72",
-    "language": "python",
-    "filename": "practice72.py",
-    "problem": "Clear Digits",
-    "problemKey": "src:leetcode.com/problems/clear-digits",
-    "source": "https://leetcode.com/problems/clear-digits/",
-    "platform": "LeetCode",
-    "difficulty": "Easy",
-    "difficultyLabel": "Easy",
-    "topics": [
-      "Strings",
-      "Math"
-    ],
-    "note": "Removes each digit and the closest remaining non-digit character to its left. Description: Given a string s, remove all digits from the string. When a digit is encountered, remove the character that comes before it as well. This appears to be a custom string manipulation problem.",
-    "lines": 41,
-    "hasTest": true,
-    "testPath": "tests/python/test_practice72.py",
-    "path": "solutions/python/practice72.py"
+    "path": "solutions/python/practice70.py",
+    "improvements": []
   },
   {
     "name": "practice73",
@@ -8771,7 +8218,8 @@
     "lines": 46,
     "hasTest": true,
     "testPath": "tests/python/test_practice73.py",
-    "path": "solutions/python/practice73.py"
+    "path": "solutions/python/practice73.py",
+    "improvements": []
   },
   {
     "name": "practice74",
@@ -8790,7 +8238,8 @@
     "lines": 46,
     "hasTest": true,
     "testPath": "tests/python/test_practice74.py",
-    "path": "solutions/python/practice74.py"
+    "path": "solutions/python/practice74.py",
+    "improvements": []
   },
   {
     "name": "practice75",
@@ -8809,7 +8258,8 @@
     "lines": 34,
     "hasTest": true,
     "testPath": "tests/python/test_practice75.py",
-    "path": "solutions/python/practice75.py"
+    "path": "solutions/python/practice75.py",
+    "improvements": []
   },
   {
     "name": "practice76",
@@ -8828,7 +8278,8 @@
     "lines": 35,
     "hasTest": true,
     "testPath": "tests/python/test_practice76.py",
-    "path": "solutions/python/practice76.py"
+    "path": "solutions/python/practice76.py",
+    "improvements": []
   },
   {
     "name": "practice77",
@@ -8847,7 +8298,8 @@
     "lines": 39,
     "hasTest": true,
     "testPath": "tests/python/test_practice77.py",
-    "path": "solutions/python/practice77.py"
+    "path": "solutions/python/practice77.py",
+    "improvements": []
   },
   {
     "name": "practice78",
@@ -8867,7 +8319,8 @@
     "lines": 30,
     "hasTest": true,
     "testPath": "tests/python/test_practice78.py",
-    "path": "solutions/python/practice78.py"
+    "path": "solutions/python/practice78.py",
+    "improvements": []
   },
   {
     "name": "practice79",
@@ -8886,27 +8339,8 @@
     "lines": 41,
     "hasTest": true,
     "testPath": "tests/python/test_practice79.py",
-    "path": "solutions/python/practice79.py"
-  },
-  {
-    "name": "practice8",
-    "language": "python",
-    "filename": "practice8.py",
-    "problem": "Insert Interval",
-    "problemKey": "src:leetcode.com/problems/insert-interval",
-    "source": "https://leetcode.com/problems/insert-interval/",
-    "platform": "LeetCode",
-    "difficulty": "Medium",
-    "difficultyLabel": "Medium",
-    "topics": [
-      "Arrays",
-      "Intervals"
-    ],
-    "note": "Solves the Insert Interval problem",
-    "lines": 48,
-    "hasTest": true,
-    "testPath": "tests/python/test_practice8.py",
-    "path": "solutions/python/practice8.py"
+    "path": "solutions/python/practice79.py",
+    "improvements": []
   },
   {
     "name": "practice80",
@@ -8925,7 +8359,8 @@
     "lines": 23,
     "hasTest": true,
     "testPath": "tests/python/test_practice80.py",
-    "path": "solutions/python/practice80.py"
+    "path": "solutions/python/practice80.py",
+    "improvements": []
   },
   {
     "name": "practice81",
@@ -8945,7 +8380,8 @@
     "lines": 45,
     "hasTest": true,
     "testPath": "tests/python/test_practice81.py",
-    "path": "solutions/python/practice81.py"
+    "path": "solutions/python/practice81.py",
+    "improvements": []
   },
   {
     "name": "practice82",
@@ -8964,27 +8400,8 @@
     "lines": 37,
     "hasTest": true,
     "testPath": "tests/python/test_practice82.py",
-    "path": "solutions/python/practice82.py"
-  },
-  {
-    "name": "practice83",
-    "language": "python",
-    "filename": "practice83.py",
-    "problem": "Count Numbers with Even Number of Digits",
-    "problemKey": "src:leetcode.com/problems/find-numbers-with-even-number-of-digits",
-    "source": "https://leetcode.com/problems/find-numbers-with-even-number-of-digits/",
-    "platform": "LeetCode",
-    "difficulty": "Easy",
-    "difficultyLabel": "Easy",
-    "topics": [
-      "Strings",
-      "Math"
-    ],
-    "note": "Solves the Count Numbers with Even Number of Digits problem Description: Given a list of numbers, count how many of them have an even number of digits. A number has an even number of digits if the count of its digits is divisible by 2.",
-    "lines": 54,
-    "hasTest": true,
-    "testPath": "tests/python/test_practice83.py",
-    "path": "solutions/python/practice83.py"
+    "path": "solutions/python/practice82.py",
+    "improvements": []
   },
   {
     "name": "practice84",
@@ -9003,83 +8420,8 @@
     "lines": 74,
     "hasTest": true,
     "testPath": "tests/python/test_practice84.py",
-    "path": "solutions/python/practice84.py"
-  },
-  {
-    "name": "practice85",
-    "language": "python",
-    "filename": "practice85.py",
-    "problem": "Maximum Area of Longest Diagonal Rectangle",
-    "problemKey": "src:leetcode.com/problems/maximum-area-of-longest-diagonal-rectangle",
-    "source": "https://leetcode.com/problems/maximum-area-of-longest-diagonal-rectangle/",
-    "platform": "LeetCode",
-    "difficulty": "Easy",
-    "difficultyLabel": "Easy",
-    "topics": [
-      "Array / Geometry"
-    ],
-    "note": "Computes each rectangle's diagonal from its sides and tracks the largest diagonal and area seen so far.",
-    "lines": 19,
-    "hasTest": true,
-    "testPath": "tests/python/test_practice85.py",
-    "path": "solutions/python/practice85.py"
-  },
-  {
-    "name": "practice86",
-    "language": "python",
-    "filename": "practice86.py",
-    "problem": "Clear Digits",
-    "problemKey": "src:leetcode.com/problems/clear-digits",
-    "source": "https://leetcode.com/problems/clear-digits/",
-    "platform": "LeetCode",
-    "difficulty": "Easy",
-    "difficultyLabel": "Easy",
-    "topics": [
-      "Stack / String"
-    ],
-    "note": "Scans left to right with a list as a stack; a digit pops the last kept character instead of being kept itself.",
-    "lines": 17,
-    "hasTest": true,
-    "testPath": "tests/python/test_practice86.py",
-    "path": "solutions/python/practice86.py"
-  },
-  {
-    "name": "practice87",
-    "language": "python",
-    "filename": "practice87.py",
-    "problem": "Count Integers with Even Number of Digits",
-    "problemKey": "src:leetcode.com/problems/find-numbers-with-even-number-of-digits",
-    "source": "https://leetcode.com/problems/find-numbers-with-even-number-of-digits/",
-    "platform": "LeetCode",
-    "difficulty": "Easy",
-    "difficultyLabel": "Easy",
-    "topics": [
-      "Array / Math"
-    ],
-    "note": "Converts each integer to a string and counts it when the digit length is even.",
-    "lines": 13,
-    "hasTest": true,
-    "testPath": "tests/python/test_practice87.py",
-    "path": "solutions/python/practice87.py"
-  },
-  {
-    "name": "practice88",
-    "language": "python",
-    "filename": "practice88.py",
-    "problem": "Sum of Multiples of 3, 5, or 7",
-    "problemKey": "src:leetcode.com/problems/sum-multiples",
-    "source": "https://leetcode.com/problems/sum-multiples/",
-    "platform": "LeetCode",
-    "difficulty": "Easy",
-    "difficultyLabel": "Easy",
-    "topics": [
-      "Math"
-    ],
-    "note": "Checks every integer from 1 to n and adds it when it is divisible by 3, 5, or 7.",
-    "lines": 13,
-    "hasTest": true,
-    "testPath": "tests/python/test_practice88.py",
-    "path": "solutions/python/practice88.py"
+    "path": "solutions/python/practice84.py",
+    "improvements": []
   },
   {
     "name": "practice89",
@@ -9092,13 +8434,15 @@
     "difficulty": "Easy",
     "difficultyLabel": "Easy",
     "topics": [
-      "Array / String"
+      "Arrays",
+      "Strings"
     ],
     "note": "Reads the strings, then prints each one where the search character appears in it.",
     "lines": 17,
     "hasTest": true,
     "testPath": "tests/python/test_practice89.py",
-    "path": "solutions/python/practice89.py"
+    "path": "solutions/python/practice89.py",
+    "improvements": []
   },
   {
     "name": "practice9",
@@ -9113,11 +8457,12 @@
     "topics": [
       "Strings"
     ],
-    "note": "Solves the Length of Last Word problem",
+    "note": "",
     "lines": 28,
     "hasTest": true,
     "testPath": "tests/python/test_practice9.py",
-    "path": "solutions/python/practice9.py"
+    "path": "solutions/python/practice9.py",
+    "improvements": []
   },
   {
     "name": "practice90",
@@ -9137,45 +8482,8 @@
     "lines": 20,
     "hasTest": true,
     "testPath": "tests/python/test_practice90.py",
-    "path": "solutions/python/practice90.py"
-  },
-  {
-    "name": "practice91",
-    "language": "python",
-    "filename": "practice91.py",
-    "problem": "Count Valid Pairs with Equal Values and Divisible Product of Indices",
-    "problemKey": "src:leetcode.com/problems/count-equal-and-divisible-pairs-in-an-array",
-    "source": "https://leetcode.com/problems/count-equal-and-divisible-pairs-in-an-array/",
-    "platform": "LeetCode",
-    "difficulty": "Easy",
-    "difficultyLabel": "Easy",
-    "topics": [
-      "Arrays"
-    ],
-    "note": "",
-    "lines": 22,
-    "hasTest": true,
-    "testPath": "tests/python/test_practice91.py",
-    "path": "solutions/python/practice91.py"
-  },
-  {
-    "name": "practice92",
-    "language": "python",
-    "filename": "practice92.py",
-    "problem": "Average of Array Excluding Minimum and Maximum",
-    "problemKey": "title:average of array excluding minimum and maximum",
-    "source": "",
-    "platform": "Unspecified",
-    "difficulty": "Unspecified",
-    "difficultyLabel": "",
-    "topics": [
-      "Arrays"
-    ],
-    "note": "Calculates average excluding min and max values",
-    "lines": 12,
-    "hasTest": true,
-    "testPath": "tests/python/test_practice92.py",
-    "path": "solutions/python/practice92.py"
+    "path": "solutions/python/practice90.py",
+    "improvements": []
   },
   {
     "name": "practice93",
@@ -9194,71 +8502,15 @@
     "lines": 24,
     "hasTest": true,
     "testPath": "tests/python/test_practice93.py",
-    "path": "solutions/python/practice93.py"
-  },
-  {
-    "name": "practice94",
-    "language": "python",
-    "filename": "practice94.py",
-    "problem": "Running Sum of 1D Array",
-    "problemKey": "src:leetcode.com/problems/running-sum-of-1d-array",
-    "source": "https://leetcode.com/problems/running-sum-of-1d-array/",
-    "platform": "LeetCode",
-    "difficulty": "Easy",
-    "difficultyLabel": "Easy",
-    "topics": [
-      "Arrays"
-    ],
-    "note": "Prefix sum: builds each running total by summing the slice arr[:i] for i from 1 to n.",
-    "lines": 14,
-    "hasTest": true,
-    "testPath": "tests/python/test_practice94.py",
-    "path": "solutions/python/practice94.py"
-  },
-  {
-    "name": "practice95",
-    "language": "python",
-    "filename": "practice95.py",
-    "problem": "Number of Steps to Reduce a Number to Zero",
-    "problemKey": "src:leetcode.com/problems/number-of-steps-to-reduce-a-number-to-zero",
-    "source": "https://leetcode.com/problems/number-of-steps-to-reduce-a-number-to-zero/",
-    "platform": "LeetCode",
-    "difficulty": "Easy",
-    "difficultyLabel": "Easy",
-    "topics": [
-      "Math"
-    ],
-    "note": "",
-    "lines": 16,
-    "hasTest": true,
-    "testPath": "tests/python/test_practice95.py",
-    "path": "solutions/python/practice95.py"
-  },
-  {
-    "name": "practice96",
-    "language": "python",
-    "filename": "practice96.py",
-    "problem": "Count Elements Smaller Than Current Element",
-    "problemKey": "src:leetcode.com/problems/how-many-numbers-are-smaller-than-the-current-number",
-    "source": "https://leetcode.com/problems/how-many-numbers-are-smaller-than-the-current-number/",
-    "platform": "LeetCode",
-    "difficulty": "Easy",
-    "difficultyLabel": "Easy",
-    "topics": [
-      "Arrays"
-    ],
-    "note": "",
-    "lines": 18,
-    "hasTest": true,
-    "testPath": "tests/python/test_practice96.py",
-    "path": "solutions/python/practice96.py"
+    "path": "solutions/python/practice93.py",
+    "improvements": []
   },
   {
     "name": "practice97",
     "language": "python",
     "filename": "practice97.py",
     "problem": "Beautiful Days at the Movies",
-    "problemKey": "src:hackerrank.com/challenges/beautiful-days-at-the-movies/problem",
+    "problemKey": "src:hackerrank.com/challenges/beautiful-days-at-the-movies",
     "source": "https://www.hackerrank.com/challenges/beautiful-days-at-the-movies/problem",
     "platform": "HackerRank",
     "difficulty": "Easy",
@@ -9270,26 +8522,8 @@
     "lines": 16,
     "hasTest": true,
     "testPath": "tests/python/test_practice97.py",
-    "path": "solutions/python/practice97.py"
-  },
-  {
-    "name": "practice98",
-    "language": "python",
-    "filename": "practice98.py",
-    "problem": "Days to Wait for a Luckier Day",
-    "problemKey": "src:leetcode.com/problems/daily-temperatures",
-    "source": "https://leetcode.com/problems/daily-temperatures/",
-    "platform": "LeetCode",
-    "difficulty": "Medium",
-    "difficultyLabel": "Medium",
-    "topics": [
-      "General"
-    ],
-    "note": "",
-    "lines": 18,
-    "hasTest": true,
-    "testPath": "tests/python/test_practice98.py",
-    "path": "solutions/python/practice98.py"
+    "path": "solutions/python/practice97.py",
+    "improvements": []
   },
   {
     "name": "practice99",
@@ -9308,7 +8542,8 @@
     "lines": 19,
     "hasTest": true,
     "testPath": "tests/python/test_practice99.py",
-    "path": "solutions/python/practice99.py"
+    "path": "solutions/python/practice99.py",
+    "improvements": []
   },
   {
     "name": "practice1",
@@ -9327,7 +8562,8 @@
     "lines": 50,
     "hasTest": true,
     "testPath": "tests/typescript/test_practice1.ts",
-    "path": "solutions/typescript/practice1.ts"
+    "path": "solutions/typescript/practice1.ts",
+    "improvements": []
   },
   {
     "name": "practice2",
@@ -9348,7 +8584,8 @@
     "lines": 36,
     "hasTest": true,
     "testPath": "tests/typescript/test_practice2.ts",
-    "path": "solutions/typescript/practice2.ts"
+    "path": "solutions/typescript/practice2.ts",
+    "improvements": []
   },
   {
     "name": "practice3",
@@ -9367,7 +8604,8 @@
     "lines": 41,
     "hasTest": true,
     "testPath": "tests/typescript/test_practice3.ts",
-    "path": "solutions/typescript/practice3.ts"
+    "path": "solutions/typescript/practice3.ts",
+    "improvements": []
   },
   {
     "name": "practice4",
@@ -9387,6 +8625,7 @@
     "lines": 24,
     "hasTest": true,
     "testPath": "tests/typescript/test_practice4.ts",
-    "path": "solutions/typescript/practice4.ts"
+    "path": "solutions/typescript/practice4.ts",
+    "improvements": []
   }
 ]

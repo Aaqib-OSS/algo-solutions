@@ -1,0 +1,393 @@
+h1 {
+    margin-block: 32px 20px;
+    font-size: 24px;
+    font-weight: 650;
+    line-height: 1.3;
+}
+
+/* Topics: one line until expanded */
+.topics {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+}
+
+.topics-list {
+    display: flex;
+    flex: 1;
+    flex-wrap: wrap;
+    column-gap: 22px;
+    height: 32px;
+    overflow: hidden;
+}
+
+.topics-list.is-expanded {
+    height: auto;
+}
+
+.topic,
+.topics-toggle {
+    height: 32px;
+    white-space: nowrap;
+}
+
+.topic:hover,
+.topic[aria-pressed="true"] {
+    color: var(--link);
+}
+
+.topic[aria-pressed="true"] {
+    font-weight: 600;
+}
+
+/* The row clips its overflow, so the ring has to sit inside each button. */
+.topic:focus-visible {
+    outline-offset: -2px;
+}
+
+.topics-toggle {
+    color: var(--text-soft);
+}
+
+.topics-toggle:hover {
+    color: var(--text);
+}
+
+.languages {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-block: 16px 24px;
+}
+
+.pill {
+    height: 38px;
+    padding-inline: 16px;
+    border-radius: 19px;
+    background: var(--surface);
+    color: var(--text-soft);
+}
+
+.pill:hover {
+    background: var(--raised);
+    color: var(--text);
+}
+
+.pill[aria-pressed="true"] {
+    background: var(--text);
+    color: var(--canvas);
+}
+
+.toolbar {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.search {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 260px;
+    height: 36px;
+    padding-inline: 14px;
+    border-radius: 18px;
+    background: var(--surface);
+    color: var(--text-muted);
+}
+
+.search:focus-within {
+    outline: 2px solid var(--link);
+}
+
+.search input {
+    flex: 1;
+    min-width: 0;
+    border: 0;
+    outline: 0;
+    background: none;
+    color: var(--text);
+}
+
+.search input::placeholder {
+    color: var(--text-muted);
+    opacity: 1;
+}
+
+.round-btn {
+    position: relative;
+    display: grid;
+    place-items: center;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background: var(--surface);
+    color: var(--text-soft);
+}
+
+.round-btn:hover:not(:disabled),
+.round-btn[aria-expanded="true"] {
+    background: var(--raised);
+    color: var(--text);
+}
+
+.round-btn.is-active {
+    color: var(--link);
+}
+
+.progress {
+    margin-left: auto;
+    color: var(--text-soft);
+    font-variant-numeric: tabular-nums;
+}
+
+.progress strong {
+    color: var(--text);
+    font-weight: 600;
+}
+
+.popover-wrap {
+    position: relative;
+}
+
+.popover {
+    position: absolute;
+    z-index: 10;
+    top: calc(100% + 8px);
+    left: 0;
+    width: 220px;
+    padding: 16px;
+    border-radius: 10px;
+    background: #303030;
+    box-shadow: 0 8px 28px rgb(0 0 0 / 0.5);
+}
+
+.popover-wide {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px 32px;
+    width: 480px;
+}
+
+.popover legend {
+    padding: 0;
+    margin-bottom: 4px;
+    font-weight: 600;
+}
+
+.active-filters {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px 12px;
+    margin-top: 14px;
+    color: var(--text-soft);
+    font-size: 14px;
+}
+
+.chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    height: 28px;
+    padding-inline: 10px;
+    border-radius: 6px;
+    background: var(--raised);
+    color: var(--text);
+}
+
+.chip:hover {
+    background: #444;
+}
+
+/* Problem list */
+.problems {
+    margin-top: 16px;
+    scroll-margin-top: 16px;
+}
+
+.problem {
+    position: relative;
+    display: grid;
+    grid-template-columns: 18px minmax(0, 1fr) 200px 120px 44px;
+    align-items: center;
+    gap: 16px;
+    min-height: 46px;
+    padding-inline: 16px;
+    border-radius: 8px;
+}
+
+.problem:nth-child(odd) {
+    background: var(--surface);
+}
+
+.problem:hover {
+    background: #303030;
+}
+
+.problem-title {
+    overflow: hidden;
+    color: var(--text);
+    font-weight: 500;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.problem-title:hover {
+    color: var(--link);
+    text-decoration: none;
+}
+
+/* The title link covers the row; other controls sit above it. */
+.problem-title::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: 8px;
+}
+
+.problem-title:focus-visible {
+    outline: 0;
+}
+
+.problem-title:focus-visible::after {
+    outline: 2px solid var(--link);
+    outline-offset: -2px;
+}
+
+.problem .solved-box,
+.problem-languages a,
+.problem-languages span,
+.problem-source a,
+.problem .difficulty {
+    position: relative;
+    z-index: 1;
+}
+
+.problem-languages,
+.problem-source {
+    overflow: hidden;
+    color: var(--text-muted);
+    font-size: 14px;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.problem-languages a,
+.problem-source a {
+    color: var(--text-soft);
+}
+
+.problem-languages a:hover,
+.problem-source a:hover {
+    color: var(--link);
+}
+
+.problem .difficulty {
+    font-size: 14px;
+}
+
+.pagination {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 4px;
+    margin-top: 24px;
+}
+
+.pagination button {
+    min-width: 36px;
+    height: 36px;
+    padding-inline: 10px;
+    border-radius: 8px;
+    color: var(--text-soft);
+}
+
+.pagination button:hover:not(:disabled) {
+    background: var(--surface);
+    color: var(--text);
+}
+
+.pagination [aria-current] {
+    background: var(--raised);
+    color: var(--text);
+}
+
+.footer {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 24px;
+    padding-block: 48px 32px;
+    font-size: 14px;
+}
+
+.footer a {
+    color: var(--text-soft);
+}
+
+@media (max-width: 800px) {
+    .problem {
+        grid-template-columns: 18px minmax(0, 1fr) 44px;
+        gap: 0 14px;
+        padding-block: 9px;
+    }
+
+    .problem .solved-box {
+        grid-row: 1 / 3;
+    }
+
+    .problem-title {
+        white-space: normal;
+    }
+
+    .problem-languages {
+        grid-column: 2;
+        grid-row: 2;
+    }
+
+    .problem-source {
+        display: none;
+    }
+
+    .problem .difficulty {
+        grid-column: 3;
+        grid-row: 1 / 3;
+    }
+}
+
+@media (max-width: 640px) {
+    h1 {
+        margin-block: 24px 16px;
+        font-size: 21px;
+    }
+
+    .languages {
+        flex-wrap: nowrap;
+        margin-inline: -16px;
+        padding: 3px 16px;
+        overflow-x: auto;
+        scrollbar-width: none;
+    }
+
+    .pill {
+        flex-shrink: 0;
+    }
+
+    .toolbar {
+        position: relative;
+        flex-wrap: wrap;
+    }
+
+    .search {
+        width: 100%;
+    }
+
+    .popover-wrap {
+        position: static;
+    }
+
+    .popover-wide {
+        width: 100%;
+        gap: 20px;
+    }
+}

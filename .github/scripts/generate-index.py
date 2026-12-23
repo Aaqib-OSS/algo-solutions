@@ -14,6 +14,13 @@ if str(REPO_ROOT) not in sys.path:
     sys.path.insert(0, str(REPO_ROOT))
 
 from scripts.difficulty import normalize_difficulty  # noqa: E402
+from scripts.solution_files import (  # noqa: E402
+    IMPROVEMENTS_DIR,
+    compute_problem_key,
+    is_valid_http_url,
+    parse_improvement_path,
+    relative_posix,
+)
 
 IGNORED_DIRS = {"__pycache__", "node_modules", "target", "build", "dist", ".git"}
 IGNORED_SUFFIXES = {
@@ -58,6 +65,10 @@ TOPIC_ALIASES = {
     "math": "Math",
     "matrix": "Matrix",
     "bfs": "BFS",
+    "breadth-first search (bfs)": "BFS",
+    "graph traversal": "Graphs",
+    "hash set": "Hash Table",
+    "monotonic stack": "Stack & Queue",
     "dfs": "DFS",
     "heap": "Heap",
     "intervals": "Intervals",
@@ -106,7 +117,8 @@ HEADER_FIELD_RE = re.compile(
 COMMENT_CONT_RE = re.compile(
     r"^\s*(?:#|//|--|\*|;|%)\s+(.*?)\s*(?:\*/)?\s*$"
 )
-GENERIC_PATHS = {"", "/", "/problems", "/kata", "/challenges", "/mission"}
+# Auto-filled notes such as "Solves the Two Sum problem" say nothing about the approach.
+FILLER_NOTE_RE = re.compile(r"^Solves the .+ problem\.?$", re.IGNORECASE)
 
 
 def clean_text(value: str) -> str:
@@ -120,19 +132,13 @@ def normalize_topic(raw: str) -> str:
     return TOPIC_ALIASES.get(cleaned.lower(), cleaned)
 
 
-def is_valid_http_url(value: str) -> bool:
-    if not value or any(ch.isspace() for ch in value):
-        return False
-    try:
-        parsed = urlparse(value)
-    except ValueError:
-        return False
-    if parsed.scheme not in ("http", "https") or not parsed.netloc or "." not in parsed.netloc:
-        return False
-    clean_path = parsed.path.rstrip("/").lower()
-    if clean_path in GENERIC_PATHS and not parsed.query and not parsed.fragment:
-        return False
-    return True
+def split_topics(value: str) -> list[str]:
+    """Split a Topic header on commas and slashes, keeping known names such as "Hash Map / Set"."""
+    items: list[str] = []
+    for item in re.split(r"[,;|]", value):
+        known = clean_text(item).lower() in TOPIC_ALIASES
+        items.extend([item] if known else item.split("/"))
+    return items
 
 
 def extract_header_info(content: str) -> tuple[str | None, str | None, list[str], str, str | None]:
@@ -156,7 +162,7 @@ def extract_header_info(content: str) -> tuple[str | None, str | None, list[str]
             elif key == "difficulty" and not raw_difficulty and value:
                 raw_difficulty = value
             elif key.startswith("topic") and value:
-                for item in re.split(r"[,;|]", value):
+                for item in split_topics(value):
                     normalized = normalize_topic(item)
                     if normalized and normalized not in topics:
                         topics.append(normalized)
@@ -177,6 +183,8 @@ def extract_header_info(content: str) -> tuple[str | None, str | None, list[str]
             in_note = False
 
     note = " ".join(note_parts).strip()
+    if FILLER_NOTE_RE.match(note):
+        note = ""
     if complexity_parts:
         comp_str = ", ".join(complexity_parts)
         note = f"{note} ({comp_str})" if note else comp_str
@@ -205,20 +213,6 @@ def infer_platform(source: str) -> str:
     return PLATFORM_MAP.get(host, host or "Other")
 
 
-def compute_problem_key(problem: str, source_url: str) -> str:
-    if source_url:
-        parsed = urlparse(source_url)
-        host = parsed.netloc.lower()
-        if host.startswith("www."):
-            host = host[4:]
-        path = parsed.path.rstrip("/")
-        path = re.sub(r"/(?:description|submissions)$", "", path, flags=re.IGNORECASE)
-        if host and path.lower() not in GENERIC_PATHS:
-            return f"src:{host}{path.lower()}"
-    slug = re.sub(r"[^a-z0-9]+", " ", problem.lower()).strip()
-    return f"title:{slug}"
-
-
 def iter_solution_files(language_dir: Path) -> list[Path]:
     candidates = [
         p for p in sorted(language_dir.iterdir())
@@ -242,6 +236,31 @@ def find_test_file(tests_dir: Path, language: str, filepath: Path) -> Path | Non
         if candidate.is_file() and candidate.suffix.lower() not in IGNORED_SUFFIXES:
             return candidate
     return None
+
+
+def collect_improvements(language_dir: Path, filepath: Path, repo_root: Path, code_map: dict[str, str]) -> list[dict]:
+    """List contributor versions stored in improvements/practice<n>/ for one solution."""
+    folder = language_dir / IMPROVEMENTS_DIR / filepath.stem
+    if not folder.is_dir():
+        return []
+
+    improvements: list[dict] = []
+    for path in sorted(folder.iterdir(), key=lambda p: p.name.lower()):
+        rel_path = relative_posix(path, repo_root)
+        parsed = parse_improvement_path(rel_path)
+        if not path.is_file() or parsed is None or path.suffix != filepath.suffix:
+            continue
+        content = path.read_text(encoding="utf-8-sig", errors="replace").rstrip("\r\n")
+        note = extract_header_info(content)[3]
+        improvements.append({
+            "author": parsed.author,
+            "filename": path.name,
+            "note": note,
+            "lines": len(content.splitlines()),
+            "path": rel_path,
+        })
+        code_map[rel_path] = content
+    return improvements
 
 
 def generate_index() -> None:
@@ -300,6 +319,7 @@ def generate_index() -> None:
                 "hasTest": has_test,
                 "testPath": test_path,
                 "path": rel_path,
+                "improvements": collect_improvements(language_dir, filepath, repo_root, code_map),
             })
             code_map[rel_path] = normalized_content
 

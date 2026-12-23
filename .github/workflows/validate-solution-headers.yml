@@ -36,3 +36,11 @@ jobs:
         run: |
           set -euo pipefail
           python scripts/check_solution_headers.py --base "$BASE_SHA" --head "$HEAD_SHA"
+
+      - name: Check for duplicate solutions
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        run: |
+          set -euo pipefail
+          python scripts/check_duplicates.py --base "$BASE_SHA" --head "$HEAD_SHA"

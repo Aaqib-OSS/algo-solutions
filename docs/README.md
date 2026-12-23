@@ -1,15 +1,14 @@
 # Algorithm Solutions - GitHub Pages
 
-A dark-mode multi-language workbench for browsing algorithm solutions, inspecting source code and notes, and comparing implementations across languages.
+A static site for browsing algorithm solutions and comparing them across languages. It has no build step.
 
 ## Features
 
-- Group problems across languages and filter to multi-language problems
-- Inspect source code inline with syntax highlighting, line numbers, and copy support
-- Compare any two implementations side by side in a split inspector drawer
-- Filter by language, normalized topic, platform, or free-text search (`/` shortcut)
-- Switch between grouped problem view and a full file index table with line counts and test links
-- Shareable URL query parameters with zero build steps required for GitHub Pages
+- One entry per problem, with every language and improvement on the same page
+- Search (`/` shortcut) and filters for topic, language, difficulty, platform, and status, all kept in the URL
+- Solved checkmarks, stored only in the visitor's browser
+- Side-by-side comparison of any two versions
+- A **Submit an improvement** button that opens a prefilled, conflict-free file on GitHub
 
 ## How to Update the Solution Index
 
@@ -53,22 +52,26 @@ Add `Problem`, `Source`, and `Topics` or `Note` headers at the top of each solut
 
 ```text
 docs/
-├── index.html
-├── style.css
+├── index.html            Problem list
+├── problem.html          One problem and its code
 ├── css/
-│   ├── tokens.css
-│   ├── workbench.css
-│   └── inspector.css
+│   ├── base.css          Colours, header, shared controls
+│   ├── index.css
+│   └── problem.css
 ├── js/
-│   ├── languages.js
+│   ├── index-page.js     Problem list behaviour
+│   ├── problem-page.js   Problem page behaviour
+│   ├── data-store.js     Loads, groups, filters, and sorts problems
+│   ├── improve.js        Builds the "Submit an improvement" link
+│   ├── progress.js       Solved checkmarks
+│   ├── url-state.js      Filters in the URL
+│   ├── popover.js
 │   ├── highlighter.js
-│   ├── data-store.js
-│   ├── views.js
-│   └── inspector.js
-├── script.js
-├── data.json
-├── code.json
-└── README.md
+│   ├── languages.js
+│   ├── shared.js
+│   └── icons.js
+├── data.json             Generated, do not edit
+└── code.json             Generated, do not edit
 ```
 
 **Site URL:** https://huerte.github.io/algo-solutions/

@@ -1,6 +1,7 @@
-# Problem: Sort an array of 0s, 1s and 2s without using any sorting algorithm.
+# Problem: Sort Colors
 # Source: https://leetcode.com/problems/sort-colors/
 # Difficulty: Medium
+# Note: Counts each value, then rebuilds the array in order without calling a sort.
 
 class Solution:
     def sort012(self, arr):

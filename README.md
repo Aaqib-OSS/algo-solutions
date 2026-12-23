@@ -75,8 +75,15 @@ Prefer video? Watch this: [How to contribute on GitHub (YouTube)](https://youtu.
 - Add your file as `solutions/<language>/practice<next number>.<ext>`, for example `solutions/python/practice42.py` or `solutions/javascript/practice1.js`
 - Use a lowercase language folder name (`python`, `javascript`, `typescript`, `java`, `cpp`, `c`, `csharp`, `go`, `rust`, `kotlin`, `swift`, `php`, `ruby`)
 - The next number is the highest `practice<n>` in that folder plus 1
+- Each problem has 1 main solution per language, so check the [website](https://huerte.github.io/algo-solutions/) before you start
 - Add a header comment with the problem name, link, and a one-line note
 - Messy but working code is welcome, and I'll help polish it in review
+
+### Improving a solution
+
+Know a better way to solve something that is already here? Add your version as `solutions/<language>/improvements/practice<n>/<your-github-username>.<ext>`. It is your own file, so it never conflicts with anyone else's work, and the existing test checks it. The **Submit an improvement** button on each problem's page sets this up for you. See [CONTRIBUTING.md](CONTRIBUTING.md#2-improving-an-existing-solution).
+
+### Adding a language
 
 Don't see a folder for your language? Create it. You'll be the first contributor for it, and I'll credit you here.
 
@@ -90,7 +97,10 @@ algo-solutions/
 │   ├── python/
 │   │   ├── practice1.py
 │   │   ├── practice2.py
-│   │   └── ...
+│   │   ├── ...
+│   │   └── improvements/       # better versions, one file per contributor
+│   │       └── practice2/
+│   │           └── <github-username>.py
 │   └── <your language>/        # any language is welcome
 │       └── practice1.js
 ├── tests/
