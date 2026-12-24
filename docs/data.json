@@ -2662,7 +2662,7 @@
       "Stack & Queue"
     ],
     "note": "Validates the order and matching of parentheses, square brackets, and curly braces using stack and string-replacement approaches.",
-    "lines": 33,
+    "lines": 34,
     "hasTest": true,
     "testPath": "tests/python/test_practice197.py",
     "path": "solutions/python/practice197.py",
