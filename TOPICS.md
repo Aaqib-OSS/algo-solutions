@@ -21,10 +21,10 @@ The folder structure remains language-based (`solutions/<language>/practice<n>.<
 
 Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFICULTY_RANKING.md)).
 
-- **Easy**: 230
+- **Easy**: 231
 - **Medium**: 143
 - **Hard**: 21
-- **Unspecified**: 29
+- **Unspecified**: 28
 
 ## Array
 
@@ -294,7 +294,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 | First Letter to Appear Twice | cpp | Easy | [practice10.cpp](solutions/cpp/practice10.cpp) | Complete |
 | First Letter to Appear Twice | python | Easy | [practice10.py](solutions/python/practice10.py) | Complete |
 | First Matching Character From Both Ends | python | Easy | [practice178.py](solutions/python/practice178.py) | Complete |
-| Generate Palindrome ASCII | python | Unspecified | [practice31.py](solutions/python/practice31.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
+| Generate Palindrome ASCII | python | Easy | [practice31.py](solutions/python/practice31.py) | Complete |
 | Generate Parentheses | python | Medium | [practice341.py](solutions/python/practice341.py) | Incomplete Header (Note or Topic (missing)) |
 | Group Anagrams | javascript | Medium | [practice4.js](solutions/javascript/practice4.js) | Complete |
 | Group Anagrams | python | Medium | [practice314.py](solutions/python/practice314.py) | Complete |
@@ -497,7 +497,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 ## Solutions Needing Attention
 
 These solutions need headers, test cases, or implementation fixes. They are ideal for contributor PRs.
-**Total needing attention:** 52
+**Total needing attention:** 51
 
 | Problem | Language | File | Needs |
 |---|---|---|---|
@@ -509,7 +509,6 @@ These solutions need headers, test cases, or implementation fixes. They are idea
 | Punctuation Score | python | [practice284.py](solutions/python/practice284.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | Cable Connection Optimization | python | [practice3.py](solutions/python/practice3.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | Not In Place | python | [practice308.py](solutions/python/practice308.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
-| Generate Palindrome ASCII | python | [practice31.py](solutions/python/practice31.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | Print in Order | python | [practice329.py](solutions/python/practice329.py) | Incomplete Header (Note or Topic (missing)) |
 | Jumping on the Clouds | python | [practice332.py](solutions/python/practice332.py) | Incomplete Header (Note or Topic (missing)) |
 | Bigger is Greater | python | [practice333.py](solutions/python/practice333.py) | Incomplete Header (Note or Topic (missing)) |
