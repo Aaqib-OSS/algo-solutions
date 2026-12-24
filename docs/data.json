@@ -5050,13 +5050,14 @@
     "problemKey": "title:generate palindrome ascii",
     "source": "",
     "platform": "Unspecified",
-    "difficulty": "Unspecified",
-    "difficultyLabel": "",
+    "difficulty": "Easy",
+    "difficultyLabel": "Easy",
     "topics": [
-      "Two Pointers"
+      "Strings",
+      "bit-manipulation"
     ],
     "note": "Generates ASCII palindromic bit-strings; falls back to a provably valid result",
-    "lines": 53,
+    "lines": 55,
     "hasTest": true,
     "testPath": "tests/python/test_practice31.py",
     "path": "solutions/python/practice31.py",
