@@ -2915,7 +2915,7 @@
       "Stack & Queue"
     ],
     "note": "Calculates the total checkout time by assigning each customer to the till with the minimum accumulated time.",
-    "lines": 17,
+    "lines": 18,
     "hasTest": true,
     "testPath": "tests/python/test_practice208.py",
     "path": "solutions/python/practice208.py",
