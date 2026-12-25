@@ -21,10 +21,10 @@ The folder structure remains language-based (`solutions/<language>/practice<n>.<
 
 Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFICULTY_RANKING.md)).
 
-- **Easy**: 233
+- **Easy**: 234
 - **Medium**: 143
 - **Hard**: 21
-- **Unspecified**: 26
+- **Unspecified**: 25
 
 ## Array
 
@@ -431,7 +431,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 | FizzBuzz++ | python | Medium (6 kyu) | [practice375.py](solutions/python/practice375.py) | Complete |
 | Furthest Point From Origin | python | Easy | [practice317.py](solutions/python/practice317.py) | Complete |
 | Gas Station | python | Medium | [practice414.py](solutions/python/practice414.py) | Complete |
-| Generate Permutations | python | Unspecified | [practice141.py](solutions/python/practice141.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
+| Generate Permutations | python | Easy | [practice141.py](solutions/python/practice141.py) | Incomplete Header (Source (blank)) |
 | Good vs Evil | python | Medium (6 kyu) | [practice216.py](solutions/python/practice216.py) | Complete |
 | Grading Students | python | Easy | [practice35.py](solutions/python/practice35.py) | Complete |
 | Height Checker | python | Easy | [practice242.py](solutions/python/practice242.py) | Complete |
@@ -502,7 +502,7 @@ These solutions need headers, test cases, or implementation fixes. They are idea
 | Problem | Language | File | Needs |
 |---|---|---|---|
 | Longest Subarray With Sum Less Than or Equal to S | python | [practice140.py](solutions/python/practice140.py) | Incomplete Header (Source (blank), Difficulty (unrecognized)) |
-| Generate Permutations | python | [practice141.py](solutions/python/practice141.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
+| Generate Permutations | python | [practice141.py](solutions/python/practice141.py) | Incomplete Header (Source (blank)) |
 | Character Year Count Mapping | python | [practice237.py](solutions/python/practice237.py) | Incomplete Header (Source (blank)) |
 | Sum of Ones in Binary | python | [practice25.py](solutions/python/practice25.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | Binary Palindrome | python | [practice27.py](solutions/python/practice27.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
