@@ -1486,13 +1486,13 @@
     "problemKey": "title:generate permutations",
     "source": "",
     "platform": "Unspecified",
-    "difficulty": "Unspecified",
-    "difficultyLabel": "",
+    "difficulty": "Easy",
+    "difficultyLabel": "Easy",
     "topics": [
       "Backtracking"
     ],
     "note": "Generates all permutations of a list using itertools",
-    "lines": 6,
+    "lines": 7,
     "hasTest": true,
     "testPath": "tests/python/test_practice141.py",
     "path": "solutions/python/practice141.py",
