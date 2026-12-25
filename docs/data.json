@@ -3536,13 +3536,13 @@
     "problemKey": "title:character year count mapping",
     "source": "",
     "platform": "Unspecified",
-    "difficulty": "Unspecified",
-    "difficultyLabel": "",
+    "difficulty": "Easy",
+    "difficultyLabel": "Easy",
     "topics": [
       "Strings"
     ],
     "note": "Maps letter frequencies to indexed years",
-    "lines": 19,
+    "lines": 20,
     "hasTest": true,
     "testPath": "tests/python/test_practice237.py",
     "path": "solutions/python/practice237.py",
