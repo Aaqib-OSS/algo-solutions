@@ -952,7 +952,15 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice107.py",
     "path": "solutions/python/practice107.py",
-    "improvements": []
+    "improvements": [
+      {
+        "author": "upeka200163",
+        "filename": "upeka200163.py",
+        "note": "Replaces the O(n^3) brute-force nested swap loops (copy + join on every pair) with a single O(n) pass. Checks equal length, duplicate characters when a == b, or exactly two mismatched positions that match when swapped. Time Complexity: O(n) (down from O(n^3)) Space Complexity: O(min(n, charset)) for the duplicate check, O(1) when a != b.",
+        "lines": 25,
+        "path": "solutions/python/improvements/practice107/upeka200163.py"
+      }
+    ]
   },
   {
     "name": "practice109",
