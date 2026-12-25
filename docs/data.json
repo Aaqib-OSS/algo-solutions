@@ -2855,7 +2855,7 @@
       "Strings"
     ],
     "note": "Calculates the total score of words based on whether each word contains an even or odd number of vowels.",
-    "lines": 24,
+    "lines": 25,
     "hasTest": true,
     "testPath": "tests/python/test_practice205.py",
     "path": "solutions/python/practice205.py",
@@ -2895,7 +2895,7 @@
       "General"
     ],
     "note": "Generates a Mexican wave by capitalizing one alphabetic character at a time while preserving spaces.",
-    "lines": 17,
+    "lines": 18,
     "hasTest": true,
     "testPath": "tests/python/test_practice207.py",
     "path": "solutions/python/practice207.py",
@@ -5018,13 +5018,14 @@
     "problemKey": "title:not in place",
     "source": "",
     "platform": "Unspecified",
-    "difficulty": "Unspecified",
-    "difficultyLabel": "",
+    "difficulty": "Easy",
+    "difficultyLabel": "Easy",
     "topics": [
-      "General"
+      "Strings",
+      "Linear Search"
     ],
-    "note": "Checks positions not in original sorted place",
-    "lines": 15,
+    "note": "Iterates through the string and prints the first uppercase letter whose alphabet index is smaller than the previous letter's index. Time Complexity: O(n) (since alp.index() searches a fixed 26-letter list, O(26) = O(1)) Space Complexity: O(1) (fixed 26-letter alphabet list)",
+    "lines": 19,
     "hasTest": true,
     "testPath": "tests/python/test_practice308.py",
     "path": "solutions/python/practice308.py",
