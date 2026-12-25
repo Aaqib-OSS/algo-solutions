@@ -2589,7 +2589,7 @@
       "General"
     ],
     "note": "Calculates the total transaction value while supporting cancellation of the most recent purchase of each item.",
-    "lines": 39,
+    "lines": 40,
     "hasTest": true,
     "testPath": "tests/python/test_practice193.py",
     "path": "solutions/python/practice193.py",
