@@ -21,10 +21,10 @@ The folder structure remains language-based (`solutions/<language>/practice<n>.<
 
 Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFICULTY_RANKING.md)).
 
-- **Easy**: 232
+- **Easy**: 233
 - **Medium**: 143
 - **Hard**: 21
-- **Unspecified**: 27
+- **Unspecified**: 26
 
 ## Array
 
@@ -273,7 +273,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 | CamelCase | python | Easy | [practice382.py](solutions/python/practice382.py) | Complete |
 | Character Frequency Counter | python | Unspecified | [practice415.py](solutions/python/practice415.py) | Incomplete Header (Difficulty (missing), Note or Topic (missing)) |
 | Character Triangle Pattern | python | Unspecified | [practice79.py](solutions/python/practice79.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
-| Character Year Count Mapping | python | Unspecified | [practice237.py](solutions/python/practice237.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
+| Character Year Count Mapping | python | Easy | [practice237.py](solutions/python/practice237.py) | Incomplete Header (Source (blank)) |
 | Check If All A's Appears Before All B's | python | Easy | [practice114.py](solutions/python/practice114.py) | Complete |
 | Clear Digits | java | Easy | [practice9.java](solutions/java/practice9.java) | Complete |
 | Common Child | python | Medium | [practice437.py](solutions/python/practice437.py) | Complete |
@@ -503,7 +503,7 @@ These solutions need headers, test cases, or implementation fixes. They are idea
 |---|---|---|---|
 | Longest Subarray With Sum Less Than or Equal to S | python | [practice140.py](solutions/python/practice140.py) | Incomplete Header (Source (blank), Difficulty (unrecognized)) |
 | Generate Permutations | python | [practice141.py](solutions/python/practice141.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
-| Character Year Count Mapping | python | [practice237.py](solutions/python/practice237.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
+| Character Year Count Mapping | python | [practice237.py](solutions/python/practice237.py) | Incomplete Header (Source (blank)) |
 | Sum of Ones in Binary | python | [practice25.py](solutions/python/practice25.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | Binary Palindrome | python | [practice27.py](solutions/python/practice27.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | Punctuation Score | python | [practice284.py](solutions/python/practice284.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
