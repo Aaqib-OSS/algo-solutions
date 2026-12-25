@@ -2161,7 +2161,7 @@
       "General"
     ],
     "note": "Sorts people by age and formats their names with Mr. or Ms. using a decorator.",
-    "lines": 17,
+    "lines": 18,
     "hasTest": true,
     "testPath": "tests/python/test_practice174.py",
     "path": "solutions/python/practice174.py",
@@ -2181,7 +2181,7 @@
       "Strings"
     ],
     "note": "Replaces && with and and || with or when surrounded by spaces using regular expressions.",
-    "lines": 12,
+    "lines": 13,
     "hasTest": true,
     "testPath": "tests/python/test_practice175.py",
     "path": "solutions/python/practice175.py",
@@ -2569,7 +2569,7 @@
       "General"
     ],
     "note": "Uses a function with a default argument and nested function calls to generate repeated \"Ho\" greetings.",
-    "lines": 12,
+    "lines": 13,
     "hasTest": true,
     "testPath": "tests/python/test_practice192.py",
     "path": "solutions/python/practice192.py",
