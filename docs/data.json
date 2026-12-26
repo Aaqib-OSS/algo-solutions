@@ -4038,7 +4038,15 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice262.py",
     "path": "solutions/python/practice262.py",
-    "improvements": []
+    "improvements": [
+      {
+        "author": "mohammedirshads730-MI",
+        "filename": "mohammedirshads730-MI.py",
+        "note": "Replaces the O(n * m) repeated list-membership scans with two O(1)-average hash sets, counting each matching element in nums1 and nums2 while preserving duplicates. Time Complexity: O(n + m) average (down from O(n * m)) Space Complexity: O(n + m) for set1 and set2 (up from O(1) auxiliary space)",
+        "lines": 23,
+        "path": "solutions/python/improvements/practice262/mohammedirshads730-MI.py"
+      }
+    ]
   },
   {
     "name": "practice263",
