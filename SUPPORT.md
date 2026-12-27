@@ -1,27 +1,28 @@
 # Support
 
-Thanks for using algo-solutions. This guide explains where to ask for help and what to include so a problem can be reproduced.
+Thanks for using `algo-solutions`. This guide explains where to ask for help and what to include when reporting an issue or asking about a solution.
 
 ## Before opening an issue
 
-- Read the README, TOPICS.md, and the documentation in the docs folder.
-- Check open and closed issues for a matching report.
-- Confirm the behaviour with the current main branch.
+- Search existing issues and pull requests for the same problem or solution.
+- Check [README.md](README.md), [TOPICS.md](TOPICS.md), [docs/support-faq-troubleshooting.md](docs/support-faq-troubleshooting.md), and the rest of `docs/`.
+- Confirm the behaviour against the latest `main` branch.
 
 ## Reporting a problem
 
-Open a GitHub issue and include:
+Open a [GitHub issue](https://github.com/Huerte/algo-solutions/issues) and include:
 
-- The solution or file involved, with a link or path.
-- The input you used and the output you expected.
-- The output or error you actually saw.
-- The language and runtime version, if you ran the code locally.
-- A small test case that shows the problem, if you can reduce it to one.
+- A link or file path to the solution or test involved.
+- The programming language and runtime version you used.
+- The input you tested with, the output you expected, and the actual output or error.
+- A small failing test case, if you can reduce it to one.
 
-## Questions about a solution
+If you believe an approach or complexity note is wrong, include your reasoning or a counterexample so maintainers can verify it quickly.
 
-Open an issue that names the problem and the part of the approach you would like explained. A worked example with a small input often helps.
+## Asking a question
 
-## Contributing a fix or a new solution
+Open an issue with a clear title, a link to the relevant file, and the specific part of the approach you want explained. A small worked example helps, and keeping each issue focused on one problem makes it easier to answer.
 
-See CONTRIBUTING.md for the layout, naming, and test conventions before opening a pull request.
+## Contributing a fix or new solution
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for layout, naming, header, and test conventions, or [docs/GETTING_STARTED.md](docs/GETTING_STARTED.md) if you are new to Git and GitHub.
