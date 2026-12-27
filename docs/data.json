@@ -329,7 +329,15 @@
     "hasTest": true,
     "testPath": "tests/java/test_practice1.java",
     "path": "solutions/java/practice1.java",
-    "community": []
+    "community": [
+      {
+        "author": "aaqibhafeezkhan",
+        "filename": "aaqibhafeezkhan.java",
+        "note": "Uses a primitive character array as a stack to track unmatched opening brackets.",
+        "lines": 31,
+        "path": "solutions/java/community/practice1/aaqibhafeezkhan.java"
+      }
+    ]
   },
   {
     "name": "practice10",
