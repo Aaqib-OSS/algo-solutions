@@ -864,6 +864,27 @@
     "community": []
   },
   {
+    "name": "practice24",
+    "language": "javascript",
+    "filename": "practice24.js",
+    "problem": "Remove Duplicates from Sorted Array",
+    "problemKey": "src:leetcode.com/problems/remove-duplicates-from-sorted-array",
+    "source": "https://leetcode.com/problems/remove-duplicates-from-sorted-array/",
+    "platform": "LeetCode",
+    "difficulty": "Easy",
+    "difficultyLabel": "Easy",
+    "topics": [
+      "Arrays",
+      "Two Pointers"
+    ],
+    "note": "Overwrites the front of the array with each new value, in place. O(n) time, O(1) space.",
+    "lines": 26,
+    "hasTest": true,
+    "testPath": "tests/javascript/test_practice24.js",
+    "path": "solutions/javascript/practice24.js",
+    "community": []
+  },
+  {
     "name": "practice3",
     "language": "javascript",
     "filename": "practice3.js",
