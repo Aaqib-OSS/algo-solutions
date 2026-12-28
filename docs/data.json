@@ -1518,7 +1518,15 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice130.py",
     "path": "solutions/python/practice130.py",
-    "community": []
+    "community": [
+      {
+        "author": "upeka200163",
+        "filename": "upeka200163.py",
+        "note": "Handles empty input safely, avoids mutating caller lists, avoids shadowing the function name, and merges overlapping intervals in place within the result list after sorting by start time. Time Complexity: O(n log n) Space Complexity: O(n)",
+        "lines": 31,
+        "path": "solutions/python/community/practice130/upeka200163.py"
+      }
+    ]
   },
   {
     "name": "practice132",
