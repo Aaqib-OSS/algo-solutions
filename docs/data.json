@@ -1219,7 +1219,7 @@
       "Arrays"
     ],
     "note": "Converts both arrays to sets and prints their intersection, so each common element appears once",
-    "lines": 16,
+    "lines": 23,
     "hasTest": true,
     "testPath": "tests/python/test_practice110.py",
     "path": "solutions/python/practice110.py",
@@ -1954,7 +1954,7 @@
       "Math"
     ],
     "note": "Counts how many elements in the array are strictly smaller than each element.",
-    "lines": 17,
+    "lines": 23,
     "hasTest": true,
     "testPath": "tests/python/test_practice153.py",
     "path": "solutions/python/practice153.py",
