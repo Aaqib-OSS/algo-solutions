@@ -1238,7 +1238,7 @@
       "Strings"
     ],
     "note": "Collects the indices of all 'a' and 'b' characters and verifies that either one list is empty or the last 'a' appears before the first 'b'. Time Complexity: O(n) where n is the length of the string.",
-    "lines": 25,
+    "lines": 32,
     "hasTest": true,
     "testPath": "tests/python/test_practice114.py",
     "path": "solutions/python/practice114.py",
@@ -1258,7 +1258,7 @@
       "Hash Table"
     ],
     "note": "",
-    "lines": 26,
+    "lines": 33,
     "hasTest": true,
     "testPath": "tests/python/test_practice115.py",
     "path": "solutions/python/practice115.py",
