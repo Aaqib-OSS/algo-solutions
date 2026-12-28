@@ -13,9 +13,9 @@ The folder structure remains language-based (`solutions/<language>/practice<n>.<
 - [Hash Map / Set](#hash-map--set) (7)
 - [Math](#math) (76)
 - [Sorting & Search](#sorting--search) (11)
-- [String](#string) (101)
+- [String](#string) (102)
 - [Tree](#tree) (4)
-- [Unclassified](#unclassified) (116)
+- [Unclassified](#unclassified) (115)
 
 ## Difficulty Breakdown
 
@@ -299,6 +299,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 | Decode Ways | python | Medium | [practice428.py](solutions/python/practice428.py) | Complete |
 | Filter Strings by Substring | python | Unspecified | [practice67.py](solutions/python/practice67.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | Find Common Characters | python | Easy | [practice234.py](solutions/python/practice234.py) | Complete |
+| Find the Difference | python | Easy | [practice339.py](solutions/python/practice339.py) | Complete |
 | First Letter to Appear Twice | cpp | Easy | [practice10.cpp](solutions/cpp/practice10.cpp) | Complete |
 | First Letter to Appear Twice | python | Easy | [practice10.py](solutions/python/practice10.py) | Complete |
 | First Matching Character From Both Ends | python | Easy | [practice178.py](solutions/python/practice178.py) | Complete |
@@ -433,7 +434,6 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 | Fair Rations | python | Easy | [practice357.py](solutions/python/practice357.py) | Incomplete Header (Note or Topic (missing)) |
 | Find Closest Person | python | Easy | [practice161.py](solutions/python/practice161.py) | Complete |
 | Find Indices of Stable Mountains | python | Easy | [practice189.py](solutions/python/practice189.py) | Complete |
-| Find the Difference | python | Easy | [practice339.py](solutions/python/practice339.py) | Incomplete Header (Note or Topic (missing)) |
 | Find the Median | python | Easy | [practice290.py](solutions/python/practice290.py) | Complete |
 | FizzBuzz with Twist | python | Easy | [practice251.py](solutions/python/practice251.py) | Complete |
 | FizzBuzz++ | python | Medium (6 kyu) | [practice375.py](solutions/python/practice375.py) | Complete |
@@ -505,7 +505,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 ## Solutions Needing Attention
 
 These solutions need headers, test cases, or implementation fixes. They are ideal for contributor PRs.
-**Total needing attention:** 39
+**Total needing attention:** 38
 
 | Problem | Language | File | Needs |
 |---|---|---|---|
@@ -516,7 +516,6 @@ These solutions need headers, test cases, or implementation fixes. They are idea
 | Print in Order | python | [practice329.py](solutions/python/practice329.py) | Incomplete Header (Note or Topic (missing)) |
 | Jumping on the Clouds | python | [practice332.py](solutions/python/practice332.py) | Incomplete Header (Note or Topic (missing)) |
 | Bigger is Greater | python | [practice333.py](solutions/python/practice333.py) | Incomplete Header (Note or Topic (missing)) |
-| Find the Difference | python | [practice339.py](solutions/python/practice339.py) | Incomplete Header (Note or Topic (missing)) |
 | Generate Parentheses | python | [practice341.py](solutions/python/practice341.py) | Incomplete Header (Note or Topic (missing)) |
 | Vowel and Consonant Counter | python | [practice355.py](solutions/python/practice355.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | Minimum Distances | python | [practice356.py](solutions/python/practice356.py) | Incomplete Header (Note or Topic (missing)) |
