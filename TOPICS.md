@@ -21,10 +21,10 @@ The folder structure remains language-based (`solutions/<language>/practice<n>.<
 
 Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFICULTY_RANKING.md)).
 
-- **Easy**: 247
+- **Easy**: 248
 - **Medium**: 150
 - **Hard**: 21
-- **Unspecified**: 14
+- **Unspecified**: 13
 
 ## Array
 
@@ -364,7 +364,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 | Valid Parentheses | python | Easy | [practice409.py](solutions/python/practice409.py) | Complete |
 | Valid Parentheses | typescript | Easy | [practice1.ts](solutions/typescript/practice1.ts) | Complete |
 | Valid Phone Number | python | Medium (6 kyu) | [practice380.py](solutions/python/practice380.py) | Complete |
-| Vowel and Consonant Counter | python | Unspecified | [practice355.py](solutions/python/practice355.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
+| Vowel and Consonant Counter | python | Easy | [practice355.py](solutions/python/practice355.py) | Complete |
 | Vowel Recognition | python | Medium (6 kyu) | [practice168.py](solutions/python/practice168.py) | Complete |
 | Weighted Word Mapping | python | Easy | [practice313.py](solutions/python/practice313.py) | Complete |
 | WeIrD StRiNg CaSe | python | Medium (6 kyu) | [practice209.py](solutions/python/practice209.py) | Complete |
@@ -506,7 +506,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 ## Solutions Needing Attention
 
 These solutions need headers, test cases, or implementation fixes. They are ideal for contributor PRs.
-**Total needing attention:** 38
+**Total needing attention:** 37
 
 | Problem | Language | File | Needs |
 |---|---|---|---|
@@ -518,7 +518,6 @@ These solutions need headers, test cases, or implementation fixes. They are idea
 | Jumping on the Clouds | python | [practice332.py](solutions/python/practice332.py) | Incomplete Header (Note or Topic (missing)) |
 | Bigger is Greater | python | [practice333.py](solutions/python/practice333.py) | Incomplete Header (Note or Topic (missing)) |
 | Generate Parentheses | python | [practice341.py](solutions/python/practice341.py) | Incomplete Header (Note or Topic (missing)) |
-| Vowel and Consonant Counter | python | [practice355.py](solutions/python/practice355.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | Minimum Distances | python | [practice356.py](solutions/python/practice356.py) | Incomplete Header (Note or Topic (missing)) |
 | Fair Rations | python | [practice357.py](solutions/python/practice357.py) | Incomplete Header (Note or Topic (missing)) |
 | ACM ICPC Team | python | [practice358.py](solutions/python/practice358.py) | Incomplete Header (Note or Topic (missing)) |
