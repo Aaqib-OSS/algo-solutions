@@ -1147,7 +1147,7 @@
       "Strings"
     ],
     "note": "Brute force: tries swapping every pair of positions in a and checks whether the swapped string equals b",
-    "lines": 28,
+    "lines": 35,
     "hasTest": true,
     "testPath": "tests/python/test_practice107.py",
     "path": "solutions/python/practice107.py",
