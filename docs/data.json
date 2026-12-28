@@ -361,6 +361,27 @@
     "community": []
   },
   {
+    "name": "practice11",
+    "language": "java",
+    "filename": "practice11.java",
+    "problem": "Product of Array Except Self",
+    "problemKey": "src:leetcode.com/problems/product-of-array-except-self",
+    "source": "https://leetcode.com/problems/product-of-array-except-self/",
+    "platform": "LeetCode",
+    "difficulty": "Medium",
+    "difficultyLabel": "Medium",
+    "topics": [
+      "Arrays",
+      "Prefix Sum"
+    ],
+    "note": "Combine the products to the left and right of each index without division. Time Complexity: O(n) Space Complexity: O(1) (excluding the input and output arrays)",
+    "lines": 53,
+    "hasTest": true,
+    "testPath": "tests/java/test_practice11.java",
+    "path": "solutions/java/practice11.java",
+    "community": []
+  },
+  {
     "name": "practice2",
     "language": "java",
     "filename": "practice2.java",
@@ -1049,7 +1070,15 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice1.py",
     "path": "solutions/python/practice1.py",
-    "community": []
+    "community": [
+      {
+        "author": "flaviomartil",
+        "filename": "flaviomartil.py",
+        "note": "Tracks attacks with three sets (columns, main diagonals, anti-diagonals) instead of scanning a 2D board. A cell (r,c) is safe when c is unoccupied, r-c is not on the main diagonal, and r+c is not on the anti-diagonal.",
+        "lines": 22,
+        "path": "solutions/python/community/practice1/flaviomartil.py"
+      }
+    ]
   },
   {
     "name": "practice10",
