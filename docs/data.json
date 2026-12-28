@@ -1587,10 +1587,10 @@
     "difficultyLabel": "Easy",
     "topics": [
       "Arrays",
-      "Hash Table"
+      "Two Pointers"
     ],
-    "note": "Converts the array to a set to drop duplicates, then returns how many distinct values remain.",
-    "lines": 12,
+    "note": "Overwrites the front of the list with each new value, in place. O(n) time, O(1) space.",
+    "lines": 20,
     "hasTest": true,
     "testPath": "tests/python/test_practice135.py",
     "path": "solutions/python/practice135.py",
