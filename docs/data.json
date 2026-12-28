@@ -737,6 +737,28 @@
     "community": []
   },
   {
+    "name": "practice19",
+    "language": "javascript",
+    "filename": "practice19.js",
+    "problem": "Subarray Sum Equals K",
+    "problemKey": "src:leetcode.com/problems/subarray-sum-equals-k",
+    "source": "https://leetcode.com/problems/subarray-sum-equals-k/",
+    "platform": "LeetCode",
+    "difficulty": "Medium",
+    "difficultyLabel": "Medium",
+    "topics": [
+      "Arrays",
+      "Hash Table",
+      "Prefix Sum"
+    ],
+    "note": "Count earlier prefix sums equal to curSum - k using a Map. O(n) time, O(n) space.",
+    "lines": 28,
+    "hasTest": true,
+    "testPath": "tests/javascript/test_practice19.js",
+    "path": "solutions/javascript/practice19.js",
+    "community": []
+  },
+  {
     "name": "practice2",
     "language": "javascript",
     "filename": "practice2.js",
@@ -754,6 +776,27 @@
     "hasTest": true,
     "testPath": "tests/javascript/test_practice2.js",
     "path": "solutions/javascript/practice2.js",
+    "community": []
+  },
+  {
+    "name": "practice21",
+    "language": "javascript",
+    "filename": "practice21.js",
+    "problem": "Squares of a Sorted Array",
+    "problemKey": "src:leetcode.com/problems/squares-of-a-sorted-array",
+    "source": "https://leetcode.com/problems/squares-of-a-sorted-array/",
+    "platform": "LeetCode",
+    "difficulty": "Easy",
+    "difficultyLabel": "Easy",
+    "topics": [
+      "Arrays",
+      "Two Pointers"
+    ],
+    "note": "Two-pointer scan from both ends filling squares from largest to smallest. O(n) time, O(n) space.",
+    "lines": 34,
+    "hasTest": true,
+    "testPath": "tests/javascript/test_practice21.js",
+    "path": "solutions/javascript/practice21.js",
     "community": []
   },
   {
