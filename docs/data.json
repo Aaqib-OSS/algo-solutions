@@ -5832,10 +5832,12 @@
     "difficulty": "Easy",
     "difficultyLabel": "Easy",
     "topics": [
-      "Searching"
+      "Strings",
+      "Hash Table",
+      "Math"
     ],
-    "note": "",
-    "lines": 12,
+    "note": "Calculates the difference between the ASCII value sums of strings t and s to find the extra added character. Time Complexity: O(n) Space Complexity: O(n)",
+    "lines": 16,
     "hasTest": true,
     "testPath": "tests/python/test_practice339.py",
     "path": "solutions/python/practice339.py",
