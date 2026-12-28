@@ -779,6 +779,27 @@
     "community": []
   },
   {
+    "name": "practice20",
+    "language": "javascript",
+    "filename": "practice20.js",
+    "problem": "Majority Element",
+    "problemKey": "src:geeksforgeeks.org/problems/majority-element-1587115620",
+    "source": "https://www.geeksforgeeks.org/problems/majority-element-1587115620/1",
+    "platform": "GeeksforGeeks",
+    "difficulty": "Medium",
+    "difficultyLabel": "Medium",
+    "topics": [
+      "Arrays",
+      "Hash Table"
+    ],
+    "note": "Counts element frequencies with a Map and returns the value appearing > n / 2 times, else -1. O(n) time, O(n) space.",
+    "lines": 27,
+    "hasTest": true,
+    "testPath": "tests/javascript/test_practice20.js",
+    "path": "solutions/javascript/practice20.js",
+    "community": []
+  },
+  {
     "name": "practice21",
     "language": "javascript",
     "filename": "practice21.js",
@@ -1085,7 +1106,7 @@
       "Math"
     ],
     "note": "Brute-force the range and count values whose decimal digits are all distinct.",
-    "lines": 27,
+    "lines": 34,
     "hasTest": true,
     "testPath": "tests/python/test_practice103.py",
     "path": "solutions/python/practice103.py",
