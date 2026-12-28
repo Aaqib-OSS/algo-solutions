@@ -822,6 +822,27 @@
     "community": []
   },
   {
+    "name": "practice23",
+    "language": "javascript",
+    "filename": "practice23.js",
+    "problem": "Find the Missing Number",
+    "problemKey": "src:leetcode.com/problems/missing-number",
+    "source": "https://leetcode.com/problems/missing-number/",
+    "platform": "LeetCode",
+    "difficulty": "Easy",
+    "difficultyLabel": "Easy",
+    "topics": [
+      "Arrays",
+      "Sorting"
+    ],
+    "note": "Sorts the array and finds the first gap between consecutive numbers. O(n log n) time, O(n) space.",
+    "lines": 24,
+    "hasTest": true,
+    "testPath": "tests/javascript/test_practice23.js",
+    "path": "solutions/javascript/practice23.js",
+    "community": []
+  },
+  {
     "name": "practice3",
     "language": "javascript",
     "filename": "practice3.js",
@@ -1085,7 +1106,7 @@
       "Greedy"
     ],
     "note": "Greedy loop: halve even numbers; for odd numbers subtract 1, unless (n - 1) / 2 is odd and not 1, where adding 1 reaches a shorter chain of halvings",
-    "lines": 18,
+    "lines": 25,
     "hasTest": true,
     "testPath": "tests/python/test_practice105.py",
     "path": "solutions/python/practice105.py",
