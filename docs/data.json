@@ -716,6 +716,27 @@
     "community": []
   },
   {
+    "name": "practice18",
+    "language": "javascript",
+    "filename": "practice18.js",
+    "problem": "Unique Paths",
+    "problemKey": "src:leetcode.com/problems/unique-paths",
+    "source": "https://leetcode.com/problems/unique-paths/",
+    "platform": "LeetCode",
+    "difficulty": "Medium",
+    "difficultyLabel": "Medium",
+    "topics": [
+      "Dynamic Programming",
+      "Math"
+    ],
+    "note": "Fills an m x n DP table summing top and left neighbors. O(m * n) time, O(m * n) space.",
+    "lines": 25,
+    "hasTest": true,
+    "testPath": "tests/javascript/test_practice18.js",
+    "path": "solutions/javascript/practice18.js",
+    "community": []
+  },
+  {
     "name": "practice2",
     "language": "javascript",
     "filename": "practice2.js",
