@@ -6178,14 +6178,14 @@
     "problemKey": "title:vowel and consonant counter",
     "source": "",
     "platform": "Unspecified",
-    "difficulty": "Unspecified",
-    "difficultyLabel": "",
+    "difficulty": "Easy",
+    "difficultyLabel": "Easy",
     "topics": [
-      "Hash Table",
-      "Strings"
+      "Strings",
+      "Loops"
     ],
-    "note": "Counts vowels and consonants in text",
-    "lines": 12,
+    "note": "Reads n lines of text, counts total vowels and lowercase ASCII consonants, prints running totals per line, and finally prints their product.",
+    "lines": 14,
     "hasTest": true,
     "testPath": "tests/python/test_practice355.py",
     "path": "solutions/python/practice355.py",
