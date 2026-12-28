@@ -1156,7 +1156,7 @@
       "Math"
     ],
     "note": "Sorts the array, then scans neighbouring elements for the first gap; the missing number is one more than the element before the gap",
-    "lines": 21,
+    "lines": 22,
     "hasTest": true,
     "testPath": "tests/python/test_practice109.py",
     "path": "solutions/python/practice109.py",
@@ -2199,7 +2199,7 @@
       "Bit Manipulation"
     ],
     "note": "Creates an array using start + 2 * i and returns the XOR of all its elements.",
-    "lines": 20,
+    "lines": 26,
     "hasTest": true,
     "testPath": "tests/python/test_practice167.py",
     "path": "solutions/python/practice167.py",
