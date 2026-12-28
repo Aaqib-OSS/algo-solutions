@@ -2135,7 +2135,7 @@
       "Stack & Queue"
     ],
     "note": "Removes the outermost opening and closing parentheses from each primitive valid parentheses string.",
-    "lines": 26,
+    "lines": 31,
     "hasTest": true,
     "testPath": "tests/python/test_practice164.py",
     "path": "solutions/python/practice164.py",
