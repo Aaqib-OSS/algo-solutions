@@ -800,6 +800,28 @@
     "community": []
   },
   {
+    "name": "practice22",
+    "language": "javascript",
+    "filename": "practice22.js",
+    "problem": "Next Greater Element I",
+    "problemKey": "src:leetcode.com/problems/next-greater-element-i",
+    "source": "https://leetcode.com/problems/next-greater-element-i/",
+    "platform": "LeetCode",
+    "difficulty": "Easy",
+    "difficultyLabel": "Easy",
+    "topics": [
+      "Arrays",
+      "Stack & Queue",
+      "Hash Table"
+    ],
+    "note": "Monotonic stack precomputes next greater values for nums2. O(n + m) time, O(m) space.",
+    "lines": 27,
+    "hasTest": true,
+    "testPath": "tests/javascript/test_practice22.js",
+    "path": "solutions/javascript/practice22.js",
+    "community": []
+  },
+  {
     "name": "practice3",
     "language": "javascript",
     "filename": "practice3.js",
