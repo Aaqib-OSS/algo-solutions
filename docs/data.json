@@ -695,6 +695,27 @@
     "community": []
   },
   {
+    "name": "practice17",
+    "language": "javascript",
+    "filename": "practice17.js",
+    "problem": "Matrix Rotate 90deg Clockwise",
+    "problemKey": "src:leetcode.com/problems/rotate-image",
+    "source": "https://leetcode.com/problems/rotate-image/",
+    "platform": "LeetCode",
+    "difficulty": "Medium",
+    "difficultyLabel": "Medium",
+    "topics": [
+      "Matrix",
+      "Simulation"
+    ],
+    "note": "Maps (i, j) to (j, rows - 1 - i) for rotations % 4 clockwise turns. O(n^2) time, O(n^2) space.",
+    "lines": 32,
+    "hasTest": true,
+    "testPath": "tests/javascript/test_practice17.js",
+    "path": "solutions/javascript/practice17.js",
+    "community": []
+  },
+  {
     "name": "practice2",
     "language": "javascript",
     "filename": "practice2.js",
