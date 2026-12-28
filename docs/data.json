@@ -653,6 +653,48 @@
     "community": []
   },
   {
+    "name": "practice15",
+    "language": "javascript",
+    "filename": "practice15.js",
+    "problem": "Product of Array Except Self",
+    "problemKey": "src:leetcode.com/problems/product-of-array-except-self",
+    "source": "https://leetcode.com/problems/product-of-array-except-self/",
+    "platform": "LeetCode",
+    "difficulty": "Medium",
+    "difficultyLabel": "Medium",
+    "topics": [
+      "Arrays",
+      "Prefix Sum"
+    ],
+    "note": "Two-pass prefix and suffix products without division. O(n) time, O(1) extra space.",
+    "lines": 31,
+    "hasTest": true,
+    "testPath": "tests/javascript/test_practice15.js",
+    "path": "solutions/javascript/practice15.js",
+    "community": []
+  },
+  {
+    "name": "practice16",
+    "language": "javascript",
+    "filename": "practice16.js",
+    "problem": "Jump Game",
+    "problemKey": "src:leetcode.com/problems/jump-game",
+    "source": "https://leetcode.com/problems/jump-game/",
+    "platform": "LeetCode",
+    "difficulty": "Medium",
+    "difficultyLabel": "Medium",
+    "topics": [
+      "Arrays",
+      "Greedy"
+    ],
+    "note": "Track the farthest reachable index; return false if an index exceeds it. O(n) time, O(1) space.",
+    "lines": 28,
+    "hasTest": true,
+    "testPath": "tests/javascript/test_practice16.js",
+    "path": "solutions/javascript/practice16.js",
+    "community": []
+  },
+  {
     "name": "practice2",
     "language": "javascript",
     "filename": "practice2.js",
