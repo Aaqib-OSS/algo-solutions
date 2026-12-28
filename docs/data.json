@@ -1324,7 +1324,15 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice118.py",
     "path": "solutions/python/practice118.py",
-    "community": []
+    "community": [
+      {
+        "author": "upeka200163",
+        "filename": "upeka200163.py",
+        "note": "Uses 6k ± 1 trial division optimization with math.isqrt() to avoid floating-point issues and skip multiples of 2 and 3. Time Complexity: O(sqrt(n)) (checks ~3x fewer divisors than naive trial division) Space Complexity: O(1)",
+        "lines": 58,
+        "path": "solutions/python/community/practice118/upeka200163.py"
+      }
+    ]
   },
   {
     "name": "practice119",
