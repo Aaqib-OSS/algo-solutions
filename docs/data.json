@@ -1974,7 +1974,7 @@
       "Strings"
     ],
     "note": "Finds the maximum number of balanced substrings with equal numbers of L and R.",
-    "lines": 27,
+    "lines": 32,
     "hasTest": true,
     "testPath": "tests/python/test_practice156.py",
     "path": "solutions/python/practice156.py",
