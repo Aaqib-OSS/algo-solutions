@@ -5,6 +5,7 @@
 
 class Solution(object):
     def countMaxOrSubsets(self, nums):
+        """Count subsets whose bitwise OR equals the maximum possible OR."""
         cur = [[]]
         for i in range(len(nums)):
             for j in range(len(cur)):
