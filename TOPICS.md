@@ -347,7 +347,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 | String incrementer | python | Medium (5 kyu) | [practice245.py](solutions/python/practice245.py) | Complete |
 | String Jump Decoder | python | Unspecified | [practice69.py](solutions/python/practice69.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | String Split Check | python | Unspecified | [practice57.py](solutions/python/practice57.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
-| String Unscrambling | python | Unspecified | [practice48.py](solutions/python/practice48.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
+| String Unscrambling | python | Unspecified | [practice48.py](solutions/python/practice48.py) | Incomplete Header (Difficulty (missing)) |
 | Strip Comments | python | Hard (4 kyu) | [practice388.py](solutions/python/practice388.py) | Complete |
 | Sun Angle | python | Easy (Simple) | [practice434.py](solutions/python/practice434.py) | Complete |
 | The Speed of Letters | python | Easy (7 kyu) | [practice410.py](solutions/python/practice410.py) | Complete |
@@ -537,7 +537,7 @@ These solutions need headers, test cases, or implementation fixes. They are idea
 | Combination Sum | python | [practice397.py](solutions/python/practice397.py) | Incomplete Header (Note or Topic (missing)) |
 | Sort Array by Increasing Frequency | python | [practice399.py](solutions/python/practice399.py) | Incomplete Header (Note or Topic (missing)) |
 | Second Largest Distinct Number | python | [practice416.py](solutions/python/practice416.py) | Incomplete Header (Note or Topic (missing)) |
-| String Unscrambling | python | [practice48.py](solutions/python/practice48.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
+| String Unscrambling | python | [practice48.py](solutions/python/practice48.py) | Incomplete Header (Difficulty (missing)) |
 | Singly Linked List Implementation | python | [practice49.py](solutions/python/practice49.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | Average Without Min and Max | python | [practice54.py](solutions/python/practice54.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | Number Power Sum | python | [practice56.py](solutions/python/practice56.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
