@@ -146,6 +146,26 @@
     "community": []
   },
   {
+    "name": "practice14",
+    "language": "cpp",
+    "filename": "practice14.cpp",
+    "problem": "Daily Temperatures",
+    "problemKey": "src:leetcode.com/problems/daily-temperatures",
+    "source": "https://leetcode.com/problems/daily-temperatures/",
+    "platform": "LeetCode",
+    "difficulty": "Medium",
+    "difficultyLabel": "Medium",
+    "topics": [
+      "Stack & Queue"
+    ],
+    "note": "Keep unresolved days on a monotonic stack. Each day is pushed and popped at most once.",
+    "lines": 24,
+    "hasTest": true,
+    "testPath": "tests/cpp/test_practice14.cpp",
+    "path": "solutions/cpp/practice14.cpp",
+    "community": []
+  },
+  {
     "name": "practice2",
     "language": "cpp",
     "filename": "practice2.cpp",
