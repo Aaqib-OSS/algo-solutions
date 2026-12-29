@@ -10,10 +10,10 @@ The folder structure remains language-based (`solutions/<language>/practice<n>.<
 - [Array](#array) (112)
 - [Dynamic Programming](#dynamic-programming) (5)
 - [Graph](#graph) (2)
-- [Hash Map / Set](#hash-map--set) (7)
+- [Hash Map / Set](#hash-map--set) (6)
 - [Math](#math) (76)
 - [Sorting & Search](#sorting--search) (11)
-- [String](#string) (102)
+- [String](#string) (103)
 - [Tree](#tree) (4)
 - [Unclassified](#unclassified) (116)
 
@@ -21,10 +21,10 @@ The folder structure remains language-based (`solutions/<language>/practice<n>.<
 
 Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFICULTY_RANKING.md)).
 
-- **Easy**: 249
+- **Easy**: 250
 - **Medium**: 152
 - **Hard**: 21
-- **Unspecified**: 13
+- **Unspecified**: 12
 
 ## Array
 
@@ -166,7 +166,6 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 |---|---|---|---|---|
 | Between Two Sets | python | Easy | [practice298.py](solutions/python/practice298.py) | Complete |
 | collections.Counter() | python | Easy | [practice170.py](solutions/python/practice170.py) | Complete |
-| Frequency Counter | python | Unspecified | [practice65.py](solutions/python/practice65.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | Frequency Sorting | python | Easy (Simple+) | [practice36.py](solutions/python/practice36.py) | Complete |
 | Ice Cream Parlor | python | Easy | [practice430.py](solutions/python/practice430.py) | Complete |
 | Non-Divisible Subset | python | Medium | [practice310.py](solutions/python/practice310.py) | Complete |
@@ -306,6 +305,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 | First Letter to Appear Twice | cpp | Easy | [practice10.cpp](solutions/cpp/practice10.cpp) | Complete |
 | First Letter to Appear Twice | python | Easy | [practice10.py](solutions/python/practice10.py) | Complete |
 | First Matching Character From Both Ends | python | Easy | [practice178.py](solutions/python/practice178.py) | Complete |
+| Frequency Counter | python | Easy | [practice65.py](solutions/python/practice65.py) | Complete |
 | Generate Palindrome ASCII | python | Easy | [practice31.py](solutions/python/practice31.py) | Complete |
 | Generate Parentheses | python | Medium | [practice341.py](solutions/python/practice341.py) | Incomplete Header (Note or Topic (missing)) |
 | Group Anagrams | javascript | Medium | [practice4.js](solutions/javascript/practice4.js) | Complete |
@@ -509,7 +509,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 ## Solutions Needing Attention
 
 These solutions need headers, test cases, or implementation fixes. They are ideal for contributor PRs.
-**Total needing attention:** 37
+**Total needing attention:** 36
 
 | Problem | Language | File | Needs |
 |---|---|---|---|
@@ -542,7 +542,6 @@ These solutions need headers, test cases, or implementation fixes. They are idea
 | Average Without Min and Max | python | [practice54.py](solutions/python/practice54.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | Number Power Sum | python | [practice56.py](solutions/python/practice56.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | String Split Check | python | [practice57.py](solutions/python/practice57.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
-| Frequency Counter | python | [practice65.py](solutions/python/practice65.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | Filter Strings by Substring | python | [practice67.py](solutions/python/practice67.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | Fibonacci Sequence Generator | python | [practice68.py](solutions/python/practice68.py) | Incomplete Header (Source (blank)) |
 | String Jump Decoder | python | [practice69.py](solutions/python/practice69.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
