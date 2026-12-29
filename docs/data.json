@@ -2082,7 +2082,7 @@
       "Math"
     ],
     "note": "Generates all subsets and counts those whose bitwise OR equals the maximum possible OR.",
-    "lines": 30,
+    "lines": 31,
     "hasTest": true,
     "testPath": "tests/python/test_practice157.py",
     "path": "solutions/python/practice157.py",
