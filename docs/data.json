@@ -2507,7 +2507,7 @@
       "Greedy"
     ],
     "note": "Calculates the maximum number of water bottles that can be consumed through repeated exchanges of empty bottles.",
-    "lines": 21,
+    "lines": 22,
     "hasTest": true,
     "testPath": "tests/python/test_practice177.py",
     "path": "solutions/python/practice177.py",
