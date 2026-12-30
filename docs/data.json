@@ -926,6 +926,68 @@
     "community": []
   },
   {
+    "name": "practice25",
+    "language": "javascript",
+    "filename": "practice25.js",
+    "problem": "Length of Last Word",
+    "problemKey": "src:leetcode.com/problems/length-of-last-word",
+    "source": "https://leetcode.com/problems/length-of-last-word/",
+    "platform": "LeetCode",
+    "difficulty": "Easy",
+    "difficultyLabel": "Easy",
+    "topics": [
+      "Strings"
+    ],
+    "note": "Trims surrounding whitespace and splits on spaces to measure the last word. O(n) time, O(n) space.",
+    "lines": 22,
+    "hasTest": true,
+    "testPath": "tests/javascript/test_practice25.js",
+    "path": "solutions/javascript/practice25.js",
+    "community": []
+  },
+  {
+    "name": "practice26",
+    "language": "javascript",
+    "filename": "practice26.js",
+    "problem": "First Letter to Appear Twice",
+    "problemKey": "src:leetcode.com/problems/first-letter-to-appear-twice",
+    "source": "https://leetcode.com/problems/first-letter-to-appear-twice/",
+    "platform": "LeetCode",
+    "difficulty": "Easy",
+    "difficultyLabel": "Easy",
+    "topics": [
+      "Strings",
+      "Hash Table"
+    ],
+    "note": "Tracks visited characters in a Set and returns the first repeat, or null if none exists. O(n) time, O(n) space.",
+    "lines": 28,
+    "hasTest": true,
+    "testPath": "tests/javascript/test_practice26.js",
+    "path": "solutions/javascript/practice26.js",
+    "community": []
+  },
+  {
+    "name": "practice27",
+    "language": "javascript",
+    "filename": "practice27.js",
+    "problem": "Even Fibonacci Numbers Sum",
+    "problemKey": "src:projecteuler.net/problem=2",
+    "source": "https://projecteuler.net/problem=2",
+    "platform": "Project Euler",
+    "difficulty": "Easy",
+    "difficultyLabel": "1%",
+    "topics": [
+      "Math",
+      "Iteration"
+    ],
+    "note": "Iterates through Fibonacci numbers up to limit, adding each even term to the running total. O(log limit) time, O(1) space.",
+    "lines": 29,
+    "hasTest": true,
+    "testPath": "tests/javascript/test_practice27.js",
+    "path": "solutions/javascript/practice27.js",
+    "community": []
+  },
+  {
     "name": "practice3",
     "language": "javascript",
     "filename": "practice3.js",
