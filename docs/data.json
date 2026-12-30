@@ -7947,7 +7947,7 @@
       "Hash Table"
     ],
     "note": "",
-    "lines": 38,
+    "lines": 39,
     "hasTest": true,
     "testPath": "tests/python/test_practice425.py",
     "path": "solutions/python/practice425.py",
