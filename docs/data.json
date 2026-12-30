@@ -988,6 +988,47 @@
     "community": []
   },
   {
+    "name": "practice28",
+    "language": "javascript",
+    "filename": "practice28.js",
+    "problem": "Koko Eating Bananas",
+    "problemKey": "src:leetcode.com/problems/koko-eating-bananas",
+    "source": "https://leetcode.com/problems/koko-eating-bananas/",
+    "platform": "LeetCode",
+    "difficulty": "Medium",
+    "difficultyLabel": "Medium",
+    "topics": [
+      "Binary Search",
+      "Arrays"
+    ],
+    "note": "Binary searches the minimum integer eating speed k that finishes all piles within h hours. O(n log max(piles)) time, O(1) space.",
+    "lines": 36,
+    "hasTest": true,
+    "testPath": "tests/javascript/test_practice28.js",
+    "path": "solutions/javascript/practice28.js",
+    "community": []
+  },
+  {
+    "name": "practice29",
+    "language": "javascript",
+    "filename": "practice29.js",
+    "problem": "Zigzag Conversion",
+    "problemKey": "src:leetcode.com/problems/zigzag-conversion",
+    "source": "https://leetcode.com/problems/zigzag-conversion/",
+    "platform": "LeetCode",
+    "difficulty": "Medium",
+    "difficultyLabel": "Medium",
+    "topics": [
+      "Strings"
+    ],
+    "note": "Distributes characters across rows while reversing direction at the top and bottom rows. O(n) time, O(n) space.",
+    "lines": 35,
+    "hasTest": true,
+    "testPath": "tests/javascript/test_practice29.js",
+    "path": "solutions/javascript/practice29.js",
+    "community": []
+  },
+  {
     "name": "practice3",
     "language": "javascript",
     "filename": "practice3.js",
@@ -1006,6 +1047,27 @@
     "hasTest": true,
     "testPath": "tests/javascript/test_practice3.js",
     "path": "solutions/javascript/practice3.js",
+    "community": []
+  },
+  {
+    "name": "practice30",
+    "language": "javascript",
+    "filename": "practice30.js",
+    "problem": "Tribonacci Sequence",
+    "problemKey": "src:codewars.com/kata/556deca17c460c907e00000a",
+    "source": "https://www.codewars.com/kata/556deca17c460c907e00000a",
+    "platform": "Codewars",
+    "difficulty": "Medium",
+    "difficultyLabel": "6 kyu",
+    "topics": [
+      "Sequences",
+      "Math"
+    ],
+    "note": "Starts with the given 3-element signature and appends the sum of the previous three terms. O(n) time, O(n) space.",
+    "lines": 29,
+    "hasTest": true,
+    "testPath": "tests/javascript/test_practice30.js",
+    "path": "solutions/javascript/practice30.js",
     "community": []
   },
   {
