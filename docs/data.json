@@ -1133,6 +1133,27 @@
     "community": []
   },
   {
+    "name": "practice34",
+    "language": "javascript",
+    "filename": "practice34.js",
+    "problem": "Stock Span Problem",
+    "problemKey": "src:geeksforgeeks.org/problems/stock-span-problem-1587115621",
+    "source": "https://www.geeksforgeeks.org/problems/stock-span-problem-1587115621/1",
+    "platform": "GeeksforGeeks",
+    "difficulty": "Medium",
+    "difficultyLabel": "Medium",
+    "topics": [
+      "Stack & Queue",
+      "Arrays"
+    ],
+    "note": "Uses a monotonic stack of indices to compute each day's stock span. O(n) time, O(n) space.",
+    "lines": 29,
+    "hasTest": true,
+    "testPath": "tests/javascript/test_practice34.js",
+    "path": "solutions/javascript/practice34.js",
+    "community": []
+  },
+  {
     "name": "practice4",
     "language": "javascript",
     "filename": "practice4.js",
