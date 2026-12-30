@@ -4362,7 +4362,7 @@
       "Greedy"
     ],
     "note": "Takes the largest coin not exceeding the remainder.",
-    "lines": 21,
+    "lines": 22,
     "hasTest": true,
     "testPath": "tests/python/test_practice254.py",
     "path": "solutions/python/practice254.py",
@@ -7048,7 +7048,7 @@
       "Counting"
     ],
     "note": "Each uppercase letter starts a new word, so the answer is the count of uppercase letters plus one for the first word, with an empty string returning 0.",
-    "lines": 12,
+    "lines": 13,
     "hasTest": true,
     "testPath": "tests/python/test_practice382.py",
     "path": "solutions/python/practice382.py",
@@ -7090,7 +7090,7 @@
       "Hash Table"
     ],
     "note": "Count occurrences with Counter, then emit the count for every value from 0 to 100 in order; Counter returns 0 for values that never appear.",
-    "lines": 36,
+    "lines": 37,
     "hasTest": true,
     "testPath": "tests/python/test_practice384.py",
     "path": "solutions/python/practice384.py",
@@ -7172,7 +7172,7 @@
       "Parsing"
     ],
     "note": "Split the text into lines, find the earliest comment marker on each line, truncate there and rstrip trailing spaces, then rejoin the lines with newlines.",
-    "lines": 23,
+    "lines": 24,
     "hasTest": true,
     "testPath": "tests/python/test_practice388.py",
     "path": "solutions/python/practice388.py",
