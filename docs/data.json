@@ -6724,7 +6724,15 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice367.py",
     "path": "solutions/python/practice367.py",
-    "community": []
+    "community": [
+      {
+        "author": "apple01108108",
+        "filename": "apple01108108.py",
+        "note": "Sort the array and scan neighboring pairs, keeping every pair tied for the smallest gap.",
+        "lines": 17,
+        "path": "solutions/python/community/practice367/apple01108108.py"
+      }
+    ]
   },
   {
     "name": "practice368",
