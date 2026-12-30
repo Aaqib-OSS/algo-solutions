@@ -3811,7 +3811,7 @@
       "Strings"
     ],
     "note": "Checks caps, trailing !!!, and red-flag words.",
-    "lines": 31,
+    "lines": 32,
     "hasTest": true,
     "testPath": "tests/python/test_practice227.py",
     "path": "solutions/python/practice227.py",
@@ -4342,7 +4342,7 @@
       "Math"
     ],
     "note": "Appends Fizz/Buzz/Pop for multiples of 3/5/7.",
-    "lines": 20,
+    "lines": 21,
     "hasTest": true,
     "testPath": "tests/python/test_practice251.py",
     "path": "solutions/python/practice251.py",
