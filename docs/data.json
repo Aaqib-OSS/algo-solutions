@@ -7194,7 +7194,7 @@
       "Two Pointers"
     ],
     "note": "Scan from the right for the first digit smaller than its neighbour (the pivot), returning -1 if there is none; swap the pivot with the rightmost larger digit, then sort the suffix ascending for the smallest larger arrangement.",
-    "lines": 29,
+    "lines": 30,
     "hasTest": true,
     "testPath": "tests/python/test_practice389.py",
     "path": "solutions/python/practice389.py",
@@ -7905,7 +7905,7 @@
       "Two Pointers"
     ],
     "note": "",
-    "lines": 21,
+    "lines": 22,
     "hasTest": true,
     "testPath": "tests/python/test_practice423.py",
     "path": "solutions/python/practice423.py",
