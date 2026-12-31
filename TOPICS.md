@@ -11,9 +11,9 @@ The folder structure remains language-based (`solutions/<language>/practice<n>.<
 - [Dynamic Programming](#dynamic-programming) (5)
 - [Graph](#graph) (2)
 - [Hash Map / Set](#hash-map--set) (6)
-- [Math](#math) (77)
+- [Math](#math) (76)
 - [Sorting & Search](#sorting--search) (11)
-- [String](#string) (109)
+- [String](#string) (110)
 - [Tree](#tree) (4)
 - [Unclassified](#unclassified) (117)
 
@@ -21,10 +21,10 @@ The folder structure remains language-based (`solutions/<language>/practice<n>.<
 
 Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFICULTY_RANKING.md)).
 
-- **Easy**: 255
+- **Easy**: 256
 - **Medium**: 157
 - **Hard**: 21
-- **Unspecified**: 12
+- **Unspecified**: 11
 
 ## Array
 
@@ -231,7 +231,6 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 | Number of Islands | python | Medium | [practice361.py](solutions/python/practice361.py) | Incomplete Header (Note or Topic (missing)) |
 | Number of Steps to Reduce a Number to Zero | python | Easy | [practice201.py](solutions/python/practice201.py) | Complete |
 | Number of trailing zeros of N! | python | Medium (5 kyu) | [practice246.py](solutions/python/practice246.py) | Complete |
-| Number Power Sum | python | Unspecified | [practice56.py](solutions/python/practice56.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | Picking Numbers | python | Easy | [practice297.py](solutions/python/practice297.py) | Complete |
 | Power of 2 | python | Easy (Basic) | [practice371.py](solutions/python/practice371.py) | Complete |
 | Product of consecutive Fib numbers | python | Medium (5 kyu) | [practice244.py](solutions/python/practice244.py) | Complete |
@@ -335,6 +334,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 | Mumbling | python | Easy (7 kyu) | [practice438.py](solutions/python/practice438.py) | Complete |
 | Not In Place | python | Easy | [practice308.py](solutions/python/practice308.py) | Complete |
 | Number of Lines To Write String | python | Easy | [practice276.py](solutions/python/practice276.py) | Complete |
+| Number Power Sum | python | Easy | [practice56.py](solutions/python/practice56.py) | Complete |
 | Palindrome Number | python | Easy | [practice417.py](solutions/python/practice417.py) | Complete |
 | Permutation Difference between Two Strings | python | Easy | [practice147.py](solutions/python/practice147.py) | Complete |
 | Remove Outermost Parentheses | python | Easy | [practice164.py](solutions/python/practice164.py) | Complete |
@@ -519,7 +519,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 ## Solutions Needing Attention
 
 These solutions need headers, test cases, or implementation fixes. They are ideal for contributor PRs.
-**Total needing attention:** 36
+**Total needing attention:** 35
 
 | Problem | Language | File | Needs |
 |---|---|---|---|
@@ -550,7 +550,6 @@ These solutions need headers, test cases, or implementation fixes. They are idea
 | String Unscrambling | python | [practice48.py](solutions/python/practice48.py) | Incomplete Header (Difficulty (missing)) |
 | Singly Linked List Implementation | python | [practice49.py](solutions/python/practice49.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | Average Without Min and Max | python | [practice54.py](solutions/python/practice54.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
-| Number Power Sum | python | [practice56.py](solutions/python/practice56.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | String Split Check | python | [practice57.py](solutions/python/practice57.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | Filter Strings by Substring | python | [practice67.py](solutions/python/practice67.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | Fibonacci Sequence Generator | python | [practice68.py](solutions/python/practice68.py) | Incomplete Header (Source (blank)) |
