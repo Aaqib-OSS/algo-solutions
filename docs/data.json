@@ -1384,6 +1384,47 @@
     "community": []
   },
   {
+    "name": "practice45",
+    "language": "javascript",
+    "filename": "practice45.js",
+    "problem": "Truncate Sentence",
+    "problemKey": "src:leetcode.com/problems/truncate-sentence",
+    "source": "https://leetcode.com/problems/truncate-sentence/",
+    "platform": "LeetCode",
+    "difficulty": "Easy",
+    "difficultyLabel": "Easy",
+    "topics": [
+      "Strings",
+      "Arrays"
+    ],
+    "note": "Splits the sentence into words and joins only the first k words. O(n) time, O(n) space.",
+    "lines": 17,
+    "hasTest": true,
+    "testPath": "tests/javascript/test_practice45.js",
+    "path": "solutions/javascript/practice45.js",
+    "community": []
+  },
+  {
+    "name": "practice46",
+    "language": "javascript",
+    "filename": "practice46.js",
+    "problem": "Sum of Multiples",
+    "problemKey": "src:leetcode.com/problems/sum-multiples",
+    "source": "https://leetcode.com/problems/sum-multiples/",
+    "platform": "LeetCode",
+    "difficulty": "Easy",
+    "difficultyLabel": "Easy",
+    "topics": [
+      "Math"
+    ],
+    "note": "Sums all integers in [1, n] divisible by 3, 5, or 7. O(n) time, O(1) space.",
+    "lines": 24,
+    "hasTest": true,
+    "testPath": "tests/javascript/test_practice46.js",
+    "path": "solutions/javascript/practice46.js",
+    "community": []
+  },
+  {
     "name": "practice6",
     "language": "javascript",
     "filename": "practice6.js",
@@ -7939,7 +7980,7 @@
       "Strings"
     ],
     "note": "Counts case-insensitive non-space character frequencies using Counter.",
-    "lines": 20,
+    "lines": 21,
     "hasTest": true,
     "testPath": "tests/python/test_practice415.py",
     "path": "solutions/python/practice415.py",
@@ -8000,7 +8041,7 @@
       "Sorting"
     ],
     "note": "Sorts records by descending score, then by name.",
-    "lines": 21,
+    "lines": 22,
     "hasTest": true,
     "testPath": "tests/python/test_practice418.py",
     "path": "solutions/python/practice418.py",
