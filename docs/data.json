@@ -1154,6 +1154,48 @@
     "community": []
   },
   {
+    "name": "practice35",
+    "language": "javascript",
+    "filename": "practice35.js",
+    "problem": "Minimum Window Substring",
+    "problemKey": "src:leetcode.com/problems/minimum-window-substring",
+    "source": "https://leetcode.com/problems/minimum-window-substring/",
+    "platform": "LeetCode",
+    "difficulty": "Hard",
+    "difficultyLabel": "Hard",
+    "topics": [
+      "Sliding Window",
+      "Hash Table"
+    ],
+    "note": "Translates solutions/python/practice425.py using a sliding window and frequency maps. O(|s| + |t|) time, O(|s| + |t|) space.",
+    "lines": 60,
+    "hasTest": true,
+    "testPath": "tests/javascript/test_practice35.js",
+    "path": "solutions/javascript/practice35.js",
+    "community": []
+  },
+  {
+    "name": "practice36",
+    "language": "javascript",
+    "filename": "practice36.js",
+    "problem": "Course Schedule",
+    "problemKey": "src:leetcode.com/problems/course-schedule",
+    "source": "https://leetcode.com/problems/course-schedule/",
+    "platform": "LeetCode",
+    "difficulty": "Medium",
+    "difficultyLabel": "Medium",
+    "topics": [
+      "Graphs",
+      "Topological Sort"
+    ],
+    "note": "Translates solutions/python/practice426.py using DFS 3-color cycle detection. O(V + E) time, O(V + E) space.",
+    "lines": 49,
+    "hasTest": true,
+    "testPath": "tests/javascript/test_practice36.js",
+    "path": "solutions/javascript/practice36.js",
+    "community": []
+  },
+  {
     "name": "practice4",
     "language": "javascript",
     "filename": "practice4.js",
