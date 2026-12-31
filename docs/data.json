@@ -1196,6 +1196,69 @@
     "community": []
   },
   {
+    "name": "practice37",
+    "language": "javascript",
+    "filename": "practice37.js",
+    "problem": "Decode Ways",
+    "problemKey": "src:leetcode.com/problems/decode-ways",
+    "source": "https://leetcode.com/problems/decode-ways/",
+    "platform": "LeetCode",
+    "difficulty": "Medium",
+    "difficultyLabel": "Medium",
+    "topics": [
+      "Dynamic Programming",
+      "Strings"
+    ],
+    "note": "Translates solutions/python/practice428.py using bottom-up dynamic programming. O(n) time, O(n) space.",
+    "lines": 37,
+    "hasTest": true,
+    "testPath": "tests/javascript/test_practice37.js",
+    "path": "solutions/javascript/practice37.js",
+    "community": []
+  },
+  {
+    "name": "practice38",
+    "language": "javascript",
+    "filename": "practice38.js",
+    "problem": "Rotting Oranges",
+    "problemKey": "src:leetcode.com/problems/rotting-oranges",
+    "source": "https://leetcode.com/problems/rotting-oranges/",
+    "platform": "LeetCode",
+    "difficulty": "Medium",
+    "difficultyLabel": "Medium",
+    "topics": [
+      "BFS",
+      "Matrix"
+    ],
+    "note": "Translates solutions/python/practice435.py using multi-source BFS with an index pointer queue. O(r * c) time, O(r * c) space.",
+    "lines": 62,
+    "hasTest": true,
+    "testPath": "tests/javascript/test_practice38.js",
+    "path": "solutions/javascript/practice38.js",
+    "community": []
+  },
+  {
+    "name": "practice39",
+    "language": "javascript",
+    "filename": "practice39.js",
+    "problem": "Common Child",
+    "problemKey": "src:hackerrank.com/challenges/common-child",
+    "source": "https://www.hackerrank.com/challenges/common-child/problem",
+    "platform": "HackerRank",
+    "difficulty": "Medium",
+    "difficultyLabel": "Medium",
+    "topics": [
+      "Dynamic Programming",
+      "Strings"
+    ],
+    "note": "Translates solutions/python/practice437.py using rolling-row LCS dynamic programming. O(n * m) time, O(m) space.",
+    "lines": 33,
+    "hasTest": true,
+    "testPath": "tests/javascript/test_practice39.js",
+    "path": "solutions/javascript/practice39.js",
+    "community": []
+  },
+  {
     "name": "practice4",
     "language": "javascript",
     "filename": "practice4.js",
