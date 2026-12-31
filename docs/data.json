@@ -8292,7 +8292,7 @@
       "Arrays"
     ],
     "note": "",
-    "lines": 22,
+    "lines": 23,
     "hasTest": true,
     "testPath": "tests/python/test_practice436.py",
     "path": "solutions/python/practice436.py",
@@ -8313,7 +8313,7 @@
       "Strings"
     ],
     "note": "",
-    "lines": 22,
+    "lines": 23,
     "hasTest": true,
     "testPath": "tests/python/test_practice437.py",
     "path": "solutions/python/practice437.py",
