@@ -1301,6 +1301,48 @@
     "community": []
   },
   {
+    "name": "practice41",
+    "language": "javascript",
+    "filename": "practice41.js",
+    "problem": "Valid Palindrome",
+    "problemKey": "src:leetcode.com/problems/valid-palindrome",
+    "source": "https://leetcode.com/problems/valid-palindrome/",
+    "platform": "LeetCode",
+    "difficulty": "Easy",
+    "difficultyLabel": "Easy",
+    "topics": [
+      "Strings",
+      "Two Pointers"
+    ],
+    "note": "Filters non-alphanumeric characters, lowercases, and checks if the string reads the same forwards and backwards. O(n) time, O(n) space.",
+    "lines": 28,
+    "hasTest": true,
+    "testPath": "tests/javascript/test_practice41.js",
+    "path": "solutions/javascript/practice41.js",
+    "community": []
+  },
+  {
+    "name": "practice42",
+    "language": "javascript",
+    "filename": "practice42.js",
+    "problem": "Running Sum of 1d Array",
+    "problemKey": "src:leetcode.com/problems/running-sum-of-1d-array",
+    "source": "https://leetcode.com/problems/running-sum-of-1d-array/",
+    "platform": "LeetCode",
+    "difficulty": "Easy",
+    "difficultyLabel": "Easy",
+    "topics": [
+      "Arrays",
+      "Prefix Sum"
+    ],
+    "note": "Accumulates a running total across the array to build prefix sums. O(n) time, O(n) space.",
+    "lines": 24,
+    "hasTest": true,
+    "testPath": "tests/javascript/test_practice42.js",
+    "path": "solutions/javascript/practice42.js",
+    "community": []
+  },
+  {
     "name": "practice6",
     "language": "javascript",
     "filename": "practice6.js",
@@ -8187,7 +8229,7 @@
       "Hash Table"
     ],
     "note": "",
-    "lines": 14,
+    "lines": 15,
     "hasTest": true,
     "testPath": "tests/python/test_practice430.py",
     "path": "solutions/python/practice430.py",
@@ -8250,7 +8292,7 @@
       "Greedy"
     ],
     "note": "",
-    "lines": 28,
+    "lines": 29,
     "hasTest": true,
     "testPath": "tests/python/test_practice433.py",
     "path": "solutions/python/practice433.py",
