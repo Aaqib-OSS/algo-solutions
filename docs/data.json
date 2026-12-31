@@ -1280,6 +1280,27 @@
     "community": []
   },
   {
+    "name": "practice40",
+    "language": "javascript",
+    "filename": "practice40.js",
+    "problem": "Contains Duplicate",
+    "problemKey": "src:leetcode.com/problems/contains-duplicate",
+    "source": "https://leetcode.com/problems/contains-duplicate/",
+    "platform": "LeetCode",
+    "difficulty": "Easy",
+    "difficultyLabel": "Easy",
+    "topics": [
+      "Arrays",
+      "Hash Table"
+    ],
+    "note": "Checks whether an array contains any duplicate elements using a Set. O(n) time, O(n) space.",
+    "lines": 16,
+    "hasTest": true,
+    "testPath": "tests/javascript/test_practice40.js",
+    "path": "solutions/javascript/practice40.js",
+    "community": []
+  },
+  {
     "name": "practice6",
     "language": "javascript",
     "filename": "practice6.js",
@@ -8271,7 +8292,7 @@
       "Matrix"
     ],
     "note": "",
-    "lines": 38,
+    "lines": 39,
     "hasTest": true,
     "testPath": "tests/python/test_practice435.py",
     "path": "solutions/python/practice435.py",
