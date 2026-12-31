@@ -1425,6 +1425,69 @@
     "community": []
   },
   {
+    "name": "practice47",
+    "language": "javascript",
+    "filename": "practice47.js",
+    "problem": "Number of Employees Who Met the Target",
+    "problemKey": "src:leetcode.com/problems/number-of-employees-who-met-the-target",
+    "source": "https://leetcode.com/problems/number-of-employees-who-met-the-target/",
+    "platform": "LeetCode",
+    "difficulty": "Easy",
+    "difficultyLabel": "Easy",
+    "topics": [
+      "Arrays"
+    ],
+    "note": "Counts employees whose working hours are at least target. O(n) time, O(1) space.",
+    "lines": 25,
+    "hasTest": true,
+    "testPath": "tests/javascript/test_practice47.js",
+    "path": "solutions/javascript/practice47.js",
+    "community": []
+  },
+  {
+    "name": "practice48",
+    "language": "javascript",
+    "filename": "practice48.js",
+    "problem": "Array Partition",
+    "problemKey": "src:leetcode.com/problems/array-partition",
+    "source": "https://leetcode.com/problems/array-partition/",
+    "platform": "LeetCode",
+    "difficulty": "Easy",
+    "difficultyLabel": "Easy",
+    "topics": [
+      "Arrays",
+      "Greedy",
+      "Sorting"
+    ],
+    "note": "Sorts a copy of the array and sums elements at even indices to maximize pair minimums. O(n log n) time, O(n) space.",
+    "lines": 23,
+    "hasTest": true,
+    "testPath": "tests/javascript/test_practice48.js",
+    "path": "solutions/javascript/practice48.js",
+    "community": []
+  },
+  {
+    "name": "practice49",
+    "language": "javascript",
+    "filename": "practice49.js",
+    "problem": "Find Numbers with Even Number of Digits",
+    "problemKey": "src:leetcode.com/problems/find-numbers-with-even-number-of-digits",
+    "source": "https://leetcode.com/problems/find-numbers-with-even-number-of-digits/",
+    "platform": "LeetCode",
+    "difficulty": "Easy",
+    "difficultyLabel": "Easy",
+    "topics": [
+      "Arrays",
+      "Math"
+    ],
+    "note": "Counts integers whose decimal representation has an even number of digits. O(n * d) time, O(1) space.",
+    "lines": 25,
+    "hasTest": true,
+    "testPath": "tests/javascript/test_practice49.js",
+    "path": "solutions/javascript/practice49.js",
+    "community": []
+  },
+  {
     "name": "practice6",
     "language": "javascript",
     "filename": "practice6.js",
