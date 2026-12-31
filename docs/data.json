@@ -8485,13 +8485,14 @@
     "problemKey": "title:number power sum",
     "source": "",
     "platform": "Unspecified",
-    "difficulty": "Unspecified",
-    "difficultyLabel": "",
+    "difficulty": "Easy",
+    "difficultyLabel": "Easy",
     "topics": [
-      "Math"
+      "Math",
+      "Strings"
     ],
     "note": "Reverse digits, raise each digit to the power, and concatenate results",
-    "lines": 38,
+    "lines": 40,
     "hasTest": true,
     "testPath": "tests/python/test_practice56.py",
     "path": "solutions/python/practice56.py",
