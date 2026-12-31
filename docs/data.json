@@ -2653,7 +2653,7 @@
       "General"
     ],
     "note": "Sorts people by age and formats their names with Mr. or Ms. using a decorator.",
-    "lines": 18,
+    "lines": 19,
     "hasTest": true,
     "testPath": "tests/python/test_practice174.py",
     "path": "solutions/python/practice174.py",
