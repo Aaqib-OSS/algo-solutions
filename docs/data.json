@@ -1364,6 +1364,26 @@
     "community": []
   },
   {
+    "name": "practice44",
+    "language": "javascript",
+    "filename": "practice44.js",
+    "problem": "Number of 1 Bits",
+    "problemKey": "src:leetcode.com/problems/number-of-1-bits",
+    "source": "https://leetcode.com/problems/number-of-1-bits/",
+    "platform": "LeetCode",
+    "difficulty": "Easy",
+    "difficultyLabel": "Easy",
+    "topics": [
+      "Bit Manipulation"
+    ],
+    "note": "Converts an unsigned 32-bit integer to binary and counts its set bits (1s). O(1) time, O(1) space.",
+    "lines": 24,
+    "hasTest": true,
+    "testPath": "tests/javascript/test_practice44.js",
+    "path": "solutions/javascript/practice44.js",
+    "community": []
+  },
+  {
     "name": "practice6",
     "language": "javascript",
     "filename": "practice6.js",
@@ -8000,7 +8020,7 @@
       "Math"
     ],
     "note": "Separately sums even and odd values from a list.",
-    "lines": 18,
+    "lines": 19,
     "hasTest": true,
     "testPath": "tests/python/test_practice419.py",
     "path": "solutions/python/practice419.py",
@@ -8040,7 +8060,7 @@
       "Stack & Queue"
     ],
     "note": "Removes parenthesized text, including nested groups.",
-    "lines": 21,
+    "lines": 22,
     "hasTest": true,
     "testPath": "tests/python/test_practice420.py",
     "path": "solutions/python/practice420.py",
