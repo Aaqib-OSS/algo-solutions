@@ -69,7 +69,15 @@
     "hasTest": true,
     "testPath": "tests/cpp/test_practice1.cpp",
     "path": "solutions/cpp/practice1.cpp",
-    "community": []
+    "community": [
+      {
+        "author": "simarjeetsinghhh",
+        "filename": "simarjeetsinghhh.cpp",
+        "note": "Uses an unordered_map for efficient O(n) lookup",
+        "lines": 18,
+        "path": "solutions/cpp/community/practice1/simarjeetsinghhh.cpp"
+      }
+    ]
   },
   {
     "name": "practice10",
