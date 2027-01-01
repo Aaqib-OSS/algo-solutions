@@ -1673,6 +1673,26 @@
     "community": []
   },
   {
+    "name": "practice58",
+    "language": "javascript",
+    "filename": "practice58.js",
+    "problem": "Trim Trailing Vowels",
+    "problemKey": "src:leetcode.com/problems/trim-trailing-vowels",
+    "source": "https://leetcode.com/problems/trim-trailing-vowels/",
+    "platform": "LeetCode",
+    "difficulty": "Easy",
+    "difficultyLabel": "Easy",
+    "topics": [
+      "Strings"
+    ],
+    "note": "Walks backward from the end of the string to skip consecutive lowercase vowels. O(n) time, O(n) space.",
+    "lines": 23,
+    "hasTest": true,
+    "testPath": "tests/javascript/test_practice58.js",
+    "path": "solutions/javascript/practice58.js",
+    "community": []
+  },
+  {
     "name": "practice6",
     "language": "javascript",
     "filename": "practice6.js",
@@ -4047,7 +4067,7 @@
       "Strings"
     ],
     "note": "Decodes Roman numerals into integers using subtraction when a smaller value precedes a larger value.",
-    "lines": 33,
+    "lines": 38,
     "hasTest": true,
     "testPath": "tests/python/test_practice214.py",
     "path": "solutions/python/practice214.py",
@@ -4067,7 +4087,7 @@
       "Strings"
     ],
     "note": "Converts a title to title case while keeping specified minor words lowercase, except for the first word.",
-    "lines": 18,
+    "lines": 23,
     "hasTest": true,
     "testPath": "tests/python/test_practice215.py",
     "path": "solutions/python/practice215.py",
