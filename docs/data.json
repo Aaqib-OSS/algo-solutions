@@ -1631,6 +1631,27 @@
     "community": []
   },
   {
+    "name": "practice56",
+    "language": "javascript",
+    "filename": "practice56.js",
+    "problem": "Permutation Difference between Two Strings",
+    "problemKey": "src:leetcode.com/problems/permutation-difference-between-two-strings",
+    "source": "https://leetcode.com/problems/permutation-difference-between-two-strings/",
+    "platform": "LeetCode",
+    "difficulty": "Easy",
+    "difficultyLabel": "Easy",
+    "topics": [
+      "Hash Table",
+      "Strings"
+    ],
+    "note": "Maps each character in t to its index and sums absolute index differences for s. O(n) time, O(n) space.",
+    "lines": 28,
+    "hasTest": true,
+    "testPath": "tests/javascript/test_practice56.js",
+    "path": "solutions/javascript/practice56.js",
+    "community": []
+  },
+  {
     "name": "practice6",
     "language": "javascript",
     "filename": "practice6.js",
