@@ -1548,6 +1548,27 @@
     "community": []
   },
   {
+    "name": "practice52",
+    "language": "javascript",
+    "filename": "practice52.js",
+    "problem": "First Matching Character From Both Ends",
+    "problemKey": "src:leetcode.com/problems/first-matching-character-from-both-ends",
+    "source": "https://leetcode.com/problems/first-matching-character-from-both-ends/",
+    "platform": "LeetCode",
+    "difficulty": "Easy",
+    "difficultyLabel": "Easy",
+    "topics": [
+      "Strings",
+      "Two Pointers"
+    ],
+    "note": "Scans from the left to find the smallest index matching its mirrored character. O(n) time, O(1) space.",
+    "lines": 24,
+    "hasTest": true,
+    "testPath": "tests/javascript/test_practice52.js",
+    "path": "solutions/javascript/practice52.js",
+    "community": []
+  },
+  {
     "name": "practice6",
     "language": "javascript",
     "filename": "practice6.js",
