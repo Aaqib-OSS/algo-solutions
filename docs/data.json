@@ -3886,7 +3886,7 @@
       "Strings"
     ],
     "note": "Calculates the total score of words based on whether each word contains an even or odd number of vowels.",
-    "lines": 25,
+    "lines": 26,
     "hasTest": true,
     "testPath": "tests/python/test_practice205.py",
     "path": "solutions/python/practice205.py",
