@@ -4107,7 +4107,7 @@
       "General"
     ],
     "note": "Calculates the total worth of Good and Evil armies and determines the winner by comparing their scores.",
-    "lines": 39,
+    "lines": 44,
     "hasTest": true,
     "testPath": "tests/python/test_practice216.py",
     "path": "solutions/python/practice216.py",
@@ -4127,7 +4127,7 @@
       "General"
     ],
     "note": "Reverses the order of 8-bit data blocks while preserving the order of bits within each block.",
-    "lines": 20,
+    "lines": 25,
     "hasTest": true,
     "testPath": "tests/python/test_practice217.py",
     "path": "solutions/python/practice217.py",
