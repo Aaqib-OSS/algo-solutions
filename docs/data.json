@@ -1693,6 +1693,27 @@
     "community": []
   },
   {
+    "name": "practice59",
+    "language": "javascript",
+    "filename": "practice59.js",
+    "problem": "Sum of Values at Indices With K Set Bits",
+    "problemKey": "src:leetcode.com/problems/sum-of-values-at-indices-with-k-set-bits",
+    "source": "https://leetcode.com/problems/sum-of-values-at-indices-with-k-set-bits/",
+    "platform": "LeetCode",
+    "difficulty": "Easy",
+    "difficultyLabel": "Easy",
+    "topics": [
+      "Arrays",
+      "Bit Manipulation"
+    ],
+    "note": "Sums elements whose index has exactly k set bits in binary. O(n log n) time, O(1) space.",
+    "lines": 42,
+    "hasTest": true,
+    "testPath": "tests/javascript/test_practice59.js",
+    "path": "solutions/javascript/practice59.js",
+    "community": []
+  },
+  {
     "name": "practice6",
     "language": "javascript",
     "filename": "practice6.js",
@@ -4169,7 +4190,7 @@
       "Math"
     ],
     "note": "Returns the most frequent number in an array, choosing the largest number when frequencies are tied.",
-    "lines": 11,
+    "lines": 16,
     "hasTest": true,
     "testPath": "tests/python/test_practice219.py",
     "path": "solutions/python/practice219.py",
