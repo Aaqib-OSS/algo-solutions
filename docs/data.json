@@ -841,6 +841,26 @@
     "community": []
   },
   {
+    "name": "practice209",
+    "language": "javascript",
+    "filename": "practice209.js",
+    "problem": "WeIrD StRiNg CaSe",
+    "problemKey": "src:codewars.com/kata/52b757663a95b11b3d00062d",
+    "source": "https://www.codewars.com/kata/52b757663a95b11b3d00062d",
+    "platform": "Codewars",
+    "difficulty": "Medium",
+    "difficultyLabel": "6 kyu",
+    "topics": [
+      "Strings"
+    ],
+    "note": "Converts characters at even indices to uppercase and odd indices to lowercase, restarting the pattern for each word.",
+    "lines": 34,
+    "hasTest": true,
+    "testPath": "tests/javascript/test_practice209.js",
+    "path": "solutions/javascript/practice209.js",
+    "community": []
+  },
+  {
     "name": "practice21",
     "language": "javascript",
     "filename": "practice21.js",
@@ -1485,6 +1505,46 @@
     "hasTest": true,
     "testPath": "tests/javascript/test_practice49.js",
     "path": "solutions/javascript/practice49.js",
+    "community": []
+  },
+  {
+    "name": "practice50",
+    "language": "javascript",
+    "filename": "practice50.js",
+    "problem": "Mirror Distance of an Integer",
+    "problemKey": "src:leetcode.com/problems/mirror-distance-of-an-integer",
+    "source": "https://leetcode.com/problems/mirror-distance-of-an-integer/",
+    "platform": "LeetCode",
+    "difficulty": "Easy",
+    "difficultyLabel": "Easy",
+    "topics": [
+      "Math"
+    ],
+    "note": "Reverses the digits of n and returns the absolute difference from n. O(d) time, O(d) space.",
+    "lines": 17,
+    "hasTest": true,
+    "testPath": "tests/javascript/test_practice50.js",
+    "path": "solutions/javascript/practice50.js",
+    "community": []
+  },
+  {
+    "name": "practice51",
+    "language": "javascript",
+    "filename": "practice51.js",
+    "problem": "Kids With the Greatest Number of Candies",
+    "problemKey": "src:leetcode.com/problems/kids-with-the-greatest-number-of-candies",
+    "source": "https://leetcode.com/problems/kids-with-the-greatest-number-of-candies/",
+    "platform": "LeetCode",
+    "difficulty": "Easy",
+    "difficultyLabel": "Easy",
+    "topics": [
+      "Arrays"
+    ],
+    "note": "Finds the current maximum and checks each kid after adding extraCandies. O(n) time, O(n) space.",
+    "lines": 18,
+    "hasTest": true,
+    "testPath": "tests/javascript/test_practice51.js",
+    "path": "solutions/javascript/practice51.js",
     "community": []
   },
   {
