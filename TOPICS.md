@@ -7,7 +7,7 @@ The folder structure remains language-based (`solutions/<language>/practice<n>.<
 
 ## Categories
 
-- [Array](#array) (122)
+- [Array](#array) (123)
 - [Dynamic Programming](#dynamic-programming) (5)
 - [Graph](#graph) (3)
 - [Hash Map / Set](#hash-map--set) (6)
@@ -15,7 +15,7 @@ The folder structure remains language-based (`solutions/<language>/practice<n>.<
 - [Sorting & Search](#sorting--search) (11)
 - [String](#string) (114)
 - [Tree](#tree) (4)
-- [Unclassified](#unclassified) (117)
+- [Unclassified](#unclassified) (116)
 
 ## Difficulty Breakdown
 
@@ -71,6 +71,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 | Jump Game | javascript | Medium | [practice16.js](solutions/javascript/practice16.js) | Complete |
 | Jump Game | python | Medium | [practice132.py](solutions/python/practice132.py) | Complete |
 | Jump Game II | python | Medium | [practice334.py](solutions/python/practice334.py) | Complete |
+| Jumping on the Clouds | python | Easy | [practice332.py](solutions/python/practice332.py) | Complete |
 | Koko Eating Bananas | javascript | Medium | [practice28.js](solutions/javascript/practice28.js) | Complete |
 | Koko Eating Bananas | python | Medium | [practice436.py](solutions/python/practice436.py) | Complete |
 | Largest Local Values in a Matrix | python | Easy | [practice151.py](solutions/python/practice151.py) | Complete |
@@ -478,7 +479,6 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 | Implement Atoi | python | Medium | [practice354.py](solutions/python/practice354.py) | Complete |
 | Insert Greatest Common Divisors in Linked List | python | Medium | [practice160.py](solutions/python/practice160.py) | Complete |
 | IP Validation | python | Medium (6 kyu) | [practice211.py](solutions/python/practice211.py) | Complete |
-| Jumping on the Clouds | python | Easy | [practice332.py](solutions/python/practice332.py) | Incomplete Header (Note or Topic (missing)) |
 | Kadane's Algorithm | python | Medium | [practice264.py](solutions/python/practice264.py) | Complete |
 | Keyboard Row | python | Easy | [practice273.py](solutions/python/practice273.py) | Complete |
 | Kth Largest in a Stream | python | Medium | [practice344.py](solutions/python/practice344.py) | Complete |
@@ -534,7 +534,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 ## Solutions Needing Attention
 
 These solutions need headers, test cases, or implementation fixes. They are ideal for contributor PRs.
-**Total needing attention:** 35
+**Total needing attention:** 34
 
 | Problem | Language | File | Needs |
 |---|---|---|---|
@@ -543,7 +543,6 @@ These solutions need headers, test cases, or implementation fixes. They are idea
 | Character Year Count Mapping | python | [practice237.py](solutions/python/practice237.py) | Incomplete Header (Source (blank)) |
 | Cable Connection Optimization | python | [practice3.py](solutions/python/practice3.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | Print in Order | python | [practice329.py](solutions/python/practice329.py) | Incomplete Header (Note or Topic (missing)) |
-| Jumping on the Clouds | python | [practice332.py](solutions/python/practice332.py) | Incomplete Header (Note or Topic (missing)) |
 | Bigger is Greater | python | [practice333.py](solutions/python/practice333.py) | Incomplete Header (Note or Topic (missing)) |
 | Generate Parentheses | python | [practice341.py](solutions/python/practice341.py) | Incomplete Header (Note or Topic (missing)) |
 | Minimum Distances | python | [practice356.py](solutions/python/practice356.py) | Incomplete Header (Note or Topic (missing)) |
