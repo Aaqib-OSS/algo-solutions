@@ -4258,7 +4258,7 @@
       "Math"
     ],
     "note": "Returns the sum of cubed odd integers, or None if the array contains a non-integer value.",
-    "lines": 19,
+    "lines": 20,
     "hasTest": true,
     "testPath": "tests/python/test_practice222.py",
     "path": "solutions/python/practice222.py",
