@@ -39,7 +39,15 @@
     "hasTest": true,
     "testPath": "tests/c/test_practice2.c",
     "path": "solutions/c/practice2.c",
-    "community": []
+    "community": [
+      {
+        "author": "simarjeetsinghhh",
+        "filename": "simarjeetsinghhh.c",
+        "note": "Uses Kadane's algorithm to track the maximum subarray sum in a single O(n) pass.",
+        "lines": 23,
+        "path": "solutions/c/community/practice2/simarjeetsinghhh.c"
+      }
+    ]
   },
   {
     "name": "practice1",
