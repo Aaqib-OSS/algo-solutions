@@ -1772,6 +1772,26 @@
     "community": []
   },
   {
+    "name": "practice61",
+    "language": "javascript",
+    "filename": "practice61.js",
+    "problem": "Largest Number At Least Twice of Others",
+    "problemKey": "src:leetcode.com/problems/largest-number-at-least-twice-of-others",
+    "source": "https://leetcode.com/problems/largest-number-at-least-twice-of-others/",
+    "platform": "LeetCode",
+    "difficulty": "Easy",
+    "difficultyLabel": "Easy",
+    "topics": [
+      "Arrays"
+    ],
+    "note": "Returns the index of the largest element if it is at least twice every other element, otherwise returns -1.",
+    "lines": 36,
+    "hasTest": true,
+    "testPath": "tests/javascript/test_practice61.js",
+    "path": "solutions/javascript/practice61.js",
+    "community": []
+  },
+  {
     "name": "practice7",
     "language": "javascript",
     "filename": "practice7.js",
