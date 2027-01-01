@@ -6004,7 +6004,15 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice316.py",
     "path": "solutions/python/practice316.py",
-    "community": []
+    "community": [
+      {
+        "author": "upeka200163",
+        "filename": "upeka200163.py",
+        "note": "Greedy two-pointer approach with backtracking on the last '*' seen. Achieves O(1) auxiliary space instead of an O(m * n) DP table. Time Complexity: O(m * n) worst case, O(m + n) average case Space Complexity: O(1)",
+        "lines": 45,
+        "path": "solutions/python/community/practice316/upeka200163.py"
+      }
+    ]
   },
   {
     "name": "practice317",
@@ -6359,10 +6367,11 @@
     "difficulty": "Easy",
     "difficultyLabel": "Easy",
     "topics": [
-      "General"
+      "Arrays",
+      "Greedy"
     ],
-    "note": "",
-    "lines": 27,
+    "note": "Greedily jump 2 clouds ahead whenever safe (value 0); otherwise jump 1 cloud to minimize total jumps.",
+    "lines": 29,
     "hasTest": true,
     "testPath": "tests/python/test_practice332.py",
     "path": "solutions/python/practice332.py",
@@ -8022,7 +8031,7 @@
       "General"
     ],
     "note": "Greedy tracking resets start index on deficit; a global gas/cost check rejects impossible circuits.",
-    "lines": 31,
+    "lines": 32,
     "hasTest": true,
     "testPath": "tests/python/test_practice414.py",
     "path": "solutions/python/practice414.py",
@@ -9004,13 +9013,13 @@
     "problemKey": "title:string jump decoder",
     "source": "",
     "platform": "Unspecified",
-    "difficulty": "Unspecified",
-    "difficultyLabel": "",
+    "difficulty": "Easy",
+    "difficultyLabel": "Easy",
     "topics": [
       "Strings"
     ],
     "note": "Decodes string by extracting characters at even indices",
-    "lines": 15,
+    "lines": 17,
     "hasTest": true,
     "testPath": "tests/python/test_practice69.py",
     "path": "solutions/python/practice69.py",
