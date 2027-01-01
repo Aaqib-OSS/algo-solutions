@@ -82,7 +82,15 @@
     "hasTest": true,
     "testPath": "tests/cpp/test_practice10.cpp",
     "path": "solutions/cpp/practice10.cpp",
-    "community": []
+    "community": [
+      {
+        "author": "simarjeetsinghhh",
+        "filename": "simarjeetsinghhh.cpp",
+        "note": "Use a 26-element array to track which lowercase letters have already been visited while scanning the string from left to right. As soon as we encounter a letter that was marked true, we return it immediately.",
+        "lines": 17,
+        "path": "solutions/cpp/community/practice10/simarjeetsinghhh.cpp"
+      }
+    ]
   },
   {
     "name": "practice11",
