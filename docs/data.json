@@ -8957,7 +8957,7 @@
       "Strings"
     ],
     "note": "Reverse digits, raise each digit to the power, and concatenate results",
-    "lines": 40,
+    "lines": 45,
     "hasTest": true,
     "testPath": "tests/python/test_practice56.py",
     "path": "solutions/python/practice56.py",
@@ -9101,7 +9101,7 @@
       "Sorting"
     ],
     "note": "Counts string frequencies and formats descending frequency output",
-    "lines": 34,
+    "lines": 39,
     "hasTest": true,
     "testPath": "tests/python/test_practice65.py",
     "path": "solutions/python/practice65.py",
