@@ -1590,6 +1590,47 @@
     "community": []
   },
   {
+    "name": "practice54",
+    "language": "javascript",
+    "filename": "practice54.js",
+    "problem": "Remove Trailing Zeros From a String",
+    "problemKey": "src:leetcode.com/problems/remove-trailing-zeros-from-a-string",
+    "source": "https://leetcode.com/problems/remove-trailing-zeros-from-a-string/",
+    "platform": "LeetCode",
+    "difficulty": "Easy",
+    "difficultyLabel": "Easy",
+    "topics": [
+      "Strings"
+    ],
+    "note": "Removes consecutive trailing '0' characters while keeping earlier zeros intact. O(n) time, O(n) space.",
+    "lines": 16,
+    "hasTest": true,
+    "testPath": "tests/javascript/test_practice54.js",
+    "path": "solutions/javascript/practice54.js",
+    "community": []
+  },
+  {
+    "name": "practice55",
+    "language": "javascript",
+    "filename": "practice55.js",
+    "problem": "Difference Between Element Sum and Digit Sum of an Array",
+    "problemKey": "src:leetcode.com/problems/difference-between-element-sum-and-digit-sum-of-an-array",
+    "source": "https://leetcode.com/problems/difference-between-element-sum-and-digit-sum-of-an-array/",
+    "platform": "LeetCode",
+    "difficulty": "Easy",
+    "difficultyLabel": "Easy",
+    "topics": [
+      "Arrays",
+      "Math"
+    ],
+    "note": "Computes both the sum of elements and the sum of their decimal digits, then returns the absolute difference. O(n * d) time, O(1) space.",
+    "lines": 28,
+    "hasTest": true,
+    "testPath": "tests/javascript/test_practice55.js",
+    "path": "solutions/javascript/practice55.js",
+    "community": []
+  },
+  {
     "name": "practice6",
     "language": "javascript",
     "filename": "practice6.js",
@@ -8754,7 +8795,7 @@
       "Linked Lists"
     ],
     "note": "Rotates elements of a list by n steps \"\"\"Rotate the elements of lst by n steps.",
-    "lines": 56,
+    "lines": 61,
     "hasTest": true,
     "testPath": "tests/python/test_practice47.py",
     "path": "solutions/python/practice47.py",
