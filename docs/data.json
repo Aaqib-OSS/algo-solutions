@@ -1569,6 +1569,27 @@
     "community": []
   },
   {
+    "name": "practice53",
+    "language": "javascript",
+    "filename": "practice53.js",
+    "problem": "Sorting the Sentence",
+    "problemKey": "src:leetcode.com/problems/sorting-the-sentence",
+    "source": "https://leetcode.com/problems/sorting-the-sentence/",
+    "platform": "LeetCode",
+    "difficulty": "Easy",
+    "difficultyLabel": "Easy",
+    "topics": [
+      "Strings",
+      "Sorting"
+    ],
+    "note": "Sorts words by their trailing 1-based position digit and strips the digits. O(n log n) time, O(n) space.",
+    "lines": 20,
+    "hasTest": true,
+    "testPath": "tests/javascript/test_practice53.js",
+    "path": "solutions/javascript/practice53.js",
+    "community": []
+  },
+  {
     "name": "practice6",
     "language": "javascript",
     "filename": "practice6.js",
