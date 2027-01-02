@@ -1800,6 +1800,26 @@
     "community": []
   },
   {
+    "name": "practice62",
+    "language": "javascript",
+    "filename": "practice62.js",
+    "problem": "Changing direction",
+    "problemKey": "src:py.checkio.org/en/mission/changing-direction",
+    "source": "https://py.checkio.org/en/mission/changing-direction/",
+    "platform": "CheckiO",
+    "difficulty": "Easy",
+    "difficultyLabel": "Simple",
+    "topics": [
+      "Arrays"
+    ],
+    "note": "Counts how many times a sequence switches between increasing and decreasing.",
+    "lines": 39,
+    "hasTest": true,
+    "testPath": "tests/javascript/test_practice62.js",
+    "path": "solutions/javascript/practice62.js",
+    "community": []
+  },
+  {
     "name": "practice7",
     "language": "javascript",
     "filename": "practice7.js",
@@ -2953,7 +2973,7 @@
       "Strings"
     ],
     "note": "Restores a string by placing each character at its corresponding index.",
-    "lines": 14,
+    "lines": 18,
     "hasTest": true,
     "testPath": "tests/python/test_practice159.py",
     "path": "solutions/python/practice159.py",
