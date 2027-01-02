@@ -2073,7 +2073,15 @@
     "hasTest": true,
     "testPath": "tests/javascript/test_practice71.js",
     "path": "solutions/javascript/practice71.js",
-    "community": []
+    "community": [
+      {
+        "author": "Famsap",
+        "filename": "Famsap.js",
+        "note": "Uses backtracking to find all distinct valid N-Queens board configurations.",
+        "lines": 63,
+        "path": "solutions/javascript/community/practice71/Famsap.js"
+      }
+    ]
   },
   {
     "name": "practice8",
