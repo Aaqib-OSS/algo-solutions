@@ -4534,7 +4534,15 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice220.py",
     "path": "solutions/python/practice220.py",
-    "community": []
+    "community": [
+      {
+        "author": "TOSEEF0",
+        "filename": "TOSEEF0.py",
+        "note": "Builds each pyramid row with a list comprehension, row i holding i ones, instead of nested loops.",
+        "lines": 5,
+        "path": "solutions/python/community/practice220/TOSEEF0.py"
+      }
+    ]
   },
   {
     "name": "practice221",
@@ -9165,6 +9173,27 @@
     "community": []
   },
   {
+    "name": "practice441",
+    "language": "python",
+    "filename": "practice441.py",
+    "problem": "Calculate Digit Sum of a String",
+    "problemKey": "src:leetcode.com/problems/calculate-digit-sum-of-a-string",
+    "source": "https://leetcode.com/problems/calculate-digit-sum-of-a-string/",
+    "platform": "LeetCode",
+    "difficulty": "Easy",
+    "difficultyLabel": "Easy",
+    "topics": [
+      "Strings",
+      "Simulation"
+    ],
+    "note": "",
+    "lines": 16,
+    "hasTest": true,
+    "testPath": "tests/python/test_practice441.py",
+    "path": "solutions/python/practice441.py",
+    "community": []
+  },
+  {
     "name": "practice46",
     "language": "python",
     "filename": "practice46.py",
@@ -10017,6 +10046,26 @@
     "hasTest": true,
     "testPath": "tests/typescript/test_practice4.ts",
     "path": "solutions/typescript/practice4.ts",
+    "community": []
+  },
+  {
+    "name": "practice5",
+    "language": "typescript",
+    "filename": "practice5.ts",
+    "problem": "Contains Duplicate",
+    "problemKey": "src:leetcode.com/problems/contains-duplicate",
+    "source": "https://leetcode.com/problems/contains-duplicate/",
+    "platform": "LeetCode",
+    "difficulty": "Easy",
+    "difficultyLabel": "Easy",
+    "topics": [
+      "Hash Table"
+    ],
+    "note": "Compare the array length with the size of a Set (Time: O(n), Space: O(n))",
+    "lines": 10,
+    "hasTest": true,
+    "testPath": "tests/typescript/test_practice5.ts",
+    "path": "solutions/typescript/practice5.ts",
     "community": []
   }
 ]
