@@ -6869,7 +6869,7 @@
       "Greedy"
     ],
     "note": "Greedily jump 2 clouds ahead whenever safe (value 0); otherwise jump 1 cloud to minimize total jumps.",
-    "lines": 29,
+    "lines": 30,
     "hasTest": true,
     "testPath": "tests/python/test_practice332.py",
     "path": "solutions/python/practice332.py",
@@ -7732,7 +7732,7 @@
       "Simulation"
     ],
     "note": "Generates a FizzBuzz sequence using coprime divisors and their corresponding words until the pattern repeats.",
-    "lines": 22,
+    "lines": 23,
     "hasTest": true,
     "testPath": "tests/python/test_practice375.py",
     "path": "solutions/python/practice375.py",
