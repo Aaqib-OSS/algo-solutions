@@ -1883,6 +1883,47 @@
     "community": []
   },
   {
+    "name": "practice66",
+    "language": "javascript",
+    "filename": "practice66.js",
+    "problem": "Persistent Bugger.",
+    "problemKey": "src:codewars.com/kata/55bf01e5a717a0d57e0000ec",
+    "source": "https://www.codewars.com/kata/55bf01e5a717a0d57e0000ec",
+    "platform": "Codewars",
+    "difficulty": "Medium",
+    "difficultyLabel": "6 kyu",
+    "topics": [
+      "Math"
+    ],
+    "note": "Counts how many times the digits must be multiplied to reduce a number to one digit.",
+    "lines": 34,
+    "hasTest": true,
+    "testPath": "tests/javascript/test_practice66.js",
+    "path": "solutions/javascript/practice66.js",
+    "community": []
+  },
+  {
+    "name": "practice67",
+    "language": "javascript",
+    "filename": "practice67.js",
+    "problem": "Sqrt(x)",
+    "problemKey": "src:leetcode.com/problems/sqrtx",
+    "source": "https://leetcode.com/problems/sqrtx/",
+    "platform": "LeetCode",
+    "difficulty": "Easy",
+    "difficultyLabel": "Easy",
+    "topics": [
+      "Math",
+      "Binary Search"
+    ],
+    "note": "Computes the integer square root of a non-negative integer using Newton's method.",
+    "lines": 34,
+    "hasTest": true,
+    "testPath": "tests/javascript/test_practice67.js",
+    "path": "solutions/javascript/practice67.js",
+    "community": []
+  },
+  {
     "name": "practice7",
     "language": "javascript",
     "filename": "practice7.js",
@@ -3543,7 +3584,7 @@
       "Bit Manipulation"
     ],
     "note": "Counts the number of differing binary bits between start and goal to determine the minimum flips required.",
-    "lines": 27,
+    "lines": 31,
     "hasTest": true,
     "testPath": "tests/python/test_practice183.py",
     "path": "solutions/python/practice183.py",
@@ -3564,7 +3605,7 @@
       "Math"
     ],
     "note": "Calculates the sum of all BST node values within the inclusive range [low, high] using BFS traversal.",
-    "lines": 19,
+    "lines": 23,
     "hasTest": true,
     "testPath": "tests/python/test_practice184.py",
     "path": "solutions/python/practice184.py",
@@ -6090,7 +6131,7 @@
       "Dynamic Programming"
     ],
     "note": "Finds the length of the longest strictly increasing subsequence in an array.",
-    "lines": 20,
+    "lines": 21,
     "hasTest": true,
     "testPath": "tests/python/test_practice302.py",
     "path": "solutions/python/practice302.py",
@@ -6191,7 +6232,7 @@
       "General"
     ],
     "note": "Finds the minimum number of page turns needed to reach a target page from either the front or the back of a book.",
-    "lines": 21,
+    "lines": 22,
     "hasTest": true,
     "testPath": "tests/python/test_practice307.py",
     "path": "solutions/python/practice307.py",
