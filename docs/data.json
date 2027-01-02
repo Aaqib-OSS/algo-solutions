@@ -1841,6 +1841,48 @@
     "community": []
   },
   {
+    "name": "practice64",
+    "language": "javascript",
+    "filename": "practice64.js",
+    "problem": "10,001st Prime",
+    "problemKey": "src:projecteuler.net/problem=7",
+    "source": "https://projecteuler.net/problem=7",
+    "platform": "Project Euler",
+    "difficulty": "Easy",
+    "difficultyLabel": "1%",
+    "topics": [
+      "Math",
+      "Prime Numbers"
+    ],
+    "note": "Finds the nth prime number using trial division up to the square root.",
+    "lines": 59,
+    "hasTest": true,
+    "testPath": "tests/javascript/test_practice64.js",
+    "path": "solutions/javascript/practice64.js",
+    "community": []
+  },
+  {
+    "name": "practice65",
+    "language": "javascript",
+    "filename": "practice65.js",
+    "problem": "Nearest Value",
+    "problemKey": "src:py.checkio.org/mission/nearest-value",
+    "source": "https://py.checkio.org/mission/nearest-value/",
+    "platform": "CheckiO",
+    "difficulty": "Easy",
+    "difficultyLabel": "Elementary+",
+    "topics": [
+      "Set",
+      "Sorting"
+    ],
+    "note": "Finds the closest integer to the target, choosing the smaller value in case of a tie.",
+    "lines": 37,
+    "hasTest": true,
+    "testPath": "tests/javascript/test_practice65.js",
+    "path": "solutions/javascript/practice65.js",
+    "community": []
+  },
+  {
     "name": "practice7",
     "language": "javascript",
     "filename": "practice7.js",
@@ -3460,7 +3502,7 @@
       "Stack & Queue"
     ],
     "note": "For each value in nums1, finds it in nums2 and scans right for the first larger value, else -1.",
-    "lines": 28,
+    "lines": 32,
     "hasTest": true,
     "testPath": "tests/python/test_practice181.py",
     "path": "solutions/python/practice181.py",
@@ -3480,7 +3522,7 @@
       "Bit Manipulation"
     ],
     "note": "Takes the binary digits of num, flips each bit, and parses the result back as base 2.",
-    "lines": 17,
+    "lines": 21,
     "hasTest": true,
     "testPath": "tests/python/test_practice182.py",
     "path": "solutions/python/practice182.py",
@@ -6008,7 +6050,7 @@
       "Arrays"
     ],
     "note": "Finds the minimum number of elements to delete so that all remaining elements are equal.",
-    "lines": 9,
+    "lines": 10,
     "hasTest": true,
     "testPath": "tests/python/test_practice300.py",
     "path": "solutions/python/practice300.py",
