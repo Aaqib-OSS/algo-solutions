@@ -21,10 +21,10 @@ The folder structure remains language-based (`solutions/<language>/practice<n>.<
 
 Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFICULTY_RANKING.md)).
 
-- **Easy**: 285
+- **Easy**: 286
 - **Medium**: 165
 - **Hard**: 23
-- **Unspecified**: 10
+- **Unspecified**: 9
 
 ## Array
 
@@ -243,7 +243,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 | Minimum Sum of Four Digit Number After Splitting Digits | python | Easy | [practice326.py](solutions/python/practice326.py) | Complete |
 | Mirror Distance of an Integer | javascript | Easy | [practice50.js](solutions/javascript/practice50.js) | Complete |
 | Mirror Distance of an Integer | python | Easy | [practice162.py](solutions/python/practice162.py) | Complete |
-| Most Frequent Even Number | python | Unspecified | [practice70.py](solutions/python/practice70.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
+| Most Frequent Even Number | python | Easy | [practice70.py](solutions/python/practice70.py) | Complete |
 | N-th Fibonacci | python | Medium (6 kyu) | [practice229.py](solutions/python/practice229.py) | Complete |
 | Next bigger number with the same digits | python | Hard (4 kyu) | [practice389.py](solutions/python/practice389.py) | Complete |
 | Number Complement | python | Easy | [practice182.py](solutions/python/practice182.py) | Complete |
@@ -557,7 +557,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 ## Solutions Needing Attention
 
 These solutions need headers, test cases, or implementation fixes. They are ideal for contributor PRs.
-**Total needing attention:** 33
+**Total needing attention:** 32
 
 | Problem | Language | File | Needs |
 |---|---|---|---|
@@ -590,7 +590,6 @@ These solutions need headers, test cases, or implementation fixes. They are idea
 | String Split Check | python | [practice57.py](solutions/python/practice57.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | Filter Strings by Substring | python | [practice67.py](solutions/python/practice67.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | Fibonacci Sequence Generator | python | [practice68.py](solutions/python/practice68.py) | Incomplete Header (Source (blank)) |
-| Most Frequent Even Number | python | [practice70.py](solutions/python/practice70.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | Time Limit Validator | python | [practice77.py](solutions/python/practice77.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | Character Triangle Pattern | python | [practice79.py](solutions/python/practice79.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | Minimum Operations to Make Integers Divisible by 3 | python | [practice93.py](solutions/python/practice93.py) | Incomplete Header (Note or Topic (missing)) |
