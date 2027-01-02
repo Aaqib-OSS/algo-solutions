@@ -1986,6 +1986,27 @@
     "community": []
   },
   {
+    "name": "practice70",
+    "language": "javascript",
+    "filename": "practice70.js",
+    "problem": "Pow(x, n)",
+    "problemKey": "src:leetcode.com/problems/powx-n",
+    "source": "https://leetcode.com/problems/powx-n/",
+    "platform": "LeetCode",
+    "difficulty": "Medium",
+    "difficultyLabel": "Medium",
+    "topics": [
+      "Math",
+      "Recursion"
+    ],
+    "note": "Computes x raised to integer power n using iterative binary exponentiation.",
+    "lines": 40,
+    "hasTest": true,
+    "testPath": "tests/javascript/test_practice70.js",
+    "path": "solutions/javascript/practice70.js",
+    "community": []
+  },
+  {
     "name": "practice8",
     "language": "javascript",
     "filename": "practice8.js",
@@ -6355,7 +6376,7 @@
       "General"
     ],
     "note": "Finds the largest subset in which no pair of elements has a sum divisible by k. Other Sol",
-    "lines": 26,
+    "lines": 27,
     "hasTest": true,
     "testPath": "tests/python/test_practice310.py",
     "path": "solutions/python/practice310.py",
