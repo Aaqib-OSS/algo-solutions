@@ -3730,7 +3730,7 @@
       "Greedy"
     ],
     "note": "Finds the maximum number of words present in any sentence using string splitting.",
-    "lines": 14,
+    "lines": 18,
     "hasTest": true,
     "testPath": "tests/python/test_practice187.py",
     "path": "solutions/python/practice187.py",
@@ -6827,7 +6827,7 @@
       "Arrays"
     ],
     "note": "Rotate the array right by k positions (k reduced modulo the length), then answer each query by index",
-    "lines": 13,
+    "lines": 14,
     "hasTest": true,
     "testPath": "tests/python/test_practice331.py",
     "path": "solutions/python/practice331.py",
