@@ -1,0 +1,46 @@
+name: Thank Returning Contributor
+
+# pr-merged-thanks.yml thanks people for their first merged pull request.
+# This one thanks them for every merged pull request after that.
+
+on:
+  pull_request_target:
+    types: [closed]
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      pr_number:
+        description: "Merged pull request number"
+        required: true
+        type: number
+
+permissions:
+  contents: read
+  issues: read
+  pull-requests: write
+
+jobs:
+  thank:
+    name: Thank the contributor
+    if: github.event_name == 'workflow_dispatch' || github.event.pull_request.merged == true
+    concurrency:
+      group: thank-returning-${{ github.event.pull_request.number || inputs.pr_number }}
+      cancel-in-progress: false
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check out main (never the pull request code)
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+
+      - name: Post the thank-you message
+        uses: actions/github-script@v7
+        env:
+          INPUT_PR_NUMBER: ${{ inputs.pr_number }}
+        with:
+          retries: 3
+          script: |
+            const { run } = require("./.github/scripts/thanks_returning.js");
+            await run({ github, context, core, inputNumber: process.env.INPUT_PR_NUMBER });

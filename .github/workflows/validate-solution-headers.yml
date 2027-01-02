@@ -44,3 +44,14 @@ jobs:
         run: |
           set -euo pipefail
           python scripts/check_duplicates.py --base "$BASE_SHA" --head "$HEAD_SHA"
+
+      - name: Write job summary
+        if: always()
+        run: |
+          if [ "${{ job.status }}" = "success" ]; then
+            echo "### Solution Header & Duplicate Checks Passed" >> "$GITHUB_STEP_SUMMARY"
+            echo "All changed solution headers passed validation. Wait for the test check and maintainer review." >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "### Solution Header or Duplicate Check Failed" >> "$GITHUB_STEP_SUMMARY"
+            echo "Inspect the failed step above, update the file header or remove duplicates, and push to this same branch. Checks re-run automatically." >> "$GITHUB_STEP_SUMMARY"
+          fi

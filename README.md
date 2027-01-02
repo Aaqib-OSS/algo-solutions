@@ -52,7 +52,7 @@ Prefer video? Watch this: [How to contribute on GitHub (YouTube)](https://youtu.
 
 ### Quick steps
 
-1. Pick an [open issue](https://github.com/Huerte/algo-solutions/issues) and comment on it to claim it
+1. Pick an [open issue](https://github.com/Huerte/algo-solutions/issues) and comment `/claim` on it
 2. Fork this repo
 3. Clone your fork and create a new branch
 4. Make your change

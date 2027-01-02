@@ -4,6 +4,7 @@ on:
   pull_request:
     paths:
       - "solutions/**"
+      - "tests/**"
 
 concurrency:
   group: validate-tests-${{ github.event.pull_request.number || github.ref }}
@@ -55,4 +56,15 @@ jobs:
         run: |
           set -euo pipefail
           python scripts/check_tests.py --base "$BASE_SHA" --head "$HEAD_SHA"
+
+      - name: Write job summary
+        if: always()
+        run: |
+          if [ "${{ job.status }}" = "success" ]; then
+            echo "### Solution Test Checks Passed" >> "$GITHUB_STEP_SUMMARY"
+            echo "All targeted tests passed. Waiting for maintainer review and merge." >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "### Solution Test Check Failed" >> "$GITHUB_STEP_SUMMARY"
+            echo "Inspect the failed test output above, fix the solution or test, and push to this same branch. Checks re-run automatically." >> "$GITHUB_STEP_SUMMARY"
+          fi
 

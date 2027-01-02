@@ -19,7 +19,7 @@ If you prefer to watch instead of read:
 
 ## Quick Contribution Steps
 
-1. **Claim an issue:** Browse the [open issues](https://github.com/Huerte/algo-solutions/issues) and leave a comment on the one you want to work on so nobody else starts the same thing.
+1. **Claim an issue:** Browse the [open issues](https://github.com/Huerte/algo-solutions/issues) and write `/claim` in a comment on the one you want. The bot gives it to you, so nobody else starts the same thing. Changed your mind? Write `/unclaim`.
 2. **Fork the repo:** Click the **Fork** button at the top-right of this repository to create your own copy.
 3. **Create a branch:** Clone your fork locally (or use the GitHub website directly) and create a new branch for your changes.
 4. **Make your change:** Add your solution or documentation.
@@ -78,7 +78,7 @@ Already solved a problem that is here, or want to try one? Add **your own soluti
 
 You don't need to install or run anything. **The pull request runs the test for you.** If a check fails, open it to see why, then edit your file in the same pull request and it runs again. On your first pull request, the checks start after a maintainer approves them.
 
-A maintainer reviews your solution once the checks pass.
+A maintainer reviews your solution. Once it is approved and the checks pass, it merges by itself.
 
 Prefer your own editor? Fork the repository, add your file there, and open a pull request as usual.
 
@@ -123,7 +123,7 @@ Problem, Source, and Difficulty come from the main solution, so you can leave th
 
 ### What the checks look for
 
-The filename and folder, the `Note:` line, that the code is not a copy, and that it passes the main solution's test. If that solution has no test yet, add `tests/<language>/test_practice<n>.<ext>` in the same pull request.
+The filename and folder, the `Note:` line, that the code is not a copy, and that it passes the main solution's test. If that solution has no test yet, your pull request is not blocked: a bot opens a separate issue asking for `tests/<language>/test_practice<n>.<ext>` (you can also add the test yourself if you want).
 
 **Solving it in a language that problem doesn't have yet?** That is a new solution, so follow [section 1](#1-how-to-name-and-place-a-solution-file).
 

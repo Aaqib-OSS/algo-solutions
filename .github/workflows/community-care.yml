@@ -1,0 +1,60 @@
+name: Community Care
+
+# /claim and /unclaim on issues, plus one daily check for forgotten pull requests and claims.
+
+on:
+  issue_comment:
+    types: [created]
+  schedule:
+    - cron: "41 5 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+  pull-requests: write
+
+jobs:
+  claim:
+    name: Claim an issue
+    if: >
+      github.event_name == 'issue_comment' &&
+      github.event.issue.pull_request == null &&
+      (startsWith(github.event.comment.body, '/claim') || startsWith(github.event.comment.body, '/unclaim'))
+    concurrency:
+      # Two people can claim at the same second. They go one by one.
+      group: claim-${{ github.event.issue.number }}
+      queue: max
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/github-script@v7
+        with:
+          retries: 3
+          script: |
+            const { handleClaim } = require("./.github/scripts/community_care.js");
+            await handleClaim({ github, context, core });
+
+  daily:
+    name: Daily check
+    if: github.event_name != 'issue_comment'
+    concurrency:
+      group: community-care-daily
+      cancel-in-progress: false
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/github-script@v7
+        with:
+          retries: 3
+          script: |
+            const { daily } = require("./.github/scripts/community_care.js");
+            await daily({ github, context, core });

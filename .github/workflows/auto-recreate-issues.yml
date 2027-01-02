@@ -3,17 +3,15 @@ name: Auto-recreate recurring issues
 on:
   issues:
     types: [closed]
+  schedule:
+    # Daily safety check, in case a close event was missed.
+    - cron: "17 3 * * *"
   workflow_dispatch:
     inputs:
       issue_number:
-        description: "Closed issue number to check and recreate if recurring"
-        required: true
-        type: number
-
-# Queue runs sequentially so simultaneous closes of matching issues do not race and create duplicates
-concurrency:
-  group: auto-recreate-issues
-  cancel-in-progress: false
+        description: "Optional closed issue number to check before reconciling all recurring issues"
+        required: false
+        type: string
 
 permissions:
   issues: write
@@ -21,39 +19,46 @@ permissions:
 
 jobs:
   recreate-issue:
+    # Filter at job level (and keep concurrency at job level) so normal non-recurring
+    # issue closes never consume a runner or evict a pending recurring issue run.
     if: >
-      github.event_name == 'workflow_dispatch' ||
-      github.event.issue.state_reason == 'completed'
+      github.event_name != 'issues' ||
+      (
+        github.event.issue.state_reason == 'completed' &&
+        (
+          github.event.issue.title == 'Add a one-line docstring to any Python solution (5 min)' ||
+          github.event.issue.title == 'Add your own solution to a problem that''s already here (30 min)' ||
+          github.event.issue.title == 'Translate an existing Python solution into another language' ||
+          github.event.issue.title == 'Help document programming problem solutions - no coding required' ||
+          github.event.issue.title == 'Be the first! Add a solution in a language this repo doesn''t have yet' ||
+          github.event.issue.title == 'Add missing Difficulty headers to remaining solution files'
+        )
+      )
+    concurrency:
+      # One run at a time, so two runs never create the same issue twice.
+      group: auto-recreate-issues
+      queue: max
     runs-on: ubuntu-latest
     timeout-minutes: 5
 
     steps:
       - name: Check out repository
-        if: >
-          github.event_name == 'workflow_dispatch' ||
-          github.event.issue.title == 'Add missing Difficulty headers to remaining solution files'
         uses: actions/checkout@v4
 
       - name: Set up Python
-        if: >
-          github.event_name == 'workflow_dispatch' ||
-          github.event.issue.title == 'Add missing Difficulty headers to remaining solution files'
         uses: actions/setup-python@v5
         with:
           python-version: "3.11"
 
       - name: Build remaining missing-difficulty checklist
         id: difficulty_scan
-        if: >
-          github.event_name == 'workflow_dispatch' ||
-          github.event.issue.title == 'Add missing Difficulty headers to remaining solution files'
         env:
           GITHUB_REPOSITORY: ${{ github.repository }}
         run: |
           set -euo pipefail
           python3 .github/scripts/build_missing_difficulty_issue.py --out "${{ runner.temp }}/difficulty_issue_body.md"
 
-      - name: Recreate completed recurring issue
+      - name: Reconcile and recreate completed recurring issues
         uses: actions/github-script@v7
         env:
           INPUT_ISSUE_NUMBER: ${{ inputs.issue_number }}
@@ -63,80 +68,159 @@ jobs:
           script: |
             const fs = require('fs');
             const { owner, repo } = context.repo;
-            let issue = context.payload.issue;
-            if (!issue && context.eventName === 'workflow_dispatch') {
-              const issueNum = Number.parseInt(process.env.INPUT_ISSUE_NUMBER || "", 10);
-              if (!Number.isFinite(issueNum) || issueNum <= 0) {
-                console.log("Invalid issue_number input.");
-                return;
-              }
-              const { data } = await github.rest.issues.get({
-                owner,
-                repo,
-                issue_number: issueNum,
-              });
-              issue = data;
-            }
-            if (!issue || issue.state !== 'closed' || issue.state_reason !== 'completed') {
-              console.log("Issue was not closed as completed. Skipping.");
-              return;
-            }
 
             const DIFFICULTY_ISSUE_TITLE = "Add missing Difficulty headers to remaining solution files";
 
-            // Titles of recurring contribution issues to keep open when completed
-            const RECURRING_TITLES = new Set([
+            // Titles of recurring contribution issues to keep open when completed.
+            const RECURRING_TITLES = [
               "Add a one-line docstring to any Python solution (5 min)",
               "Add your own solution to a problem that's already here (30 min)",
               "Translate an existing Python solution into another language",
               "Help document programming problem solutions - no coding required",
               "Be the first! Add a solution in a language this repo doesn't have yet",
               DIFFICULTY_ISSUE_TITLE,
-            ]);
+            ];
+            const RECURRING_SET = new Set(RECURRING_TITLES);
 
-            const title = (issue.title || "").trim();
-            if (!RECURRING_TITLES.has(title)) {
-              console.log(`Issue #${issue.number} ("${title}") is not a recurring issue. Skipping.`);
-              return;
-            }
-
-            let body = issue.body || "";
-            if (title === DIFFICULTY_ISSUE_TITLE) {
-              const remainingCount = Number.parseInt(process.env.DIFFICULTY_COUNT || "0", 10);
-              if (!remainingCount || remainingCount <= 0) {
-                console.log("All solution files have valid Difficulty headers (0 remaining). Skipping recreation.");
-                return;
+            // Seed with the triggering issue (or optional workflow_dispatch input) so we
+            // have it immediately even if GitHub's list API lags slightly behind the close event.
+            const latestClosedByTitle = new Map();
+            const closedTimestamp = (issue) => Date.parse(issue.closed_at || issue.updated_at || "") || 0;
+            const recordClosed = (issue) => {
+              if (!issue || issue.pull_request || issue.state !== 'closed') return;
+              const title = (issue.title || "").trim();
+              if (!RECURRING_SET.has(title)) return;
+              const prev = latestClosedByTitle.get(title);
+              if (!prev || closedTimestamp(issue) >= closedTimestamp(prev)) {
+                latestClosedByTitle.set(title, issue);
               }
-              body = fs.readFileSync(process.env.DIFFICULTY_BODY_PATH, 'utf8');
+            };
+
+            if (context.payload.issue) {
+              recordClosed(context.payload.issue);
             }
 
-            // Avoid creating a duplicate if an open issue with the same title already exists
+            if (context.eventName === 'workflow_dispatch' && process.env.INPUT_ISSUE_NUMBER) {
+              const issueNum = Number.parseInt(process.env.INPUT_ISSUE_NUMBER, 10);
+              if (Number.isFinite(issueNum) && issueNum > 0) {
+                try {
+                  const { data } = await github.rest.issues.get({
+                    owner,
+                    repo,
+                    issue_number: issueNum,
+                  });
+                  recordClosed(data);
+                } catch (err) {
+                  console.log(`Could not fetch issue #${issueNum}: ${err.message}`);
+                }
+              } else {
+                console.log(`Ignoring invalid issue_number input: "${process.env.INPUT_ISSUE_NUMBER}".`);
+              }
+            }
+
+            // Collect currently open non-PR issue titles so we never create duplicates.
             const openIssues = await github.paginate(github.rest.issues.listForRepo, {
               owner,
               repo,
               state: 'open',
               per_page: 100,
             });
-
-            const existing = openIssues.find(
-              (item) => !item.pull_request && (item.title || "").trim() === title
-            );
-            if (existing) {
-              console.log(`Open issue #${existing.number} already exists for "${title}". Skipping.`);
-              return;
+            const openByTitle = new Map();
+            for (const item of openIssues) {
+              if (item.pull_request) continue;
+              const title = (item.title || "").trim();
+              if (RECURRING_SET.has(title) && !openByTitle.has(title)) {
+                openByTitle.set(title, item);
+              }
             }
 
-            const labels = (issue.labels || [])
-              .map((label) => (typeof label === 'string' ? label : label.name))
-              .filter(Boolean);
+            const missingTitles = RECURRING_TITLES.filter((t) => !openByTitle.has(t));
+            const results = [];
 
-            const { data: created } = await github.rest.issues.create({
-              owner,
-              repo,
-              title,
-              body,
-              labels,
-            });
+            if (missingTitles.length > 0) {
+              // Scan recently updated closed issues to find the latest closed copy of every
+              // missing recurring title, catching any bulk-closed issues whose runs were dropped.
+              const missingSet = new Set(missingTitles);
+              const maxPages = 10;
+              for (let page = 1; page <= maxPages; page++) {
+                const { data } = await github.rest.issues.listForRepo({
+                  owner,
+                  repo,
+                  state: 'closed',
+                  sort: 'updated',
+                  direction: 'desc',
+                  per_page: 100,
+                  page,
+                });
+                if (!data || data.length === 0) break;
+                for (const item of data) {
+                  recordClosed(item);
+                }
+                const allFound = [...missingSet].every((t) => latestClosedByTitle.has(t));
+                if (allFound || data.length < 100) break;
+              }
+            }
 
-            console.log(`Recreated issue #${created.number} from completed issue #${issue.number} ("${title}").`);
+            for (const title of RECURRING_TITLES) {
+              const existing = openByTitle.get(title);
+              if (existing) {
+                console.log(`Open issue #${existing.number} already exists for "${title}".`);
+                results.push({ title, status: `Already open (#${existing.number})` });
+                continue;
+              }
 
+              const latest = latestClosedByTitle.get(title);
+              if (!latest) {
+                console.log(`No closed history found for "${title}". Skipping.`);
+                results.push({ title, status: "Skipped (no closed issue found)" });
+                continue;
+              }
+
+              if (latest.state_reason !== 'completed') {
+                console.log(
+                  `Latest closed issue #${latest.number} for "${title}" has state_reason="${latest.state_reason}". Skipping.`
+                );
+                results.push({
+                  title,
+                  status: `Skipped (closed as ${latest.state_reason || "unknown"})`,
+                });
+                continue;
+              }
+
+              let body = latest.body || "";
+              if (title === DIFFICULTY_ISSUE_TITLE) {
+                const remainingCount = Number.parseInt(process.env.DIFFICULTY_COUNT || "0", 10);
+                if (!remainingCount || remainingCount <= 0) {
+                  console.log("All solution files have valid Difficulty headers (0 remaining). Skipping recreation.");
+                  results.push({ title, status: "Skipped (0 remaining)" });
+                  continue;
+                }
+                body = fs.readFileSync(process.env.DIFFICULTY_BODY_PATH, 'utf8');
+              }
+
+              const labels = (latest.labels || [])
+                .map((label) => (typeof label === 'string' ? label : label.name))
+                .filter(Boolean);
+
+              const { data: created } = await github.rest.issues.create({
+                owner,
+                repo,
+                title,
+                body,
+                labels,
+              });
+
+              console.log(`Recreated issue #${created.number} from completed issue #${latest.number} ("${title}").`);
+              results.push({ title, status: `Recreated (#${created.number} from #${latest.number})` });
+            }
+
+            await core.summary
+              .addHeading("Recurring Issues Reconciliation")
+              .addTable([
+                [
+                  { data: "Title", header: true },
+                  { data: "Result", header: true },
+                ],
+                ...results.map((r) => [r.title, r.status]),
+              ])
+              .write();

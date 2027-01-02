@@ -1,0 +1,155 @@
+name: PR Welcome & Review Hint
+
+on:
+  pull_request_target:
+    types: [opened]
+  workflow_dispatch:
+    inputs:
+      pr_number:
+        description: "Pull request number to post review hint feedback on"
+        required: true
+        type: number
+
+permissions:
+  issues: read
+  pull-requests: write
+
+jobs:
+  pr-feedback:
+    name: Send PR review hint feedback
+    if: >
+      github.event_name == 'workflow_dispatch' ||
+      github.event.pull_request.user.type != 'Bot'
+    concurrency:
+      group: pr-welcome-${{ github.event.pull_request.number || inputs.pr_number }}
+      cancel-in-progress: false
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: React and post review hint for first-time contributors
+        uses: actions/github-script@v7
+        env:
+          INPUT_PR_NUMBER: ${{ inputs.pr_number }}
+        with:
+          script: |
+            const { owner, repo } = context.repo;
+            const MARKER = "<!-- pr-review-hint -->";
+
+            let pr = context.payload.pull_request;
+            if (!pr && context.eventName === "workflow_dispatch") {
+              const prNum = Number.parseInt(process.env.INPUT_PR_NUMBER || "", 10);
+              if (!Number.isFinite(prNum) || prNum <= 0) {
+                core.setFailed("Invalid pr_number input.");
+                return;
+              }
+              const { data } = await github.rest.pulls.get({
+                owner,
+                repo,
+                pull_number: prNum,
+              });
+              pr = data;
+            }
+
+            if (!pr || !pr.user || !pr.user.login) {
+              console.log("No valid pull request found. Skipping.");
+              return;
+            }
+
+            const author = pr.user.login;
+            const prNumber = pr.number;
+            const isBot =
+              pr.user.type === "Bot" || /\[bot\]|(-bot$)|(^bot-)/i.test(author);
+            if (isBot) {
+              console.log(`PR #${prNumber} author @${author} is a bot. Skipping.`);
+              return;
+            }
+
+            // Give every contributor immediate visual feedback that the PR was received.
+            try {
+              await github.rest.reactions.createForIssue({
+                owner,
+                repo,
+                issue_number: prNumber,
+                content: "eyes",
+              });
+            } catch (err) {
+              console.log(`Could not add eyes reaction on PR #${prNumber}: ${err.message}`);
+            }
+
+            // Only post the full hint comment for first-time contributors so repeat
+            // contributors opening many PRs a day do not get spammed with duplicate notes.
+            const association = (pr.author_association || "").toUpperCase();
+            const isFirstTimer =
+              association === "FIRST_TIME_CONTRIBUTOR" || association === "FIRST_TIMER";
+
+            if (!isFirstTimer) {
+              console.log(
+                `Author @${author} has association "${association}". Added reaction only (skipped comment).`
+              );
+              await core.summary
+                .addHeading("PR Feedback")
+                .addRaw(`Added \`eyes\` reaction on PR #${prNumber} (@${author}, association: \`${association || "NONE"}\`). Comment skipped for repeat contributor.`)
+                .write();
+              return;
+            }
+
+            // A new contributor can open many PRs at once. Welcome them only on the first one.
+            const { data: theirs } = await github.rest.issues.listForRepo({
+              owner,
+              repo,
+              creator: author,
+              state: "all",
+              sort: "created",
+              direction: "asc",
+              per_page: 100,
+            });
+            const firstPr = theirs.find((item) => item.pull_request);
+            if (firstPr && firstPr.number < prNumber && context.eventName !== "workflow_dispatch") {
+              console.log(`@${author} was already welcomed on PR #${firstPr.number}. Skipping.`);
+              return;
+            }
+
+            const comments = await github.paginate(github.rest.issues.listComments, {
+              owner,
+              repo,
+              issue_number: prNumber,
+              per_page: 100,
+            });
+            if (comments.some((c) => c.user?.type === "Bot" && (c.body || "").includes(MARKER))) {
+              console.log(`Review hint comment already exists on PR #${prNumber}. Skipping.`);
+              return;
+            }
+
+            const draftLine = pr.draft
+              ? "4. **If this is a draft:** When you finish, click **Ready for review**."
+              : "4. **Wait for review:** A maintainer will check your PR soon. After the approval it merges by itself.";
+
+            const body = [
+              MARKER,
+              `Hi @${author}, thank you for your first pull request!`,
+              ``,
+              `### What happens next`,
+              `1. **Automatic checks start:** If you changed files in \`solutions/\` or \`tests/\`, GitHub checks your file header, duplicates, and tests.`,
+              `   *(On a first PR, a maintainer may need to click **Approve and run** first.)*`,
+              `2. **If a check is red:** Click **Details** to see what is missing. Fix the file and push to this **same branch**. The check runs again automatically.`,
+              `3. **If checks are green:** Everything passed!`,
+              draftLine,
+              ``,
+              `Please do not close and reopen the PR to re-run checks.`,
+              ``,
+              `Need help? Read [Getting Started](https://github.com/${owner}/${repo}/blob/main/docs/GETTING_STARTED.md), [CONTRIBUTING.md](https://github.com/${owner}/${repo}/blob/main/CONTRIBUTING.md), or [FAQ](https://github.com/${owner}/${repo}/blob/main/docs/support-faq-troubleshooting.md).`,
+            ].join("\n");
+
+            await github.rest.issues.createComment({
+              owner,
+              repo,
+              issue_number: prNumber,
+              body,
+            });
+
+            await core.summary
+              .addHeading("PR Feedback")
+              .addRaw(`Added \`eyes\` reaction and posted first-time contributor review hint on PR #${prNumber} for @${author}.`)
+              .write();
+

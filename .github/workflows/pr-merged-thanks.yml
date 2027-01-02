@@ -11,11 +11,9 @@ on:
         required: true
         type: number
 
-concurrency:
-  group: celebrate-pr-${{ github.event.pull_request.number || inputs.pr_number }}
-  cancel-in-progress: false
-
 permissions:
+  contents: read
+  issues: read
   pull-requests: write
 
 jobs:
@@ -23,10 +21,19 @@ jobs:
     if: >
       github.event_name == 'workflow_dispatch' ||
       github.event.pull_request.merged == true
+    concurrency:
+      # Keep concurrency at job level so unmerged closed PRs never enter the queue.
+      group: celebrate-pr-${{ github.event.pull_request.number || inputs.pr_number }}
+      cancel-in-progress: false
     runs-on: ubuntu-latest
     timeout-minutes: 5
 
     steps:
+      - name: Check out main (never the pull request code)
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
       - name: React and post thank-you comment
         uses: actions/github-script@v7
         env:
@@ -34,36 +41,17 @@ jobs:
         with:
           script: |
             const { owner, repo } = context.repo;
-            let prObj = context.payload.pull_request;
-            if (!prObj && context.eventName === "workflow_dispatch") {
-              const prNum = Number.parseInt(process.env.INPUT_PR_NUMBER || "", 10);
-              if (!Number.isFinite(prNum) || prNum <= 0) {
-                console.log("Invalid pr_number input.");
-                return;
-              }
-              const { data } = await github.rest.pulls.get({
-                owner,
-                repo,
-                pull_number: prNum,
-              });
-              prObj = data;
-            }
-            if (!prObj || !prObj.merged) {
-              console.log("Pull request is not merged. Skipping.");
-              return;
-            }
-            if (!prObj.user || !prObj.user.login) {
-              console.log("No valid pull request user found.");
-              return;
-            }
+            const { isBot, mergedOrdinal, findMarkedComment, loadMergedPr } = require("./.github/scripts/pr_lib.js");
+            const MARKER = "<!-- first-merge-thanks -->";
+            const maxPages = 20; // Guard against unbounded pagination
 
+            const prObj = await loadMergedPr({ github, context, owner, repo, inputNumber: process.env.INPUT_PR_NUMBER });
+            if (!prObj) {
+              console.log("No merged pull request found. Skipping.");
+              return;
+            }
             const author = prObj.user.login;
             const pr = prObj.number;
-
-            const isBot = (user) => {
-              const login = user?.login || "";
-              return user?.type === "Bot" || /\[bot\]|(-bot$)|(^bot-)/i.test(login);
-            };
 
             if (isBot(prObj.user)) {
               console.log(`Author @${author} is a bot. Skipping reactions and thank-you comment.`);
@@ -84,65 +72,19 @@ jobs:
               }
             }
 
-            // Count merged PRs by this author in the repo.
-            // author_association is unreliable here because on the `closed` event
-            // the author's commits are already in main, so GitHub upgrades them
-            // from FIRST_TIME_CONTRIBUTOR to CONTRIBUTOR before the check runs.
-            let mergedCount = 0;
-            let page = 1;
-            let hasMorePrPages = true;
-            const maxPages = 20; // Guard against unbounded pagination
-            const humanLogins = new Set();
-
-            while (page <= maxPages) {
-              const { data } = await github.rest.pulls.list({
-                owner, repo, state: 'closed', per_page: 100, page
-              });
-              if (!data || data.length === 0) {
-                hasMorePrPages = false;
-                break;
-              }
-
-              for (const p of data) {
-                if (!p.merged_at || !p.user) continue;
-                if (!isBot(p.user) && p.user.login) {
-                  humanLogins.add(p.user.login);
-                }
-                if (p.user.login === author) {
-                  mergedCount++;
-                }
-              }
-
-              if (data.length < 100) {
-                hasMorePrPages = false;
-                break;
-              }
-              if (mergedCount > 1) break;
-              page++;
+            // Only the author's very first merged PR gets the long message.
+            // pr-thanks-returning.yml thanks them for every PR after that.
+            const ordinal = await mergedOrdinal({ github, owner, repo, pr: prObj });
+            if (ordinal !== 1) {
+              console.log(`This is merged PR number ${ordinal} of @${author}. Skipping the first-time message.`);
+              return;
             }
-
-            // Only post for the author's very first merged PR
-            if (mergedCount !== 1) {
-              console.log(`Author @${author} has ${mergedCount} merged PRs. Skipping thank-you comment.`);
+            if (await findMarkedComment({ github, owner, repo, number: pr, marker: MARKER })) {
+              console.log("The thank-you message is already there. Skipping.");
               return;
             }
 
-            // Include the just-merged author and finish scanning any remaining PR pages
-            humanLogins.add(author);
-            while (hasMorePrPages && page < maxPages) {
-              page++;
-              const { data } = await github.rest.pulls.list({
-                owner, repo, state: 'closed', per_page: 100, page
-              });
-              if (!data || data.length === 0) break;
-              for (const p of data) {
-                if (p.merged_at && p.user && !isBot(p.user) && p.user.login) {
-                  humanLogins.add(p.user.login);
-                }
-              }
-              if (data.length < 100) break;
-            }
-
+            const humanLogins = new Set([author]);
             let contributorCountStr = "";
             try {
               let contribPage = 1;
@@ -171,6 +113,7 @@ jobs:
             }
 
             const body = [
+              MARKER,
               `### 🎉 Congratulations @${author}, your contribution has been merged!`,
               ``,
               `You are officially one of ${contributorCountStr}contributors. Your avatar is now in the [Contributors Section](https://github.com/${owner}/${repo}#contributors) on our README.`,
@@ -206,3 +149,8 @@ jobs:
               issue_number: pr,
               body: body
             });
+
+            await core.summary
+              .addHeading("Celebrate Merged PR")
+              .addRaw(`Reacted and posted first-time contributor thank-you comment on PR #${pr} for @${author}.`)
+              .write();

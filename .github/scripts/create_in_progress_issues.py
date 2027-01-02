@@ -169,7 +169,7 @@ def fetch_open_issues(repo: str) -> list[dict[str, str]]:
                 "gh", "issue", "list",
                 "--repo", repo,
                 "--state", "open",
-                "--limit", "500",
+                "--limit", "1000",
                 "--json", "title,body",
             ],
             capture_output=True,
@@ -184,11 +184,16 @@ def fetch_open_issues(repo: str) -> list[dict[str, str]]:
 
 
 def issue_already_exists(open_issues: list[dict[str, str]], filename: str) -> bool:
-    """Return True if an open issue already references the exact filename."""
+    """Return True if an open in-progress issue already references the exact filename."""
     pat = re.compile(rf"(?<![A-Za-z0-9_]){re.escape(filename)}(?![A-Za-z0-9_.])", re.IGNORECASE)
     for issue in open_issues:
         text = f"{issue.get('title', '')}\n{issue.get('body', '')}"
-        if pat.search(text):
+        lowered = text.lower()
+        is_in_progress_issue = any(
+            marker in lowered
+            for marker in ("fix and complete", "in-progress", "in progress", "wip", "unfinished")
+        )
+        if is_in_progress_issue and pat.search(text):
             return True
     return False
 

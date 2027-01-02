@@ -7,11 +7,11 @@ on:
     paths:
       - "solutions/**"
   workflow_dispatch:
-
-# Prevent concurrent runs from creating duplicate issues
-concurrency:
-  group: auto-create-issue
-  cancel-in-progress: false
+    inputs:
+      before_sha:
+        description: "Only check files changed after this commit (empty = check all files)"
+        required: false
+        type: string
 
 permissions:
   issues: write
@@ -20,6 +20,11 @@ permissions:
 jobs:
   create-issue:
     name: Open issue for flagged solution files
+    if: github.event_name == 'workflow_dispatch' || github.actor != 'github-actions[bot]'
+    concurrency:
+      # Each run checks its own push, so a waiting run must never be cancelled.
+      group: auto-create-issue
+      queue: max
     runs-on: ubuntu-latest
     timeout-minutes: 10
 
@@ -39,9 +44,9 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_REPOSITORY: ${{ github.repository }}
-          BEFORE_SHA: ${{ github.event.before }}
+          BEFORE_SHA: ${{ inputs.before_sha || github.event.before }}
           AFTER_SHA: ${{ github.sha }}
-          EVENT_NAME: ${{ github.event_name }}
+          EVENT_NAME: ${{ inputs.before_sha && 'push' || github.event_name }}
         run: |
           set -euo pipefail
           python3 .github/scripts/create_in_progress_issues.py
@@ -50,9 +55,9 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_REPOSITORY: ${{ github.repository }}
-          BEFORE_SHA: ${{ github.event.before }}
+          BEFORE_SHA: ${{ inputs.before_sha || github.event.before }}
           AFTER_SHA: ${{ github.sha }}
-          EVENT_NAME: ${{ github.event_name }}
+          EVENT_NAME: ${{ inputs.before_sha && 'push' || github.event_name }}
         run: |
           set -euo pipefail
           python3 .github/scripts/create_missing_difficulty_issues.py

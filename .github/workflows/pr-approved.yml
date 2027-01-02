@@ -1,0 +1,20 @@
+name: PR Approved Signal
+
+# Reviews on pull requests from forks only get a read-only token, so this workflow
+# cannot merge anything. It only finishes. That wakes up "Co-authored Merge", which
+# runs the trusted code from main and checks the approval again by itself.
+
+on:
+  pull_request_review:
+    types: [submitted]
+
+permissions: {}
+
+jobs:
+  approved:
+    name: Approval received
+    if: github.event.review.state == 'approved'
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - run: echo "Approval received. The merge workflow starts next."

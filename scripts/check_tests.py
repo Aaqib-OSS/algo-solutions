@@ -44,7 +44,10 @@ def is_valid_commit(sha: str) -> bool:
         return False
 
 
-def run_diff_cmd(args: list[str]) -> list[Path] | None:
+TEST_FILENAME = re.compile(r"^test_(practice\d+)\.[A-Za-z0-9]+$")
+
+
+def run_diff_cmd(args: list[str], prefix: str = "solutions/") -> list[Path] | None:
     try:
         result = subprocess.run(
             ["git", *args],
@@ -57,12 +60,12 @@ def run_diff_cmd(args: list[str]) -> list[Path] | None:
             for item in result.stdout.split(b"\0")
             if item
         )
-        return [REPO_ROOT / path for path in paths if path.startswith("solutions/")]
+        return [REPO_ROOT / path for path in paths if path.startswith(prefix)]
     except subprocess.CalledProcessError:
         return None
 
 
-def changed_solution_files(base: str, head: str) -> list[Path]:
+def _changed_files_in(base: str, head: str, prefix: str) -> list[Path]:
     seen: set[Path] = set()
 
     def _dedupe(paths: list[Path]) -> list[Path]:
@@ -74,22 +77,30 @@ def changed_solution_files(base: str, head: str) -> list[Path]:
         return unique
 
     if is_valid_commit(base) and is_valid_commit(head):
-        paths = run_diff_cmd(["diff", "--name-only", "-z", "--diff-filter=ACMR", f"{base}...{head}", "--", "solutions/"])
+        paths = run_diff_cmd(["diff", "--name-only", "-z", "--diff-filter=ACMR", f"{base}...{head}", "--", prefix], prefix=prefix)
         if paths is not None:
             return _dedupe(paths)
-        paths = run_diff_cmd(["diff", "--name-only", "-z", "--diff-filter=ACMR", f"{base}..{head}", "--", "solutions/"])
+        paths = run_diff_cmd(["diff", "--name-only", "-z", "--diff-filter=ACMR", f"{base}..{head}", "--", prefix], prefix=prefix)
         if paths is not None:
             return _dedupe(paths)
 
-    paths = run_diff_cmd(["diff", "--name-only", "-z", "--diff-filter=ACMR", "HEAD~1", "HEAD", "--", "solutions/"])
+    paths = run_diff_cmd(["diff", "--name-only", "-z", "--diff-filter=ACMR", "HEAD~1", "HEAD", "--", prefix], prefix=prefix)
     if paths is not None:
         return _dedupe(paths)
 
-    paths = run_diff_cmd(["show", "-z", "--name-only", "--diff-filter=ACMR", "--format=", "HEAD", "--", "solutions/"])
+    paths = run_diff_cmd(["show", "-z", "--name-only", "--diff-filter=ACMR", "--format=", "HEAD", "--", prefix], prefix=prefix)
     if paths is not None:
         return _dedupe(paths)
 
     return []
+
+
+def changed_solution_files(base: str, head: str) -> list[Path]:
+    return _changed_files_in(base, head, "solutions/")
+
+
+def changed_test_files(base: str, head: str) -> list[Path]:
+    return _changed_files_in(base, head, "tests/")
 
 
 def lang_from_path(solution: Path) -> str | None:
@@ -402,7 +413,12 @@ def validate_community(path: Path) -> list[str]:
         return [f"there is no '{parsed.solution_path}' to add to"]
     test_file = REPO_ROOT / parsed.test_path
     if not test_file.is_file():
-        return [f"'{parsed.solution_path}' has no test yet; add '{parsed.test_path}' so this version can be checked"]
+        print(
+            f"Note: '{parsed.solution_path}' has no test file yet ('{parsed.test_path}'). "
+            "Skipping test run. The repo bot will open an issue to add this test, "
+            "so your pull request is not blocked."
+        )
+        return []
 
     runner = RUNNERS.get(parsed.language)
     if runner is None:
@@ -471,26 +487,64 @@ def validate_solution(solution: Path) -> list[str]:
     return errors
 
 
+def validate_test_file(test_file: Path) -> list[str]:
+    """Run a changed test file directly when its paired solution was not also modified."""
+    if not TEST_FILENAME.fullmatch(test_file.name):
+        return []
+
+    lang = lang_from_path(test_file)
+    if lang is None:
+        return ["could not determine language from test path"]
+
+    runner = RUNNERS.get(lang)
+    if runner is None:
+        print(f"Warning: no test runner configured for '{lang}'; skipping '{test_file.relative_to(REPO_ROOT)}'.")
+        return []
+
+    passed, output = runner(test_file)
+    if passed and output.startswith("[SKIP]"):
+        print(f"Warning: {output}")
+    if not passed:
+        return [
+            f"test '{test_file.relative_to(REPO_ROOT)}' FAILED.\n"
+            f"    Output:\n{_indent(output, 6)}"
+        ]
+    return []
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(
-        description="Check that changed solution files have passing tests."
+        description="Check that changed solution and test files have passing tests."
     )
     parser.add_argument("--base", default="", help="Base commit SHA")
     parser.add_argument("--head", default="", help="Head commit SHA")
     args = parser.parse_args()
 
-    files = changed_solution_files(args.base, args.head)
-    candidates = [f for f in files if not should_ignore(f)]
+    solution_candidates = [f for f in changed_solution_files(args.base, args.head) if not should_ignore(f)]
+    covered_tests: set[Path] = set()
+    for sol in solution_candidates:
+        if not is_in_community_dir(relative_posix(sol, REPO_ROOT)) and SOLUTION_FILENAME.fullmatch(sol.name):
+            covered_tests.add(expected_test_file(sol).resolve())
 
-    if not candidates:
-        print("No solution files changed; test validation skipped.")
+    test_candidates = [
+        t for t in changed_test_files(args.base, args.head)
+        if not should_ignore(t) and TEST_FILENAME.fullmatch(t.name) and t.resolve() not in covered_tests
+    ]
+
+    if not solution_candidates and not test_candidates:
+        print("No solution or test files changed; test validation skipped.")
         return 0
 
     failures: dict[Path, list[str]] = {}
-    for path in candidates:
+    for path in solution_candidates:
         errs = validate_solution(path)
         if errs:
             failures[path] = errs
+
+    for test_path in test_candidates:
+        errs = validate_test_file(test_path)
+        if errs:
+            failures[test_path] = errs
 
     if failures:
         print(f"Test validation failed for {len(failures)} file(s):\n")
@@ -503,20 +557,24 @@ def main() -> int:
             for err in errs:
                 print(f"    - {err}")
         print(
-            "\nFix guide:\n"
-            "  Community solutions reuse the main solution's test, so they need no test file of their own.\n"
-            "  1. Add tests/<lang>/test_<filename> with at least one assertion.\n"
-            "  2. Run it locally before pushing:\n"
+            "\nHow to fix:\n"
+            "  - Community solutions use the main solution's test. If that test is missing, a bot opens an issue for it.\n"
+            "  1. For a new solution, add tests/<lang>/test_<filename> with at least one check (assert).\n"
+            "  2. Test it on your computer before pushing:\n"
             "       Python:     python -m pytest tests/python/test_practiceN.py\n"
             "       JavaScript: node tests/javascript/test_practiceN.js\n"
             "       C++:        g++ -std=c++17 tests/cpp/test_practiceN.cpp -o /tmp/t && /tmp/t\n"
             "       Java:       javac solutions/java/practiceN.java tests/java/test_practiceN.java\n"
             "                   java -cp . test_practiceN\n"
-            f"  3. Tests exceeding {TEST_TIMEOUT_SECONDS}s are killed (infinite loop / freeze guard).\n"
+            f"  3. Tests stop after {TEST_TIMEOUT_SECONDS}s (to stop endless loops).\n"
+            "  4. Need help? See docs/support-faq-troubleshooting.md or CONTRIBUTING.md.\n"
         )
         return 1
 
-    print(f"All tests passed -- {len(candidates)} changed solution file(s) checked.")
+    print(
+        f"All tests passed -- {len(solution_candidates)} changed solution file(s) "
+        f"and {len(test_candidates)} standalone test file(s) checked."
+    )
     return 0
 
 

@@ -261,7 +261,7 @@ def fetch_open_issues(repo: str) -> list[dict[str, str]]:
                 "gh", "issue", "list",
                 "--repo", repo,
                 "--state", "open",
-                "--limit", "500",
+                "--limit", "1000",
                 "--json", "title,body",
             ],
             capture_output=True,
@@ -275,12 +275,25 @@ def fetch_open_issues(repo: str) -> list[dict[str, str]]:
         return []
 
 
-def issue_already_exists(open_issues: list[dict[str, str]], solution_name: str, test_name: str) -> bool:
+def issue_already_exists(
+    open_issues: list[dict[str, str]],
+    solution_name: str,
+    test_name: str,
+    kind: str = "any",
+) -> bool:
+    """Return True if an open issue of the matching test kind already references the solution or test."""
     sol_pat = re.compile(rf"(?<![A-Za-z0-9_]){re.escape(solution_name)}(?![A-Za-z0-9_.])", re.IGNORECASE)
     test_pat = re.compile(rf"(?<![A-Za-z0-9_]){re.escape(test_name)}(?![A-Za-z0-9_.])", re.IGNORECASE)
     for issue in open_issues:
         text = f"{issue.get('title', '')}\n{issue.get('body', '')}"
-        if sol_pat.search(text) or test_pat.search(text):
+        lowered = text.lower()
+        if kind == "failing":
+            matches_kind = any(m in lowered for m in ("failing test", "fix failing", "test execution failed"))
+        elif kind == "missing":
+            matches_kind = any(m in lowered for m in ("missing test", "add test", "add a test", "no test"))
+        else:
+            matches_kind = "test" in lowered
+        if matches_kind and (sol_pat.search(text) or test_pat.search(text)):
             return True
     return False
 
@@ -337,7 +350,7 @@ def create_failing_test_issue(
     rel_solution = solution_path.relative_to(REPO_ROOT).as_posix()
     rel_test = test_path.relative_to(REPO_ROOT).as_posix()
 
-    if not dry_run and issue_already_exists(open_issues, solution_name, test_name):
+    if not dry_run and issue_already_exists(open_issues, solution_name, test_name, kind="failing"):
         print(f"Issue already exists for {solution_name} / {test_name}. Skipping.")
         return False
 
@@ -417,7 +430,7 @@ def create_missing_test_issue(
     rel_solution = solution_path.relative_to(REPO_ROOT).as_posix()
     rel_test = test_path.relative_to(REPO_ROOT).as_posix()
 
-    if not dry_run and issue_already_exists(open_issues, solution_name, test_name):
+    if not dry_run and issue_already_exists(open_issues, solution_name, test_name, kind="missing"):
         print(f"Issue already exists for {solution_name} / {test_name}. Skipping.")
         return False
 

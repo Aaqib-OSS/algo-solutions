@@ -1,0 +1,41 @@
+name: Check automation
+
+# Tests the repository's own workflows and scripts before a change reaches main.
+
+on:
+  pull_request:
+    paths:
+      - ".github/**"
+      - "scripts/**"
+  push:
+    branches: [main]
+    paths:
+      - ".github/**"
+      - "scripts/**"
+  workflow_dispatch:
+
+concurrency:
+  group: check-automation-${{ github.event.pull_request.number || github.sha }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  check-automation:
+    name: Check automation
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: pip install requests pyyaml
+      - name: Test the JavaScript helpers
+        run: node --test .github/tests/*.test.js
+      - name: Test the Python scripts and workflow files
+        run: python -m unittest discover -s .github/tests -p "test_*.py" -v

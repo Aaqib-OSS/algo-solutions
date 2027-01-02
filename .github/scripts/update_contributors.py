@@ -60,9 +60,21 @@ def _get_with_retry(url: str, params: dict, max_retries: int = 5) -> requests.Re
         if resp.status_code == 200:
             return resp
 
-        # Rate limit: respect Retry-After if present, else back off.
-        if resp.status_code in (403, 429):
-            retry_after = int(resp.headers.get("Retry-After", wait))
+        # Retry on rate limit (429 or rate-limit 403), fail fast on real permission errors.
+        is_rate_limited = resp.status_code == 429 or (
+            resp.status_code == 403
+            and (
+                resp.headers.get("X-RateLimit-Remaining") == "0"
+                or "Retry-After" in resp.headers
+                or "rate limit" in resp.text.lower()
+            )
+        )
+        if is_rate_limited:
+            raw_retry = resp.headers.get("Retry-After", "").strip()
+            try:
+                retry_after = max(1, min(int(raw_retry), 120))
+            except ValueError:
+                retry_after = wait
             print(
                 f"Rate limited (HTTP {resp.status_code}). "
                 f"Waiting {retry_after}s before retry {attempt}/{max_retries}...",
@@ -118,8 +130,9 @@ def fetch_contributors() -> list[dict]:
     # This catches contributors whose commits haven't propagated to the
     # /contributors endpoint yet (e.g. immediately after a first merge).
     pr_contributors: dict[str, dict] = {}
+    max_pr_pages = 30
     page = 1
-    while True:
+    while page <= max_pr_pages:
         resp = _get_with_retry(
             f"https://api.github.com/repos/{REPO}/pulls",
             params={"state": "closed", "per_page": 100, "page": page},
@@ -172,9 +185,10 @@ def build_html(contributors: list[dict]) -> str:
             print(f"WARNING: Skipping contributor with incomplete data: {c}")
             continue
 
+        sep = "&" if "?" in avatar else "?"
         anchors.append(
             f'<a href="{profile}" title="{login}">'
-            f'<img src="{avatar}&s={AVATAR_SIZE}" '
+            f'<img src="{avatar}{sep}s={AVATAR_SIZE}" '
             f'width="{AVATAR_SIZE}" height="{AVATAR_SIZE}" '
             f'alt="{login}" style="border-radius:50%;margin:{AVATAR_MARGIN}px">'
             f"</a>"
