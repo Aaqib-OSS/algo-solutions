@@ -4933,7 +4933,15 @@
     "hasTest": true,
     "testPath": "tests/python/test_practice238.py",
     "path": "solutions/python/practice238.py",
-    "community": []
+    "community": [
+      {
+        "author": "upeka200163",
+        "filename": "upeka200163.py",
+        "note": "Concise generator-based approach checking each distinct lowercase target word against the lowercased text directly without an extra dictionary or nested word-splitting loop. Time Complexity: O(n * m) where n is text length and m is the number of words Space Complexity: O(n) for the lowercased text copy",
+        "lines": 22,
+        "path": "solutions/python/community/practice238/upeka200163.py"
+      }
+    ]
   },
   {
     "name": "practice239",
