@@ -1820,6 +1820,27 @@
     "community": []
   },
   {
+    "name": "practice63",
+    "language": "javascript",
+    "filename": "practice63.js",
+    "problem": "Bigger Price",
+    "problemKey": "src:py.checkio.org/en/mission/bigger-price",
+    "source": "https://py.checkio.org/en/mission/bigger-price/",
+    "platform": "CheckiO",
+    "difficulty": "Easy",
+    "difficultyLabel": "Elementary+",
+    "topics": [
+      "Arrays",
+      "Sorting"
+    ],
+    "note": "Returns the most expensive products from a list of objects sorted by descending price.",
+    "lines": 24,
+    "hasTest": true,
+    "testPath": "tests/javascript/test_practice63.js",
+    "path": "solutions/javascript/practice63.js",
+    "community": []
+  },
+  {
     "name": "practice7",
     "language": "javascript",
     "filename": "practice7.js",
@@ -3033,7 +3054,7 @@
       "General"
     ],
     "note": "Calculates the absolute difference between an integer and its reversed form.",
-    "lines": 8,
+    "lines": 12,
     "hasTest": true,
     "testPath": "tests/python/test_practice162.py",
     "path": "solutions/python/practice162.py",
@@ -3358,7 +3379,7 @@
       "Strings"
     ],
     "note": "Finds the smallest index where a character matches its mirrored character from the opposite end of the string.",
-    "lines": 11,
+    "lines": 15,
     "hasTest": true,
     "testPath": "tests/python/test_practice178.py",
     "path": "solutions/python/practice178.py",
