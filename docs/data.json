@@ -3645,7 +3645,7 @@
       "Math"
     ],
     "note": "Calculates the sum of all numbers from 1 to n that are divisible by 3, 5, or 7.",
-    "lines": 11,
+    "lines": 15,
     "hasTest": true,
     "testPath": "tests/python/test_practice185.py",
     "path": "solutions/python/practice185.py",
