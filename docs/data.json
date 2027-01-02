@@ -2007,6 +2007,27 @@
     "community": []
   },
   {
+    "name": "practice71",
+    "language": "javascript",
+    "filename": "practice71.js",
+    "problem": "N-Queens",
+    "problemKey": "src:leetcode.com/problems/n-queens",
+    "source": "https://leetcode.com/problems/n-queens/",
+    "platform": "LeetCode",
+    "difficulty": "Hard",
+    "difficultyLabel": "Hard",
+    "topics": [
+      "Backtracking",
+      "Arrays"
+    ],
+    "note": "Uses backtracking to find all distinct valid N-Queens board configurations.",
+    "lines": 73,
+    "hasTest": true,
+    "testPath": "tests/javascript/test_practice71.js",
+    "path": "solutions/javascript/practice71.js",
+    "community": []
+  },
+  {
     "name": "practice8",
     "language": "javascript",
     "filename": "practice8.js",
