@@ -1924,6 +1924,26 @@
     "community": []
   },
   {
+    "name": "practice68",
+    "language": "javascript",
+    "filename": "practice68.js",
+    "problem": "Sum of Digits / Digital Root",
+    "problemKey": "src:codewars.com/kata/541c8630095125aba6000c00",
+    "source": "https://www.codewars.com/kata/541c8630095125aba6000c00",
+    "platform": "Codewars",
+    "difficulty": "Medium",
+    "difficultyLabel": "6 kyu",
+    "topics": [
+      "Math"
+    ],
+    "note": "Repeatedly sums the digits of a number until a single digit remains.",
+    "lines": 28,
+    "hasTest": true,
+    "testPath": "tests/javascript/test_practice68.js",
+    "path": "solutions/javascript/practice68.js",
+    "community": []
+  },
+  {
     "name": "practice7",
     "language": "javascript",
     "filename": "practice7.js",
