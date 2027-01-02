@@ -9750,13 +9750,15 @@
     "problemKey": "title:character triangle pattern",
     "source": "",
     "platform": "Unspecified",
-    "difficulty": "Unspecified",
-    "difficultyLabel": "",
+    "difficulty": "Easy",
+    "difficultyLabel": "Easy",
     "topics": [
-      "Strings"
+      "Strings",
+      "Loops",
+      "Pattern Printing"
     ],
     "note": "Solves the Character Triangle Pattern problem Description: Given a character and a number n, print a triangle pattern where each row contains an odd number of characters, starting with 1 character and incrementing by 2 for each row.",
-    "lines": 41,
+    "lines": 43,
     "hasTest": true,
     "testPath": "tests/python/test_practice79.py",
     "path": "solutions/python/practice79.py",
