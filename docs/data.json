@@ -126,7 +126,15 @@
     "hasTest": true,
     "testPath": "tests/cpp/test_practice11.cpp",
     "path": "solutions/cpp/practice11.cpp",
-    "community": []
+    "community": [
+      {
+        "author": "simarjeetsinghhh",
+        "filename": "simarjeetsinghhh.cpp",
+        "note": "Iterate through the array starting at index 1 and accumulate the prefix sum by adding the previous element (result[i - 1]) to the current element (result[i]).",
+        "lines": 11,
+        "path": "solutions/cpp/community/practice11/simarjeetsinghhh.cpp"
+      }
+    ]
   },
   {
     "name": "practice12",
@@ -187,7 +195,15 @@
     "hasTest": true,
     "testPath": "tests/cpp/test_practice14.cpp",
     "path": "solutions/cpp/practice14.cpp",
-    "community": []
+    "community": [
+      {
+        "author": "simarjeetsinghhh",
+        "filename": "simarjeetsinghhh.cpp",
+        "note": "Maintain a monotonic decreasing stack of day indices whose next warmer day has not been found yet. As we iterate through the temperatures, whenever the current day is warmer than the day at the top of the stack, pop that index and record the difference in days (currentIndex - prevIndex).",
+        "lines": 24,
+        "path": "solutions/cpp/community/practice14/simarjeetsinghhh.cpp"
+      }
+    ]
   },
   {
     "name": "practice2",
@@ -312,7 +328,15 @@
     "hasTest": true,
     "testPath": "tests/cpp/test_practice9.cpp",
     "path": "solutions/cpp/practice9.cpp",
-    "community": []
+    "community": [
+      {
+        "author": "simarjeetsinghhh",
+        "filename": "simarjeetsinghhh.cpp",
+        "note": "Start from the end of the string to avoid scanning earlier words. First skip any trailing spaces, then count non-space characters until encountering another space or reaching the beginning of the string.",
+        "lines": 21,
+        "path": "solutions/cpp/community/practice9/simarjeetsinghhh.cpp"
+      }
+    ]
   },
   {
     "name": "practice1",
@@ -332,7 +356,15 @@
     "hasTest": true,
     "testPath": "tests/go/test_practice1.go",
     "path": "solutions/go/practice1.go",
-    "community": []
+    "community": [
+      {
+        "author": "simarjeetsinghhh",
+        "filename": "simarjeetsinghhh.go",
+        "note": "Use a byte slice as a stack to store the expected closing bracket for each opening bracket encountered. When a closing bracket appears, verify the stack is non-empty and its top element matches, then pop it; return true only if the stack is empty at the end.",
+        "lines": 25,
+        "path": "solutions/go/community/practice1/simarjeetsinghhh.go"
+      }
+    ]
   },
   {
     "name": "practice1",
@@ -465,7 +497,15 @@
     "hasTest": true,
     "testPath": "tests/java/test_practice3.java",
     "path": "solutions/java/practice3.java",
-    "community": []
+    "community": [
+      {
+        "author": "simarjeetsinghhh",
+        "filename": "simarjeetsinghhh.java",
+        "note": "Track the minimum stock price seen so far while iterating through the array once. At each day, update the minimum price if a lower value is found, or update the maximum profit using currentPrice - minPrice.",
+        "lines": 18,
+        "path": "solutions/java/community/practice3/simarjeetsinghhh.java"
+      }
+    ]
   },
   {
     "name": "practice4",
@@ -841,7 +881,15 @@
     "hasTest": true,
     "testPath": "tests/javascript/test_practice2.js",
     "path": "solutions/javascript/practice2.js",
-    "community": []
+    "community": [
+      {
+        "author": "simarjeetsinghhh",
+        "filename": "simarjeetsinghhh.js",
+        "note": "Convert the number to a string so we can read digits from left to right. Track a sign variable starting at 1, add digit * sign to the total, and flip the sign on each step.",
+        "lines": 26,
+        "path": "solutions/javascript/community/practice2/simarjeetsinghhh.js"
+      }
+    ]
   },
   {
     "name": "practice20",
