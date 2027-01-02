@@ -7835,7 +7835,7 @@
       "Math"
     ],
     "note": "Validates phone number string format using regex",
-    "lines": 8,
+    "lines": 9,
     "hasTest": true,
     "testPath": "tests/python/test_practice380.py",
     "path": "solutions/python/practice380.py",
