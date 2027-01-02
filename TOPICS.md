@@ -21,10 +21,10 @@ The folder structure remains language-based (`solutions/<language>/practice<n>.<
 
 Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFICULTY_RANKING.md)).
 
-- **Easy**: 288
+- **Easy**: 289
 - **Medium**: 165
 - **Hard**: 23
-- **Unspecified**: 9
+- **Unspecified**: 8
 
 ## Array
 
@@ -313,7 +313,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 | Calculate Percentage of Letter in String | python | Easy | [practice102.py](solutions/python/practice102.py) | Complete |
 | CamelCase | python | Easy | [practice382.py](solutions/python/practice382.py) | Complete |
 | Character Frequency Counter | python | Easy | [practice415.py](solutions/python/practice415.py) | Complete |
-| Character Triangle Pattern | python | Unspecified | [practice79.py](solutions/python/practice79.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
+| Character Triangle Pattern | python | Easy | [practice79.py](solutions/python/practice79.py) | Complete |
 | Character Year Count Mapping | python | Easy | [practice237.py](solutions/python/practice237.py) | Incomplete Header (Source (blank)) |
 | Check If All A's Appears Before All B's | python | Easy | [practice114.py](solutions/python/practice114.py) | Complete |
 | Clear Digits | java | Easy | [practice9.java](solutions/java/practice9.java) | Complete |
@@ -559,7 +559,7 @@ Normalized across origin platforms (see [docs/DIFFICULTY_RANKING.md](docs/DIFFIC
 ## Solutions Needing Attention
 
 These solutions need headers, test cases, or implementation fixes. They are ideal for contributor PRs.
-**Total needing attention:** 32
+**Total needing attention:** 31
 
 | Problem | Language | File | Needs |
 |---|---|---|---|
@@ -593,5 +593,4 @@ These solutions need headers, test cases, or implementation fixes. They are idea
 | Filter Strings by Substring | python | [practice67.py](solutions/python/practice67.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | Fibonacci Sequence Generator | python | [practice68.py](solutions/python/practice68.py) | Incomplete Header (Source (blank)) |
 | Time Limit Validator | python | [practice77.py](solutions/python/practice77.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
-| Character Triangle Pattern | python | [practice79.py](solutions/python/practice79.py) | Incomplete Header (Source (blank), Difficulty (missing)) |
 | Minimum Operations to Make Integers Divisible by 3 | python | [practice93.py](solutions/python/practice93.py) | Incomplete Header (Note or Topic (missing)) |
