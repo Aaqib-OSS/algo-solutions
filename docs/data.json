@@ -3687,7 +3687,7 @@
       "Math"
     ],
     "note": "Counts how many digits of a number divide the original number without a remainder.",
-    "lines": 20,
+    "lines": 24,
     "hasTest": true,
     "testPath": "tests/python/test_practice186.py",
     "path": "solutions/python/practice186.py",
