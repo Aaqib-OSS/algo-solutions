@@ -6070,7 +6070,7 @@
       "General"
     ],
     "note": "Simulates daily ad sharing and calculates the cumulative number of likes over n days.",
-    "lines": 19,
+    "lines": 20,
     "hasTest": true,
     "testPath": "tests/python/test_practice301.py",
     "path": "solutions/python/practice301.py",
